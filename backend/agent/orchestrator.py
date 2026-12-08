@@ -2,11 +2,13 @@
 budget, ask the clinician for missing facts, and keep a trace of every step (thought, action, observation)."""
 from .facts import extract_facts
 from .retrieval import hybrid_rank
-from .checker import rule_check, tier1, tier2, fmt_num
+from .checker import rule_check, tier1 as rule_tier1, tier2 as rule_tier2, fmt_num
 from .knowledge import lab_short
 from . import llm
 
-DEFAULTS = {'top_k': 8, 'alpha': 0.6, 'budget': 0.50, 'price_low': 0.0005, 'price_strong': 0.02, 'use_llm': False}
+DEFAULTS = {'top_k': 8, 'alpha': 0.4, 'budget': 0.50, 'price_low': 0.0005, 'price_strong': 0.02, 'use_llm': False,
+            'strategy': 'cascade', 'use_filter': True, 'strict_llm': False, 'use_rules': True, 'early_stop': True}
+STRATEGIES = ('cascade', 'low_only', 'strong_only')  # agent; baseline B5 (cheap model on all); baseline B4 (strong model on all)
 
 
 def age_ok(t, f):
@@ -29,14 +31,129 @@ def fails(row):
     return (not row['exclusion'] and row['result'] == 'no') or (row['exclusion'] and row['result'] == 'yes')
 
 
+def _row(x, out, tier):
+    return {'criterion': x['criterion'], 'exclusion': x['exclusion'], 'result': out['res'], 'evidence': out['ev'], 'tier': tier}
+
+
+def _llm_call(tier, patient, trial_id, items, cost, s, state, f):
+    """One batched model call for several criteria; falls back to the rule-based checker if the model fails."""
+    if state.get('llm_down'):
+        raise llm.LLMError(state['llm_down'])
+    try:
+        res, info = llm.batch_check(tier, patient, trial_id, items, state['provider'])
+    except llm.LLMError as e:
+        if s['strict_llm']:
+            raise
+        state['llm_down'] = f'{type(e).__name__}: {e}'[:200]
+        raise
+    cost['calls_low' if tier == 'low' else 'calls_strong'] += 1
+    cost['tokens_in'] += info['tokens_in']; cost['tokens_out'] += info['tokens_out']; cost['spent'] += info['cost']
+    return res
+
+
+def _check_trial_llm(t, crits, f, patient, s, cost, state):
+    """Batched LLM checking of one trial. Returns rows (in check order), stopped_by, notes, local questions."""
+    strategy = s['strategy']
+    name = state['provider']
+    t_in, t_out = llm.estimate_tokens(llm.build_prompt(patient, t['id'], crits), len(crits))
+    cost['fixed'] += llm.cost_of('strong', t_in, t_out, name)   # estimate: strong model on every criterion (B4)
+    use_rules, early = s['use_rules'], s['early_stop']        # switches for the ablation study
+    order = sorted(range(len(crits)), key=lambda i: 0 if (strategy == 'cascade' and use_rules and crits[i]['rule']) else 1)
+    rows, stopped, notes = {}, None, []
+
+    def run_tier(tier, idx, label):
+        items = [crits[i] for i in idx]
+        try:
+            outs = _llm_call(tier, patient, t['id'], items, cost, s, state, f)
+        except llm.LLMError:
+            if s['strict_llm']:
+                raise
+            outs = [(rule_tier1 if tier == 'low' else rule_tier2)(x['criterion'], f, x['exclusion']) for x in items]
+            notes.append('model unavailable, rule-based fallback used')
+            label = 'rule fallback'
+        for i, out in zip(idx, outs):
+            rows[i] = _row(crits[i], out, label)
+        if tier == 'low':
+            cost['low_cost'] += len(idx)
+        else:
+            cost['escalated'] += len(idx)
+
+    if strategy == 'cascade':
+        for i in order:                                   # 1) free rule checks; stop at the first failure
+            if use_rules and crits[i]['rule']:
+                rows[i] = _row(crits[i], crits[i]['rule'], 'rule'); cost['rule'] += 1
+                if fails(rows[i]) and not stopped:
+                    stopped = crits[i]['criterion']
+                    if early:
+                        break
+        rest = [i for i in order if i not in rows]
+        if (not stopped or not early) and rest:
+            run_tier('low', rest, 'low-cost')             # 2) one low-cost call for the remaining criteria
+            bad = [i for i in rest if fails(rows[i])]
+            if bad and not stopped:
+                stopped = crits[bad[0]]['criterion']
+            if not (stopped and early):                   # early stop: no escalation for a trial already ruled out
+                unsure = [i for i in rest if rows[i]['result'] == 'unsure']
+                if unsure:                                # 3) escalate only unsure criteria, within the budget
+                    e_in, e_out = llm.estimate_tokens(llm.build_prompt(patient, t['id'], [crits[i] for i in unsure]), len(unsure))
+                    if cost['spent'] + llm.cost_of('strong', e_in, e_out, name) <= s['budget']:
+                        run_tier('strong', unsure, 'escalated')
+                        bad = [i for i in unsure if fails(rows[i])]
+                        if bad and not stopped:
+                            stopped = crits[bad[0]]['criterion']
+                    else:
+                        notes.append('budget reached, no escalation')
+    else:                                                 # baselines: one model checks every criterion
+        run_tier('low' if strategy == 'low_only' else 'strong', order, 'low-cost' if strategy == 'low_only' else 'strong')
+        bad = [i for i in order if fails(rows[i])]
+        stopped = crits[bad[0]]['criterion'] if bad else None
+    out_rows = []
+    for i in order:
+        if i in rows:
+            out_rows.append(rows[i])
+        else:
+            out_rows.append({'criterion': crits[i]['criterion'], 'exclusion': crits[i]['exclusion'], 'result': 'skip',
+                             'evidence': 'Skipped: trial already ruled out', 'tier': '—'})
+            cost['skipped'] += 1
+    local_q = {}
+    for z in out_rows:
+        if z['result'] == 'unsure':
+            k = 'crit:' + z['criterion']
+            local_q[k] = {'key': k, 'kind': 'criterion', 'criterion': z['criterion'],
+                          'q': ('Exclusion: ' if z['exclusion'] else 'Inclusion: ') + z['criterion'] + ' — does this apply?'}
+    return out_rows, stopped, notes, local_q
+
+
+def _answers_text(answers):
+    """Clinician answers as extra lines for the model's patient note."""
+    lines = []
+    if answers.get('age') is not None:
+        lines.append(f"Age: {answers['age']}")
+    lines += [f'{k}: {v}' for k, v in (answers.get('labs') or {}).items()]
+    lines += [f"{k}: {'yes' if v else 'no'}" for k, v in (answers.get('concepts') or {}).items()]
+    lines += [f"{k}: {'applies' if v else 'does not apply'}" for k, v in (answers.get('criteria') or {}).items()]
+    return ('\n\nClinician answers:\n' + '\n'.join(lines)) if lines else ''
+
+
 def run_agent(summary, trials, settings=None, answers=None):
     s = {**DEFAULTS, **(settings or {})}
     answers = answers or {}
     crit_answers = answers.get('criteria') or {}
     trace = []
     log = lambda thought, action, obs: trace.append({'thought': thought, 'action': action, 'observation': obs})
-    cost = {'rule': 0, 'low_cost': 0, 'escalated': 0, 'skipped': 0, 'spent': 0.0, 'fixed': 0.0}
+    if s['strategy'] not in STRATEGIES:
+        raise ValueError(f"strategy must be one of {STRATEGIES}")
+    cost = {'rule': 0, 'low_cost': 0, 'escalated': 0, 'skipped': 0, 'spent': 0.0, 'fixed': 0.0,
+            'calls_low': 0, 'calls_strong': 0, 'tokens_in': 0, 'tokens_out': 0}
     checker1, checker2, mode = llm.checkers(s['use_llm'])
+    provider = llm.provider_name() if s['use_llm'] else None
+    if s['use_llm'] and not provider:
+        if s['strict_llm']:
+            raise llm.LLMError('No LLM provider configured (set GITHUB_TOKEN, GITHUB_MODELS_TOKEN, or ANTHROPIC_API_KEY)')
+        mode = 'rule-based (no LLM key found)'
+    if provider:
+        mode = f"llm: {provider} ({llm.model_for('low', provider)} → {llm.model_for('strong', provider)})"
+    state = {'provider': provider}
 
     f = extract_facts(summary, answers)
     conds = ', '.join(k for k, v in f.concepts.items() if v) or 'none found'
@@ -47,9 +164,12 @@ def run_agent(summary, trials, settings=None, answers=None):
     if f.age is None:
         questions['age'] = {'key': 'age', 'kind': 'age', 'q': 'What is the patient’s age?', 'trials': ['all']}
 
-    s1 = [t for t in trials if recruiting(t)]
-    s2 = [t for t in s1 if age_ok(t, f) and sex_ok(t, f)]
-    s3 = [t for t in s2 if near(t, f)]
+    if s['use_filter']:
+        s1 = [t for t in trials if recruiting(t)]
+        s2 = [t for t in s1 if age_ok(t, f) and sex_ok(t, f)]
+        s3 = [t for t in s2 if near(t, f)]
+    else:
+        s1 = s2 = s3 = list(trials)
     funnel = [len(trials), len(s1), len(s2), len(s3)]
     log('Remove trials the patient cannot join before spending any model calls.',
         f"trial_filter(status=\"Recruiting\", age={f.age if f.age is not None else '?'}, sex={f.sex or '?'}, state={f.state or 'any'})",
@@ -60,14 +180,19 @@ def run_agent(summary, trials, settings=None, answers=None):
     log('Rank the remaining trials by keyword and meaning similarity.', f"hybrid_retrieve(top_k={int(s['top_k'])}, alpha={s['alpha']})",
         '  '.join(f"{r['trial']['id']} {r['fused']:.2f}" for r in ranked))
 
+    patient = summary + _answers_text(answers)
     for r in ranked:
         t = r['trial']
         crits = [{'criterion': c, 'exclusion': False} for c in t['inclusion']] + [{'criterion': c, 'exclusion': True} for c in t['exclusion']]
-        cost['fixed'] += len(crits) * s['price_strong']
         for x in crits:
             x['rule'] = rule_check(x['criterion'], f)
-        order = sorted(crits, key=lambda x: 0 if x['rule'] else 1)  # free rule checks first (stable)
-        rows, stopped, notes, local_q = [], None, [], {}
+        if provider:
+            rows, stopped, notes, local_q = _check_trial_llm(t, crits, f, patient, s, cost, state)
+            order = []
+        else:
+            cost['fixed'] += len(crits) * s['price_strong']
+            order = sorted(crits, key=lambda x: 0 if x['rule'] else 1)  # free rule checks first (stable)
+            rows, stopped, notes, local_q = [], None, [], {}
         for x in order:
             if stopped:
                 rows.append({'criterion': x['criterion'], 'exclusion': x['exclusion'], 'result': 'skip', 'evidence': 'Skipped: trial already ruled out', 'tier': '—'})
@@ -99,7 +224,8 @@ def run_agent(summary, trials, settings=None, answers=None):
                 g = questions.get(k) or {**q, 'trials': []}
                 g['trials'].append(t['id']); questions[k] = g
         r['rows'], r['stopped_by'] = rows, stopped
-        log(f"Check {t['id']} criteria: rules first, then the low-cost model; escalate only unsure ones.",
+        log(f"Check {t['id']} criteria: rules first, then the low-cost model; escalate only unsure ones."
+            + (' (one batched model call per tier)' if provider else ''),
             f"check_criteria({t['id']}) → {sum(z['tier'] == 'rule' for z in rows)} rule, {sum(z['tier'] == 'low-cost' for z in rows)} low-cost, {sum(z['tier'] == 'escalated' for z in rows)} escalated",
             f"Ruled out by “{stopped}”; stopped early and skipped {sum(z['result'] == 'skip' for z in rows)} criteria" if stopped else
             (f'{unsure} criteria still unsure → needs clinician review' if unsure else 'All criteria satisfied → likely eligible' + (f' ({notes[0]})' if notes else '')))
@@ -118,12 +244,15 @@ def run_agent(summary, trials, settings=None, answers=None):
         log('Some facts are missing; ask the clinician instead of guessing.', f'ask_clinician({len(qs)} questions)', '\n'.join('• ' + q['q'] for q in qs))
     counts = {k: sum(r['status'] == k for r in ranked) for k in rank_order}
     saving = 1 - cost['spent'] / cost['fixed'] if cost['fixed'] > 0 else 0.0
+    if state.get('llm_down'):
+        log('The model could not be reached, so the rule-based checker was used instead.', 'fallback()', state['llm_down'])
     log('Stop: every candidate trial has been scored.', 'finish()',
         f"{counts['likely_eligible']} likely eligible, {counts['needs_review']} need review, {counts['not_eligible']} not eligible. "
-        f"Estimated cost ${cost['spent']:.4f} vs ${cost['fixed']:.3f} if a strong model checked every criterion ({round(saving * 100)}% lower).")
+        f"Estimated cost ${cost['spent']:.4f} vs ${cost['fixed']:.3f} if a strong model checked every criterion ({round(saving * 100)}% lower)."
+        + (f" Model calls: {cost['calls_low']} low-cost, {cost['calls_strong']} strong; tokens {cost['tokens_in']} in, {cost['tokens_out']} out." if provider else ''))
     return {
         'facts': f.to_dict(), 'funnel': funnel, 'counts': counts, 'mode': mode,
-        'cost': {**cost, 'spent': round(cost['spent'], 4), 'fixed': round(cost['fixed'], 4), 'saving': round(saving, 4)},
+        'cost': {**cost, 'spent': round(cost['spent'], 6 if provider else 4), 'fixed': round(cost['fixed'], 6 if provider else 4), 'saving': round(saving, 4)},
         'trials': [{'id': r['trial']['id'], 'title': r['trial']['title'], 'locations': r['trial']['locations'],
                     'bm25': round(r['bm25'], 3), 'vector': round(r['vector'], 3), 'match': round(r['fused'], 3),
                     'status': r['status'], 'stopped_by': r['stopped_by'], 'criteria': r['rows']} for r in ranked],

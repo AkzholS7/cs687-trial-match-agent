@@ -19,7 +19,7 @@ export default function MatchPage({ collections }) {
   const [exampleId, setExampleId] = useState(null);
   const [collection, setCollection] = useState('demo');
   const [summary, setSummary] = useState('');
-  const [settings, setSettings] = useState({ top_k: 8, alpha: 0.6, budget: 0.5, price_low: 0.0005, price_strong: 0.02, use_llm: false });
+  const [settings, setSettings] = useState({ top_k: 8, alpha: 0.4, budget: 0.5, price_low: 0.0005, price_strong: 0.02, use_llm: false });
   const [answers, setAnswers] = useState(EMPTY_ANSWERS);
   const [result, setResult] = useState(null);
   const [decisions, setDecisions] = useState({});
@@ -113,10 +113,10 @@ export default function MatchPage({ collections }) {
             <label htmlFor="use_llm">Checker</label>
             <select id="use_llm" value={settings.use_llm ? 'llm' : 'rule'} onChange={(e) => setSettings({ ...settings, use_llm: e.target.value === 'llm' })}>
               <option value="rule">Rule-based (offline)</option>
-              <option value="llm">LLM (needs API key)</option>
+              <option value="llm">LLM (GitHub Models or Claude)</option>
             </select>
           </div>
-          <p className="hint full">Costs are estimates per criterion check. Without an API key on the server, a rule-based checker stands in for the low-cost and strong models.</p>
+          <p className="hint full">Costs are estimates per criterion check. In LLM mode the server uses GitHub Models (GITHUB_TOKEN) or Claude (ANTHROPIC_API_KEY): one batched call per trial per tier. Without a key, a rule-based checker stands in.</p>
         </div>
       </section>
 

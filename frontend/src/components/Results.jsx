@@ -6,8 +6,10 @@ export function Stats({ result }) {
   const c = result.cost;
   const items = [
     [`${result.funnel[0]} → ${result.trials.length}`, 'trials screened → checked'],
-    [`${c.low_cost} + ${c.escalated}`, 'low-cost + escalated calls'],
-    [`$${c.spent.toFixed(4)}`, `est. cost vs $${c.fixed.toFixed(3)} fixed pipeline`],
+    c.calls_low + c.calls_strong > 0
+      ? [`${c.calls_low} + ${c.calls_strong}`, `low-cost + strong model calls · ${c.tokens_in + c.tokens_out} tokens`]
+      : [`${c.low_cost} + ${c.escalated}`, 'low-cost + escalated checks'],
+    [`$${c.spent.toFixed(4)}`, `est. cost vs $${c.fixed.toFixed(4)} with a strong model on all`],
     [`${Math.round(c.saving * 100)}%`, 'estimated cost saved', 'save'],
   ];
   return (

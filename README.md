@@ -61,16 +61,31 @@ python load_benchmark.py TrialGPT/dataset     # adds the SIGIR collection: 3,621
 ```
 Restart `python app.py`, then choose "Benchmark: SIGIR" on the Match page.
 
-### Use real language models (optional, experimental)
+### Use real language models (LLM mode)
+The agent can call real models for its two tiers. It sends **one batched call per trial per tier**, which keeps calls and cost low.
+
+| Provider | Cost | Tier 1 (low-cost) | Tier 2 (strong) | Key |
+|---|---|---|---|---|
+| GitHub Models (default) | free, rate-limited | `openai/gpt-4o-mini` | `openai/gpt-4o` | `GITHUB_TOKEN` (set in Codespaces) or `GITHUB_MODELS_TOKEN` |
+| Claude (Anthropic API) | paid | `claude-haiku-5-5` | `claude-sonnet-5-5` | `ANTHROPIC_API_KEY` |
+
+In the app, choose **Checker → LLM** on the Match page. If no key is found, or a call fails, the agent falls back to the rule-based checker and says so in the trace.
+
+If the Codespaces token is refused (HTTP 401/403), create a fine-grained personal access token with the **Models: read** permission and run `export GITHUB_MODELS_TOKEN=...`. Do not commit keys; use Codespaces secrets.
+
+### Evaluate with real LLMs
 ```bash
-export ANTHROPIC_API_KEY=...   # then choose "LLM" as the checker on the Match page
+cd backend && git clone https://github.com/ncbi-nlp/TrialGPT && cd ..
+python evaluation/run_llm_eval.py backend/TrialGPT/dataset --check      # test the token with one tiny call
+python evaluation/run_llm_eval.py backend/TrialGPT/dataset              # 30 TREC 2021 pairs, 4 setups
+python evaluation/run_llm_eval.py backend/TrialGPT/dataset --ablation   # RQ3: agent with one tool switched off at a time
 ```
-Without a key, a rule-based checker stands in for both model tiers, so the app runs fully offline.
+It compares the rule-based checker, the **agent** (rules → low-cost model → escalation, early stopping), **B5** (low-cost model on all criteria), and **B4** (strong model on all criteria) on a balanced sample of expert-labeled pairs (10 eligible, 10 excluded, 10 not relevant). It reports eligible trials kept, ineligible trials ruled out, balanced accuracy, model calls, tokens, and estimated cost. Results go to `evaluation/llm_results/` (`results.json`, `pairs.csv`). If a daily rate limit is reached, run the same command again later: progress and model answers are saved, so nothing is repeated.
 
 ## Tests
 ```bash
 cd backend
-python -m pytest               # 30 tests: agent tools, orchestrator, API, database
+python -m pytest               # 45 tests: agent tools, orchestrator, LLM path (fake model), API, database
 ```
 
 ## REST API
