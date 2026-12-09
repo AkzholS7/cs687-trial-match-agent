@@ -113,10 +113,10 @@ export default function MatchPage({ collections }) {
             <label htmlFor="use_llm">Checker</label>
             <select id="use_llm" value={settings.use_llm ? 'llm' : 'rule'} onChange={(e) => setSettings({ ...settings, use_llm: e.target.value === 'llm' })}>
               <option value="rule">Rule-based (offline)</option>
-              <option value="llm">LLM (GitHub Models or Claude)</option>
+              <option value="llm">LLM (Claude)</option>
             </select>
           </div>
-          <p className="hint full">Costs are estimates per criterion check. In LLM mode the server uses GitHub Models (GITHUB_TOKEN) or Claude (ANTHROPIC_API_KEY): one batched call per trial per tier. Without a key, a rule-based checker stands in.</p>
+          <p className="hint full">Rule-based mode works offline and estimates cost with the two prices above. LLM mode uses Claude (ANTHROPIC_API_KEY): a low-cost model checks each trial in one call, and the strong model only verifies rejections with a quote from the note (agent v4). It reports the real cost. Without a key, the rule-based checker stands in.</p>
         </div>
       </section>
 
