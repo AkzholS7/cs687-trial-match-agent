@@ -215,3 +215,49 @@ def test_agent_v2_still_rules_out_when_strong_model_agrees(fake):
     r = run_agent(PATIENT, [TRIAL], settings(verify_rejections=True))
     assert [c[0] for c in m.calls] == ['low', 'strong']                       # one strong call covers both
     assert r['trials'][0]['status'] == 'not_eligible' and r['trials'][0]['stopped_by'] == 'Diagnosis of asthma'
+
+
+def test_agent_v3_verifies_only_the_failing_criterion(fake):
+    m = fake({'Diagnosis of asthma': 'no', 'Uses an inhaler daily': 'unsure', 'Current smoker': 'no'},
+             {'Diagnosis of asthma': 'yes', 'Uses an inhaler daily': 'yes'})   # the cheap model was wrong
+    r = run_agent(PATIENT, [TRIAL], settings(verify_rejections='fails'))
+    assert [c[0] for c in m.calls] == ['low', 'strong', 'strong']
+    assert 'Diagnosis of asthma' in m.calls[1][1] and 'Uses an inhaler daily' not in m.calls[1][1]   # short check first
+    assert 'Uses an inhaler daily' in m.calls[2][1] and 'Diagnosis of asthma' not in m.calls[2][1]   # then usual escalation
+    assert r['trials'][0]['status'] == 'likely_eligible'
+
+
+def test_agent_v3_rules_out_without_escalating_when_confirmed(fake):
+    m = fake({'Diagnosis of asthma': 'no', 'Uses an inhaler daily': 'unsure', 'Current smoker': 'no'},
+             {'Diagnosis of asthma': 'no'})
+    r = run_agent(PATIENT, [TRIAL], settings(verify_rejections='fails'))
+    assert [c[0] for c in m.calls] == ['low', 'strong']                       # early stop: no escalation after confirming
+    assert r['trials'][0]['status'] == 'not_eligible' and r['trials'][0]['stopped_by'] == 'Diagnosis of asthma'
+
+
+def test_clean_criteria_drops_headers_and_merges_alternatives():
+    from agent.criteria import clean
+    items = ['Criteria for hospitalisation:', 'Prednisone up to 60 mg/day for 2 months, OR', 'Methotrexate for 3 months',
+             'Group 1: relapsed disease after one regimen', 'Group 2: refractory disease', 'Age 18 or older']
+    out = clean(items)
+    assert 'Criteria for hospitalisation:' not in out
+    assert 'Prednisone up to 60 mg/day for 2 months, OR Methotrexate for 3 months' in out
+    assert out[-1].startswith('Meets at least one of the following: Group 1') and 'Group 2' in out[-1]
+    assert 'Age 18 or older' in out                              # "or" inside a criterion is not an alternative marker
+    assert clean(['Group 1: x', 'Group 2: y'], exclusion=True) == ['Group 1: x', 'Group 2: y']
+
+
+def test_grounded_quote_check():
+    from agent import llm
+    note = 'A 58-year-old man with type 2 diabetes and an HbA1c of 9.1%.'
+    assert llm.grounded('claude-sonnet-5-5: "58-year-old man with type 2 diabetes"', note)
+    assert not llm.grounded('claude-sonnet-5-5: patient was not enrolled in Mexico', note)
+
+
+def test_agent_v4_keeps_ungrounded_rejection_for_review(fake):
+    m = fake({'Diagnosis of asthma': 'no', 'Uses an inhaler daily': 'yes', 'Current smoker': 'no'},
+             {'Diagnosis of asthma': 'no'})                    # strong model still says "no", but quotes nothing
+    r = run_agent(PATIENT, [TRIAL], settings(verify_rejections='grounded', clean_criteria=True))
+    t = r['trials'][0]
+    assert [c[0] for c in m.calls] == ['low', 'strong']
+    assert t['status'] == 'needs_review' and 'kept for review' in ' '.join(c['evidence'] for c in t['criteria'])

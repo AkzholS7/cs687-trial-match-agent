@@ -1,0 +1,751 @@
+config,pair_id,label,status,stopped_by,calls_low,calls_strong,tokens_in,tokens_out,cost,skipped,rule,criteria
+rules,trec-202162|NCT00271076,2,not_eligible,Women of childbearing potential must have a negative pregnancy test within 7 days prior to treatment.,0,0,0,0,0.0,10,1,14
+rules,trec-202114|NCT04570540,2,needs_review,,0,0,0,0,0.0,0,3,8
+rules,trec-20217|NCT02826005,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202156|NCT01000090,2,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202126|NCT02858986,2,needs_review,,0,0,0,0,0.0,0,2,12
+rules,trec-202120|NCT02952885,2,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-20212|NCT03163329,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202127|NCT00028275,2,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202159|NCT01914757,2,not_eligible,"Clinically important pulmonary disease other than asthma (e.g. active lung infection, COPD, bronchiectasis, pulmonary fibrosis, cystic fibrosis, hypoventilation syndrome associated with obesity, lung cancer, alpha 1 anti-trypsin deficiency, and primary ciliary dyskinesia) or ever been diagnosed with pulmonary or systemic disease, other than asthma, that are associated with elevated peripheral eosinophil counts (e.g. allergic bronchopulmonary aspergillosis/mycosis, Churg- Strauss syndrome, hypereosinophilic syndrome)",0,0,0,0,0.0,5,1,10
+rules,trec-202142|NCT04604535,2,needs_review,,0,0,0,0,0.0,0,1,21
+rules,trec-202165|NCT02893306,2,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202129|NCT01652911,2,not_eligible,Age less than 18 or greater than 68 years.,0,0,0,0,0.0,12,3,15
+rules,trec-202123|NCT02363192,2,needs_review,,0,0,0,0,0.0,0,1,11
+rules,trec-202167|NCT00682552,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202147|NCT00887328,2,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202139|NCT04365998,2,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202136|NCT04327375,2,needs_review,,0,0,0,0,0.0,0,1,11
+rules,trec-202168|NCT01921816,2,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202134|NCT00361218,2,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202146|NCT00005739,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202157|NCT04145843,2,needs_review,,0,0,0,0,0.0,0,1,4
+rules,trec-202125|NCT00174655,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202152|NCT00098384,2,needs_review,,0,0,0,0,0.0,0,0,20
+rules,trec-20215|NCT02124928,2,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202175|NCT04620980,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202133|NCT03390166,2,needs_review,,0,0,0,0,0.0,0,1,18
+rules,trec-202124|NCT00427219,2,needs_review,,0,0,0,0,0.0,0,0,11
+rules,trec-202112|NCT04577248,2,needs_review,,0,0,0,0,0.0,0,1,5
+rules,trec-202117|NCT01142232,2,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202138|NCT02473952,2,needs_review,,0,0,0,0,0.0,0,0,24
+rules,trec-202161|NCT02681640,2,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202141|NCT02051205,2,needs_review,,0,0,0,0,0.0,0,0,1
+rules,trec-20218|NCT01346020,2,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202171|NCT00531505,2,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202148|NCT01519752,2,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202115|NCT01129167,2,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202128|NCT00495586,2,not_eligible,Severe COPD (FEV1<50%),0,0,0,0,0.0,10,0,15
+rules,trec-202111|NCT00463814,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202166|NCT02725879,2,needs_review,,0,0,0,0,0.0,0,0,17
+rules,trec-202130|NCT02013479,2,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202145|NCT00005783,2,needs_review,,0,0,0,0,0.0,0,1,12
+rules,trec-202116|NCT02927366,2,not_eligible,"Subjects with PAH associated with portal hypertension, Human Immunodeficiency Virus (HIV) infection or unrepaired congenital systemic to pulmonary shunts",0,0,0,0,0.0,4,0,16
+rules,trec-202170|NCT00613912,2,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-20211|NCT03224104,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202137|NCT00837785,2,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202173|NCT01746511,2,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202154|NCT00315393,2,needs_review,,0,0,0,0,0.0,0,0,23
+rules,trec-202131|NCT02554565,1,needs_review,,0,0,0,0,0.0,0,1,6
+rules,trec-202137|NCT00942591,1,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202127|NCT01055821,1,not_eligible,Negative pregnancy test in women of childbearing potential (a woman who is two years post-menopausal or surgically sterile is not considered to be of childbearing potential);,0,0,0,0,0.0,13,0,23
+rules,trec-202160|NCT04340934,2,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-20219|NCT00048490,1,needs_review,,0,0,0,0,0.0,0,1,12
+rules,trec-20211|NCT00683761,1,not_eligible,"Have a negative serum pregnancy test within 14 days of study drug administration, if female and of child bearing potential.",0,0,0,0,0.0,5,1,17
+rules,trec-202154|NCT00001541,1,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202164|NCT02265237,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202116|NCT03139084,1,not_eligible,"History of chronic lung disease / restrictive lung disease (eg, chronic obstructive pulmonary disease (COPD) or scleroderma) with impairment of lung function",0,0,0,0,0.0,3,1,16
+rules,trec-202114|NCT04839419,1,needs_review,,0,0,0,0,0.0,0,1,4
+rules,trec-202143|NCT02423967,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202175|NCT02098642,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202128|NCT03018652,1,not_eligible,"Adult patients with frequent exacerbations of COPD (clinically dominant COPD in the case of multiple co-morbidities eg. bronchiectasis, interstitial lung disease, congestive heart failure)",0,0,0,0,0.0,15,1,17
+rules,trec-202165|NCT04682457,1,needs_review,,0,0,0,0,0.0,0,1,7
+rules,trec-202151|NCT03506256,1,needs_review,,0,0,0,0,0.0,0,0,13
+rules,trec-202122|NCT04786041,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20218|NCT00001586,1,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202130|NCT04249271,1,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202123|NCT00292838,1,not_eligible,Recent asthma or COPD exacerbation (as judged by the clinician) due to respiratory infection within the last month,0,0,0,0,0.0,5,1,12
+rules,trec-202111|NCT02178345,1,needs_review,,0,0,0,0,0.0,0,1,13
+rules,trec-20214|NCT01314014,1,needs_review,,0,0,0,0,0.0,0,2,24
+rules,trec-202124|NCT04831476,1,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202144|NCT04539522,1,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202162|NCT03027752,1,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202138|NCT03905473,1,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202141|NCT04677621,1,not_eligible,"Clinically significant medical disease that would increase the risk of developing pre- or postoperative complications (e.g. significant cardiac or pulmonary disease, uncontrolled hypertension).",0,0,0,0,0.0,4,1,7
+rules,trec-202122|NCT03754777,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202129|NCT01945060,1,needs_review,,0,0,0,0,0.0,0,1,24
+rules,trec-202132|NCT02685527,1,not_eligible,age under 18 years,0,0,0,0,0.0,2,1,3
+rules,trec-202145|NCT01702246,1,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202158|NCT02848820,1,needs_review,,0,0,0,0,0.0,0,1,23
+rules,trec-202126|NCT01339325,1,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202159|NCT00710255,1,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-20212|NCT04514250,1,not_eligible,Impaired left ventricular function (ejection fraction <50%),0,0,0,0,0.0,14,2,16
+rules,trec-202117|NCT03836053,1,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202125|NCT02666261,1,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202118|NCT04352257,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20216|NCT03462459,1,needs_review,,0,0,0,0,0.0,0,0,18
+rules,trec-202136|NCT00349635,1,needs_review,,0,0,0,0,0.0,0,1,2
+rules,trec-202147|NCT04129125,1,needs_review,,0,0,0,0,0.0,0,0,21
+rules,trec-202139|NCT03599258,1,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202112|NCT04775108,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202170|NCT00103415,1,needs_review,,0,0,0,0,0.0,0,1,8
+rules,trec-202167|NCT01145781,1,needs_review,,0,0,0,0,0.0,0,1,7
+rules,trec-202172|NCT03900585,1,needs_review,,0,0,0,0,0.0,0,0,11
+rules,trec-20213|NCT00526214,1,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-20216|NCT01241994,2,needs_review,,0,0,0,0,0.0,0,1,13
+rules,trec-202134|NCT01138007,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202161|NCT02481128,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-20217|NCT02024347,1,needs_review,,0,0,0,0,0.0,0,0,16
+rules,trec-202153|NCT04054505,0,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202168|NCT02586402,1,not_eligible,Poorly controlled hypertension within 4 weeks prior to randomization,0,0,0,0,0.0,3,0,18
+rules,trec-202116|NCT04518709,0,not_eligible,Patients with severe pulmonary hypertension,0,0,0,0,0.0,7,0,16
+rules,trec-202174|NCT02385188,0,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202163|NCT02748525,0,needs_review,,0,0,0,0,0.0,0,1,7
+rules,trec-202120|NCT02269306,0,needs_review,,0,0,0,0,0.0,0,1,2
+rules,trec-202125|NCT04019678,0,needs_review,,0,0,0,0,0.0,0,1,15
+rules,trec-20214|NCT00310128,0,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202145|NCT00359840,0,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202139|NCT04447989,0,needs_review,,0,0,0,0,0.0,0,3,23
+rules,trec-202115|NCT03085004,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202130|NCT00397345,0,needs_review,,0,0,0,0,0.0,0,0,24
+rules,trec-20213|NCT03788512,0,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202171|NCT02701504,0,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202144|NCT03487120,0,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-20218|NCT01130402,0,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202114|NCT02814045,0,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202149|NCT00355030,0,needs_review,,0,0,0,0,0.0,0,2,11
+rules,trec-202135|NCT01592708,0,needs_review,,0,0,0,0,0.0,0,0,11
+rules,trec-202112|NCT01675440,0,not_eligible,"ii. mean gradient > 40 mmHg or jet velocity greater than 4.0 m/sec by either resting or dobutamine stress echocardiogram (if the LVEF < 50%), or simultaneous pressure recordings at cardiac catheterization either resting or with dobutamine stress (if the LVEF < 50%) AND iii. an initial aortic valve area of ≤ 0.8 cm2 (or aortic valve area index ≤0.5 cm2/m2) by resting echocardiogram or simultaneous pressure recordings at cardiac catheterization",0,0,0,0,0.0,20,1,21
+rules,trec-202142|NCT03244735,0,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-20217|NCT02353039,0,needs_review,,0,0,0,0,0.0,0,0,16
+rules,trec-202170|NCT00285584,0,needs_review,,0,0,0,0,0.0,0,0,16
+rules,trec-202161|NCT04563507,0,not_eligible,Male breast cancer patients,0,0,0,0,0.0,8,3,23
+rules,trec-202111|NCT04396912,0,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-20211|NCT03174782,0,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202137|NCT00028184,0,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202173|NCT01682122,0,needs_review,,0,0,0,0,0.0,0,2,2
+rules,trec-202143|NCT03395626,0,not_eligible,"Methodological-fractive women or fertile women who are negative during pregnancy diagnostic tests (urine or seron- hCG). An appropriate method of birth control (e.g.,  oral contraceptive  or bi-fertility) during an examination",0,0,0,0,0.0,14,0,17
+rules,trec-202154|NCT00753103,0,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202113|NCT04155359,0,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-20219|NCT02885207,0,needs_review,,0,0,0,0,0.0,0,0,20
+rules,trec-202110|NCT00827398,0,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202140|NCT04650113,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202156|NCT02357498,0,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202150|NCT01875640,0,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202164|NCT03777969,0,needs_review,,0,0,0,0,0.0,0,0,17
+rules,trec-202160|NCT04060589,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202119|NCT03734562,0,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202126|NCT04682860,0,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202155|NCT04112381,0,needs_review,,0,0,0,0,0.0,0,0,16
+rules,trec-202148|NCT02859519,0,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202129|NCT04756141,0,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202165|NCT01074801,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202167|NCT03178136,0,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202169|NCT02124889,0,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202117|NCT02312206,0,needs_review,,0,0,0,0,0.0,0,1,11
+rules,trec-202152|NCT02286245,0,needs_review,,0,0,0,0,0.0,0,2,10
+rules,trec-202134|NCT00809562,0,needs_review,,0,0,0,0,0.0,0,1,8
+rules,trec-202166|NCT01622114,0,not_eligible,BMI > 27 kg/m².,0,0,0,0,0.0,10,1,11
+rules,trec-202160|NCT03630926,0,not_eligible,Males 18-80 years of age,0,0,0,0,0.0,11,2,13
+rules,trec-202151|NCT04470583,0,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202138|NCT01056419,0,needs_review,,0,0,0,0,0.0,0,0,5
+agent,trec-202159|NCT01914757,2,not_eligible,"History of physician-diagnosed asthma requiring treatment with medium-to-high dose ICS (>250µg fluticasone dry powder formulation equivalents total daily dose) and a LABA, for at least 12 months prior to Visit 1.",1,0,1325,1427,0.000846,0,1,10
+agent,trec-20217|NCT02826005,2,likely_eligible,,1,0,850,465,0.000318,0,0,2
+agent,trec-202126|NCT02858986,2,needs_review,,1,1,1813,1912,0.00579,0,2,12
+agent,trec-202120|NCT02952885,2,not_eligible,"Adult patients (at least 18 years old) with confirmed acromegaly whose IGF-I levels are persistently but modestly (1.0 ULN < [IGF-1 serum level] < 1.5 ULN) elevated following medical therapy such as SSA, PEGV, cabergoline alone or in combination.",1,1,2238,2033,0.006188,0,0,12
+agent,trec-202127|NCT00028275,2,not_eligible,"Previous adequate therapy with alpha interferon and ribavirin without a sustained virological response. An adequate course of therapy is defined as at least 24 weeks of alpha interferon in starting doses of 3 million units thrice weekly and ribavirin in starting doses of at least 1000 mg daily. Patients who initiated therapy at these doses, but required dose modification due to side effects will also be eligible.",1,1,3138,2381,0.008181,0,0,15
+agent,trec-202156|NCT01000090,2,not_eligible,in treatment control,1,0,626,630,0.000378,0,0,6
+agent,trec-202114|NCT04570540,2,not_eligible,"Any medical, psychological or other condition impairing the patient's ability to provide informed consent.",1,0,958,740,0.000466,0,3,8
+agent,trec-202146|NCT00005739,2,needs_review,,1,1,1648,314,0.002463,0,0,2
+agent,trec-202129|NCT01652911,2,not_eligible,Age less than 18 or greater than 68 years.,0,0,0,0,0.0,12,3,15
+agent,trec-202162|NCT00271076,2,not_eligible,Women of childbearing potential must have a negative pregnancy test within 7 days prior to treatment.,1,0,1558,2011,0.001161,0,1,14
+agent,trec-20212|NCT03163329,2,needs_review,,1,1,1939,1180,0.003904,0,0,7
+agent,trec-202165|NCT02893306,2,not_eligible,differential diagnosis of Type 1 Diabetes,1,0,866,1204,0.000689,0,0,10
+agent,trec-202142|NCT04604535,2,not_eligible,"Singleton pregnancies, between 24+0 to 36+6 weeks gestation with new onset gestational hypertension (defined by ISSHP2018 as new onset BP >140/90 and no evidence of proteinuria, biochemical or haematological abnormalities or fetal growth restriction) Or",1,0,1742,2513,0.001431,0,1,21
+agent,trec-20216|NCT01241994,2,not_eligible,Patients with progressive acute pathology (neoplasia…),1,0,1066,1777,0.000995,0,1,13
+agent,trec-202117|NCT01142232,2,not_eligible,Phase I: Patients with diagnosis of multiple myeloma at any stage of disease undergoing high dose chemotherapy and stem cell transplantation.,1,0,1288,2134,0.001196,0,0,14
+agent,trec-202123|NCT02363192,2,needs_review,,1,1,1936,1363,0.005452,0,1,11
+agent,trec-202147|NCT00887328,2,not_eligible,NIHSS score of ≥ 4 - 26 with clinical signs of hemispheric infarction.,1,0,1396,1385,0.000832,0,1,10
+agent,trec-202167|NCT00682552,2,needs_review,,1,1,1339,1472,0.00406,0,0,7
+agent,trec-202168|NCT01921816,2,needs_review,,1,1,1630,1100,0.004655,0,0,6
+agent,trec-202136|NCT04327375,2,not_eligible,"Endocrine diseases (diabetes mellitus, hypo or hyperthyroidism, hypopituitarism, etc.),",1,0,841,1786,0.000977,0,1,11
+agent,trec-202134|NCT00361218,2,likely_eligible,,1,1,1647,1525,0.003513,0,0,8
+agent,trec-202125|NCT00174655,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-202139|NCT04365998,2,not_eligible,Total bilirubinaemia level is equal or excess 100 μmol / L of the indication of phototherapy.,1,0,1260,2999,0.001625,0,0,14
+agent,trec-202157|NCT04145843,2,needs_review,,1,1,1487,581,0.003059,0,1,4
+agent,trec-202160|NCT04340934,2,not_eligible,Patients with active urinary tract infection or in retention of urine,1,0,931,1193,0.00069,0,1,9
+agent,trec-202152|NCT00098384,2,not_eligible,Enrolled and started on prophylaxis within 72 hours of arrival in Mexico,1,0,1391,1718,0.000998,0,0,20
+agent,trec-202175|NCT04620980,2,needs_review,,1,1,1442,1390,0.003488,0,0,7
+agent,trec-20215|NCT02124928,2,needs_review,,1,1,2018,1714,0.005034,0,0,9
+agent,trec-202112|NCT04577248,2,not_eligible,Transcatheter mitral or tricuspid valve therapy considered best option by heart-team decision,1,0,680,668,0.000402,0,1,5
+agent,trec-202124|NCT00427219,2,needs_review,,1,1,2236,1474,0.004932,0,0,11
+agent,trec-202133|NCT03390166,2,not_eligible,"Women who are not surgically sterile (hysterectomy or tubal ligation) or post-menopausal for more than one year must be willing to use effective contraceptive method to prevent pregnancy until Day 60 after vaccination. Effective methods include intrauterine device, hormonal contraceptives (oral, injectable, patch, implant, ring) or double barrier contraceptives (condom or diaphragm with spermicide). Women with credible history of abstinence may be enrolled at the discretion of the investigator",1,1,2344,2719,0.006247,0,1,18
+agent,trec-202141|NCT02051205,2,likely_eligible,,1,0,615,71,9.7e-05,0,0,1
+agent,trec-202171|NCT00531505,2,not_eligible,Previous enrollment in LABS-1 and LABS-2,1,1,1757,1777,0.005088,0,1,10
+agent,trec-20218|NCT01346020,2,needs_review,,1,1,1546,386,0.002956,0,0,3
+agent,trec-202138|NCT02473952,2,not_eligible,"Prednisone (up to 60 mg/day or equivalent) for at least 2 months prior to Screening, OR",1,0,1819,2183,0.001273,0,0,24
+agent,trec-202161|NCT02681640,2,needs_review,,1,1,1292,1287,0.002787,0,0,8
+agent,trec-202115|NCT01129167,2,not_eligible,Underwent surgical resection for adenocarcinoma at the Columbia University Medical Center between 2001-2009.,1,0,939,691,0.000439,0,0,3
+agent,trec-202148|NCT01519752,2,not_eligible,"If female and of child bearing potential, prepare to abstain from sexual intercourse or use a reliable method of contraception during the study {e.g., condom, IUD, oral, transdermal, injected or implanted hormonal contraceptives)and (must have used the same product for at least 30 days prior to the study start and use the same product throughout the duration of the study), transdermal or implanted hormonal contraceptives}",1,0,1181,1200,0.000718,0,0,9
+agent,trec-202166|NCT02725879,2,not_eligible,Healthy individuals 5 to 18 years old.,1,0,1368,2197,0.001235,0,0,17
+agent,trec-202128|NCT00495586,2,not_eligible,Criteria for hospitalisation,1,0,1008,1982,0.001092,0,0,15
+agent,trec-202111|NCT00463814,2,not_eligible,evidence of post-menopausal status or negative pregnancy test,1,0,754,1575,0.000863,0,0,7
+agent,trec-202116|NCT02927366,2,not_eligible,Idiopathic PAH,1,0,1798,2460,0.00141,0,0,16
+agent,trec-202130|NCT02013479,2,not_eligible,Serum-TPO-Ab ≥ 100 IU/mL measured within the last 12 months.,1,1,1965,1982,0.00643,0,1,16
+agent,trec-20211|NCT03224104,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-202170|NCT00613912,2,likely_eligible,,1,1,1381,772,0.002643,0,0,5
+agent,trec-202145|NCT00005783,2,needs_review,,1,1,1995,2196,0.007336,0,1,12
+agent,trec-202122|NCT04786041,2,likely_eligible,,1,0,618,401,0.000262,0,0,2
+agent,trec-202154|NCT00315393,2,not_eligible,Granulomatous inflammation within the wall of an artery or in the perivascular area on biopsy,1,1,2714,2552,0.009271,0,0,23
+agent,trec-202137|NCT00837785,2,needs_review,,1,1,1761,1402,0.004424,0,1,9
+agent,trec-202131|NCT02554565,1,needs_review,,1,1,1257,1295,0.003802,0,1,6
+agent,trec-202137|NCT00942591,1,not_eligible,> 3 Lesions on spinal or brain-MRI,1,0,999,1755,0.000977,0,1,14
+agent,trec-202173|NCT01746511,2,not_eligible,Any infant with bilirubin level within 2 mg/dL of exchange transfusion.,1,1,2096,2562,0.012446,0,1,10
+agent,trec-202154|NCT00001541,1,needs_review,,1,1,1986,1399,0.005532,0,1,10
+agent,trec-202127|NCT01055821,1,not_eligible,Chronically infected patients with Hepatitis C virus Genotype 1 (1a or 1b) with detectable viremia (HCV RNA in blood) for more than 6 months and naïve to treatment;,1,0,2232,3054,0.00175,0,0,23
+agent,trec-202114|NCT04839419,1,not_eligible,no treatment with CPAP nor NIV,1,0,869,463,0.000318,0,1,4
+agent,trec-20219|NCT00048490,1,not_eligible,"Patients are on a stable anti-convulsant regimen defined as unchanged medicines and dose modifications lower than 20% in the last month. Blood levels of anticonvulsants will be measured at the beginning of the study, prior to stimulation and after the study to assure that the type and dose of medication will remain constant.",1,0,1108,1933,0.001077,0,1,12
+agent,trec-202164|NCT02265237,1,not_eligible,Treatment-naive: Participant has never received antiviral treatment for hepatitis C infection OR,1,0,1393,1630,0.000954,0,0,12
+agent,trec-202143|NCT02423967,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-202175|NCT02098642,1,not_eligible,PD patients stage 3 H&Y with FOG,1,0,668,486,0.00031,0,0,2
+agent,trec-202116|NCT03139084,1,not_eligible,Idiopathic Primary Pulmonary Arterial Hypertension (IPAH),1,0,1440,1952,0.00112,0,1,16
+agent,trec-202162|NCT03027752,1,needs_review,,1,1,2300,1877,0.005525,0,1,14
+agent,trec-20211|NCT00683761,1,needs_review,,1,1,3368,2961,0.009824,0,1,17
+agent,trec-202165|NCT04682457,1,not_eligible,Adults with a clinical diagnosis of Type 1 diabetes within the previous 100 days.,1,0,829,1093,0.000629,0,1,7
+agent,trec-202151|NCT03506256,1,not_eligible,"Clinical signs of invasiveness such as fever (axillary body temperature >38 degrees Celsius), costovertebral pain or tenderness, rigors, nausea or vomiting",1,0,1099,1365,0.000792,0,0,13
+agent,trec-202128|NCT03018652,1,needs_review,,1,1,2359,2379,0.007268,0,1,17
+agent,trec-20214|NCT01314014,1,not_eligible,Group 1: (indolent histologies): Patients must have demonstrated relapsed or refractory disease to 1 prior treatment regimen. The maximum number of prior regimens used for treatment is not specified.,1,0,1927,2462,0.001424,0,2,24
+agent,trec-202130|NCT04249271,1,not_eligible,"previous infertility with known thyroidal function (TSH, anti-TPO)",1,0,785,1244,0.0007,0,0,6
+agent,trec-20218|NCT00001586,1,not_eligible,Risk Category: Low Risk,1,0,1381,2154,0.001215,0,0,15
+agent,trec-202123|NCT00292838,1,not_eligible,Steroid naive or on not more than 500 µg a day of beclomethasone or equivalent.,1,0,1027,1455,0.00083,0,1,12
+agent,trec-202124|NCT04831476,1,not_eligible,"Adult male patient with moderate to severe BPH symptoms receiving either monotherapy, dual medication as monoproducts or other stable combination and not responding adequately to treatment.",1,0,905,657,0.000419,0,0,3
+agent,trec-202111|NCT02178345,1,not_eligible,Thyroidectomy or lobectomy planned as definitive treatment for Thyroid Cancer or patients on active surveillance management approach,1,0,985,1741,0.000969,0,1,13
+agent,trec-202144|NCT04539522,1,not_eligible,Patients with Cobb angle greater than or equal to 10° and less than 45°.,1,0,897,1040,0.00061,0,1,10
+agent,trec-202115|NCT03085004,1,not_eligible,"Patients with a previously-detected pancreatic cyst(s) 2-5 cm in diameter which is consistent with a mucinous type cyst as per ASGE guidelines, including indeterminate type cysts.",1,0,1748,2065,0.001207,0,0,12
+agent,trec-202138|NCT03905473,1,needs_review,,1,1,1552,793,0.003812,0,0,5
+agent,trec-202141|NCT04677621,1,not_eligible,"Pre-operative inclusion criteria: A good response to levodopa is required in order to exclude patients with Parkinson's plus syndromes, and will be defined as a 30% improvement in parkinsonian motor signs based upon the Unified PD Rating Scale (UPDRS) motor examination subscore, following the administration of 1.5 times the typical dopaminergic dose during the screening neurological examination. Patients must also have PD for a minimum of 5 years duration.",1,0,965,1073,0.000633,0,1,7
+agent,trec-202132|NCT02685527,1,not_eligible,age under 18 years,0,0,0,0,0.0,2,1,3
+agent,trec-202129|NCT01945060,1,not_eligible,Participant did not start insulin at diagnosis but upon investigator review likely needed insulin (significant hyperglycemia that did not respond to oral agents) and did eventually require insulin that has been used continually,1,0,2027,2245,0.001325,0,1,24
+agent,trec-202122|NCT03754777,1,needs_review,,1,1,1663,1773,0.005991,0,0,10
+agent,trec-202158|NCT02848820,1,not_eligible,No guarding,1,0,1098,2280,0.00125,0,1,23
+agent,trec-202117|NCT03836053,1,not_eligible,"Pathologically-documented diagnosis of multiple myeloma that is relapsed or is refractory as defined by the following: Relapsed after 3 or more lines of prior therapy that must include a proteasome inhibitors (PI), an immunomodulators (IMiD), and a CD38-directed monoclonal antibody in any order during the course of treatment OR refractory to a PI, IMiD, and CD38-directed monoclonal antibody.",1,0,1465,1756,0.001025,0,1,14
+agent,trec-20212|NCT04514250,1,not_eligible,Impaired left ventricular function (ejection fraction <50%),0,0,0,0,0.0,14,2,16
+agent,trec-202126|NCT01339325,1,not_eligible,"no previous upper GI or right colonic surgery with severe adhesions gallstones with absence of clinical signs of acute cholecystitis, bile duct stones or pancreatitis.",1,0,920,1476,0.00083,0,1,9
+agent,trec-202159|NCT00710255,1,not_eligible,FEV1 > 70% predicted,1,0,774,1049,0.000602,0,1,10
+agent,trec-202145|NCT01702246,1,needs_review,,1,1,2250,3023,0.007912,0,1,16
+agent,trec-202139|NCT03599258,1,needs_review,,1,1,1966,1100,0.003813,0,0,7
+agent,trec-202125|NCT02666261,1,needs_review,,1,1,1606,1011,0.003835,0,0,7
+agent,trec-202136|NCT00349635,1,needs_review,,1,1,1344,311,0.002165,0,1,2
+agent,trec-202118|NCT04352257,1,not_eligible,urinary retention diabetes mellitus neurologic deficit LUTS medications prior lower urinary tract surgery concomitant bladder pathology small bladder capacity (< 150 ml) urethral stricture evident prostate carcinoma.,1,0,684,1195,0.000666,0,0,2
+agent,trec-202112|NCT04775108,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-202172|NCT03900585,1,needs_review,,1,1,1894,1292,0.004675,0,0,11
+agent,trec-202170|NCT00103415,1,needs_review,,1,1,1454,1410,0.004181,0,1,8
+agent,trec-202147|NCT04129125,1,not_eligible,"Large vessel occlusion of the intracranial internal carotid artery (ICA), middle cerebral artery (MCA)-M1 or M2 segments, basilar, or vertebral arteries as evidenced by MRA or CTA",1,0,1585,2146,0.001231,0,0,21
+agent,trec-202167|NCT01145781,1,needs_review,,1,1,1178,942,0.003439,0,1,7
+agent,trec-20216|NCT03462459,1,not_eligible,Currently receiving systemic antibiotics for a non-CDI condition with anticipated duration of no more than 2 weeks.,1,1,2461,3200,0.00925,0,0,18
+agent,trec-202134|NCT01138007,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-202161|NCT02481128,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-20213|NCT00526214,1,not_eligible,Secondary ICH due to trauma or aneurismal rupture or etc,1,0,844,1392,0.00078,0,0,8
+agent,trec-202153|NCT04054505,0,not_eligible,"Healthy volunteers whose circulating serum vitamin A1, E, B1,B2,B6,B12,C,D, Calcium, Iron, IGF-1 and FT-3 are within normal limits.",1,0,1037,650,0.000429,0,0,4
+agent,trec-202160|NCT04060589,1,needs_review,,1,1,2135,2233,0.006597,0,0,12
+agent,trec-202168|NCT02586402,1,not_eligible,hemolytic syndromes or coagulation disorder,1,0,1463,1957,0.001125,0,0,18
+agent,trec-20217|NCT02024347,1,not_eligible,"Decompensated liver cirrhosis, i.e. Child's B or C liver cirrhosis",1,0,1224,1962,0.001103,0,0,16
+agent,trec-202174|NCT02385188,0,not_eligible,"Non-invasive vulvar Paget's disease, primary or recurrence after earlier surgery;",1,0,1021,1427,0.000816,0,0,12
+agent,trec-202163|NCT02748525,0,not_eligible,No evidence of gallbladder stones on any prior anatomic imaging studies.,1,0,887,1113,0.000645,0,1,7
+agent,trec-202125|NCT04019678,0,not_eligible,Neoadjuvant chemotherapy performed,1,0,1051,2017,0.001114,0,1,15
+agent,trec-202116|NCT04518709,0,not_eligible,Patients with an age range of 1 day - 18 years,1,0,1291,2071,0.001165,0,0,16
+agent,trec-202120|NCT02269306,0,likely_eligible,,1,0,864,563,0.000368,0,1,2
+agent,trec-202171|NCT02701504,0,not_eligible,Patients with coronary artery disease scheduled to undergo non-urgent coronary artery bypass surgery,1,0,908,1134,0.000658,0,0,9
+agent,trec-20214|NCT00310128,0,not_eligible,"Follicular large B-cell lymphoma (follicular, grade 3)",1,0,1079,1261,0.000738,0,0,12
+agent,trec-202145|NCT00359840,0,not_eligible,patients diagnosed as solid tumor or malignant lymphoma,1,0,1009,1633,0.000917,0,0,12
+agent,trec-202154|NCT00753103,0,likely_eligible,,1,1,1705,1176,0.002913,0,0,5
+agent,trec-202139|NCT04447989,0,not_eligible,Criteria 3 and 4 define severe BPD for the purposes of this study,1,0,1547,2199,0.001254,0,3,23
+agent,trec-20213|NCT03788512,0,not_eligible,Diagnosed as ischemic stroke or transient ischemic attack (TIA).,1,0,939,1113,0.00065,0,0,6
+agent,trec-202144|NCT03487120,0,not_eligible,aged 19 or older,1,0,704,951,0.000546,0,0,7
+agent,trec-202130|NCT00397345,0,not_eligible,"Locally advanced or metastatic, histologically proven clear cell renal carcinoma.",1,0,1648,2425,0.001377,0,0,24
+agent,trec-202149|NCT00355030,0,not_eligible,male or female children with ISS,1,0,820,1227,0.000696,0,2,11
+agent,trec-20218|NCT01130402,0,not_eligible,Patients with previously untreated neck masses underwent neck US,1,0,789,737,0.000447,0,0,3
+agent,trec-202112|NCT01675440,0,not_eligible,"ii. mean gradient > 40 mmHg or jet velocity greater than 4.0 m/sec by either resting or dobutamine stress echocardiogram (if the LVEF < 50%), or simultaneous pressure recordings at cardiac catheterization either resting or with dobutamine stress (if the LVEF < 50%) AND iii. an initial aortic valve area of ≤ 0.8 cm2 (or aortic valve area index ≤0.5 cm2/m2) by resting echocardiogram or simultaneous pressure recordings at cardiac catheterization",0,0,0,0,0.0,20,1,21
+agent,trec-202142|NCT03244735,0,not_eligible,pregnancy or lactation,1,0,986,1063,0.00063,0,0,7
+agent,trec-202135|NCT01592708,0,not_eligible,Undergoing elective orthognathic surgery involving a maxillary osteotomy,1,0,835,1428,0.000798,0,0,11
+agent,trec-20217|NCT02353039,0,not_eligible,Patients with esophageal varix,1,0,1287,1823,0.00104,0,0,16
+agent,trec-202114|NCT02814045,0,not_eligible,Patients diagnosed of mild probable AD according to NIA-AA criteria (MMSE>20).,1,0,1645,2188,0.001259,0,0,15
+agent,trec-202111|NCT04396912,0,needs_review,,1,1,1428,1598,0.004196,0,0,6
+agent,trec-202138|NCT01056419,0,not_eligible,"Hyperthyroidism and moderate to severe Graves' ophthalmopathy within 6 months,",1,0,892,1256,0.000717,0,0,5
+agent,trec-202170|NCT00285584,0,not_eligible,Receiving treatment for depression with antidepressant medication for any length of time within the year prior to study entry,1,0,1279,1916,0.001086,0,0,16
+agent,trec-202173|NCT01682122,0,needs_review,,0,0,0,0,0.0,0,2,2
+agent,trec-202161|NCT04563507,0,not_eligible,Eligible for treatment with CDK4/6 + aromatase inhibitors,1,0,1564,2193,0.001253,0,3,23
+agent,trec-202140|NCT04650113,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-20211|NCT03174782,0,not_eligible,patients who require major lower extremity amputations,1,0,735,900,0.000523,0,0,2
+agent,trec-202113|NCT04155359,0,not_eligible,"For continued enrollment in the validation of the miR SentinelMales and females between the ages of 45 and 85 years of age BCR Test, previous malignancies including bladder cancer, treatment with chemotherapeutic of immunotherapeutic agents",1,0,1029,988,0.000597,0,0,8
+agent,trec-202137|NCT00028184,0,not_eligible,Patients with single ischemic hemispheric lesions at least 12 months after the stroke who had a severe paresis (below MRC grade 2) of the affected arm initially. An anatomical MRI scan will be acquired at the NIH if a recent one (within 6 months) is not available.,1,0,1395,2100,0.00119,0,0,14
+agent,trec-202143|NCT03395626,0,not_eligible,"Adults with the following criteria (1) If the symptoms are relieved by bowel movements and changes in the number of bowel movements with less than two stomach complaints or stomach complaints every three months (2), these two forms of bowel movements have started (3)",1,0,1483,2128,0.001212,0,0,17
+agent,trec-20219|NCT02885207,0,not_eligible,No evidence of injury (excluding temporal or hyperintensity of hippocampal sclerosis) on brain MRI with focus on regions of interest cuts.,1,0,1483,2121,0.001209,0,0,20
+agent,trec-202110|NCT00827398,0,not_eligible,Newly diagnosed acute grade II-IV GVHD or chronic GVHD with an acute pattern matching grade II-IV after allogeneic stem cell transplantation,1,0,999,1416,0.000808,0,0,8
+agent,trec-202156|NCT02357498,0,not_eligible,Patients with suspected nonfunctioning pituitary macroadenomas (≥ 1 cm) with planned transsphenoidal surgery,1,0,761,1175,0.000664,0,1,9
+agent,trec-202151|NCT04470583,0,not_eligible,COVID-19 infection,1,0,914,1682,0.000932,0,0,8
+agent,trec-202150|NCT01875640,0,not_eligible,"Patient clinical diagnosis of ambiguous genitalia (eg, 46,XX,Prader 2+; proximal hypospadias with uni/bilateral undescended testes) or sex chromosomes discordant with genital phenotype.",1,0,809,1413,0.000787,0,0,4
+agent,trec-202148|NCT02859519,0,not_eligible,Distal subungual onychomycosis (DSO) of at least one of the great toenail(s) affecting 20% to 60% of the target nail,1,0,1133,1690,0.000958,0,1,16
+agent,trec-202126|NCT04682860,0,not_eligible,Patients with watery stools starting in the last 2 weeks and 3 times in 24 hours and abdominal pain,1,1,1662,1315,0.003659,0,0,8
+agent,trec-202164|NCT03777969,0,not_eligible,Group 1: Patients with history of HBV-related clinical endpoint events,1,0,1409,2790,0.001536,0,0,17
+agent,trec-202119|NCT03734562,0,not_eligible,Prior ICD implantation,1,0,968,2055,0.001124,0,1,14
+agent,trec-202165|NCT01074801,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-202152|NCT02286245,0,not_eligible,Fever: temperature ≥ 38 ° C,1,0,907,991,0.000586,0,2,10
+agent,trec-202155|NCT04112381,0,not_eligible,Diagnosis of medication-refractory Essential Tremor,1,0,1051,1645,0.000928,0,0,16
+agent,trec-202167|NCT03178136,0,needs_review,,1,1,979,742,0.002042,0,0,2
+agent,trec-202160|NCT03630926,0,not_eligible,Males 18-80 years of age,0,0,0,0,0.0,11,2,13
+agent,trec-202129|NCT04756141,0,not_eligible,Patients with diagnosis of COVID-19 respiratory infection.,1,0,1270,1646,0.00095,0,0,14
+agent,trec-202166|NCT01622114,0,not_eligible,BMI > 27 kg/m².,0,0,0,0,0.0,10,1,11
+agent,trec-202134|NCT00809562,0,not_eligible,"at least 3 lifetime treatment failures, at least 2 of which must have occurred within the current depressive episode;",1,0,872,887,0.000531,0,1,8
+agent,trec-202169|NCT02124889,0,not_eligible,Planning to undergo a Roux En Y Gastric Bypass or Sleeve Gastrectomy at Wake Forest Baptist Health,1,0,659,1081,0.000606,0,0,6
+agent,trec-202117|NCT02312206,0,not_eligible,"Newly diagnosed, AL amyloidosis treatment naïve",1,0,893,1511,0.000845,0,1,11
+agent_v3,trec-202120|NCT02952885,2,not_eligible,"Adult patients (at least 18 years old) with confirmed acromegaly whose IGF-I levels are persistently but modestly (1.0 ULN < [IGF-1 serum level] < 1.5 ULN) elevated following medical therapy such as SSA, PEGV, cabergoline alone or in combination.",1,1,2238,2033,0.006188,0,0,12
+agent_v3,trec-20217|NCT02826005,2,likely_eligible,,1,0,850,465,0.000318,0,0,2
+agent_v3,trec-202127|NCT00028275,2,not_eligible,"Previous adequate therapy with alpha interferon and ribavirin without a sustained virological response. An adequate course of therapy is defined as at least 24 weeks of alpha interferon in starting doses of 3 million units thrice weekly and ribavirin in starting doses of at least 1000 mg daily. Patients who initiated therapy at these doses, but required dose modification due to side effects will also be eligible.",1,1,3138,2381,0.008181,0,0,15
+agent_v3,trec-202126|NCT02858986,2,needs_review,,1,1,1813,1912,0.00579,0,2,12
+agent_v3,trec-202159|NCT01914757,2,not_eligible,"History of physician-diagnosed asthma requiring treatment with medium-to-high dose ICS (>250µg fluticasone dry powder formulation equivalents total daily dose) and a LABA, for at least 12 months prior to Visit 1.",1,1,2129,1562,0.003804,0,1,10
+agent_v3,trec-20212|NCT03163329,2,needs_review,,1,1,1939,1180,0.003904,0,0,7
+agent_v3,trec-202114|NCT04570540,2,not_eligible,"Any medical, psychological or other condition impairing the patient's ability to provide informed consent.",1,1,1799,813,0.002878,0,3,8
+agent_v3,trec-202146|NCT00005739,2,needs_review,,1,1,1648,314,0.002463,0,0,2
+agent_v3,trec-202129|NCT01652911,2,not_eligible,Age less than 18 or greater than 68 years.,0,0,0,0,0.0,12,3,15
+agent_v3,trec-202156|NCT01000090,2,not_eligible,in treatment control,1,1,1171,1008,0.005248,0,0,6
+agent_v3,trec-202162|NCT00271076,2,needs_review,,1,2,3675,2446,0.009745,0,1,14
+agent_v3,trec-202142|NCT04604535,2,not_eligible,"Singleton pregnancies, between 24+0 to 36+6 weeks gestation with new onset gestational hypertension (defined by ISSHP2018 as new onset BP >140/90 and no evidence of proteinuria, biochemical or haematological abnormalities or fetal growth restriction) Or",1,1,2829,2707,0.005545,0,1,21
+agent_v3,trec-202123|NCT02363192,2,needs_review,,1,1,1936,1363,0.005452,0,1,11
+agent_v3,trec-202167|NCT00682552,2,needs_review,,1,1,1339,1472,0.00406,0,0,7
+agent_v3,trec-202165|NCT02893306,2,not_eligible,diagnosed performed at most 1 year before enrollment,1,1,1572,1428,0.004341,0,0,10
+agent_v3,trec-202117|NCT01142232,2,not_eligible,Phase II: Patients with myeloma undergoing a first high dose chemotherapy and stem cell transplantation after achieving at least stable disease following induction therapy. Any induction regimen prior to transplantation is allowed. No more than 2 prior lines of therapy prior to transplantation are allowed.,1,1,2010,2268,0.00398,0,0,14
+agent_v3,trec-202147|NCT00887328,2,not_eligible,NIHSS score of ≥ 4 - 26 with clinical signs of hemispheric infarction.,1,1,2199,1596,0.004548,0,1,10
+agent_v3,trec-202168|NCT01921816,2,needs_review,,1,1,1630,1100,0.004655,0,0,6
+agent_v3,trec-202134|NCT00361218,2,likely_eligible,,1,1,1647,1525,0.003513,0,0,8
+agent_v3,trec-202160|NCT04340934,2,not_eligible,Patients with active urinary tract infection or in retention of urine,1,1,1666,1267,0.0029,0,1,9
+agent_v3,trec-202157|NCT04145843,2,needs_review,,1,1,1487,581,0.003059,0,1,4
+agent_v3,trec-202125|NCT00174655,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-20216|NCT01241994,2,needs_review,,1,2,2785,2533,0.011993,0,1,13
+agent_v3,trec-20215|NCT02124928,2,needs_review,,1,1,2018,1714,0.005034,0,0,9
+agent_v3,trec-202175|NCT04620980,2,needs_review,,1,1,1442,1390,0.003488,0,0,7
+agent_v3,trec-202133|NCT03390166,2,not_eligible,"Women who are not surgically sterile (hysterectomy or tubal ligation) or post-menopausal for more than one year must be willing to use effective contraceptive method to prevent pregnancy until Day 60 after vaccination. Effective methods include intrauterine device, hormonal contraceptives (oral, injectable, patch, implant, ring) or double barrier contraceptives (condom or diaphragm with spermicide). Women with credible history of abstinence may be enrolled at the discretion of the investigator",1,1,2344,2719,0.006247,0,1,18
+agent_v3,trec-202124|NCT00427219,2,needs_review,,1,1,2236,1474,0.004932,0,0,11
+agent_v3,trec-202112|NCT04577248,2,not_eligible,Transcatheter mitral or tricuspid valve therapy considered best option by heart-team decision,1,1,1252,737,0.002236,0,1,5
+agent_v3,trec-202171|NCT00531505,2,not_eligible,Previous enrollment in LABS-1 and LABS-2,1,1,1757,1777,0.005088,0,1,10
+agent_v3,trec-202136|NCT04327375,2,not_eligible,"Endocrine diseases (diabetes mellitus, hypo or hyperthyroidism, hypopituitarism, etc.),",1,1,1520,2127,0.005745,0,1,11
+agent_v3,trec-202161|NCT02681640,2,needs_review,,1,1,1292,1287,0.002787,0,0,8
+agent_v3,trec-202141|NCT02051205,2,likely_eligible,,1,0,615,71,9.7e-05,0,0,1
+agent_v3,trec-20218|NCT01346020,2,needs_review,,1,1,1546,386,0.002956,0,0,3
+agent_v3,trec-202152|NCT00098384,2,not_eligible,Enrolled and started on prophylaxis within 72 hours of arrival in Mexico,1,1,2304,2086,0.006504,0,0,20
+agent_v3,trec-202166|NCT02725879,2,not_eligible,Healthy individuals 5 to 18 years old.,1,1,2132,2452,0.005313,0,0,17
+agent_v3,trec-202148|NCT01519752,2,needs_review,,1,2,2740,1449,0.006326,0,0,9
+agent_v3,trec-202115|NCT01129167,2,not_eligible,Underwent surgical resection for adenocarcinoma at the Columbia University Medical Center between 2001-2009.,1,1,1840,826,0.003591,0,0,3
+agent_v3,trec-202139|NCT04365998,2,needs_review,,1,2,2911,3819,0.013128,0,0,14
+agent_v3,trec-202138|NCT02473952,2,not_eligible,"Prednisone (up to 60 mg/day or equivalent) for at least 2 months prior to Screening, OR",1,1,2705,2735,0.008565,0,0,24
+agent_v3,trec-202130|NCT02013479,2,not_eligible,Serum-TPO-Ab ≥ 100 IU/mL measured within the last 12 months.,1,1,1965,1982,0.00643,0,1,16
+agent_v3,trec-202145|NCT00005783,2,needs_review,,1,1,1995,2196,0.007336,0,1,12
+agent_v3,trec-202154|NCT00315393,2,not_eligible,Granulomatous inflammation within the wall of an artery or in the perivascular area on biopsy,1,1,2714,2552,0.009271,0,0,23
+agent_v3,trec-202170|NCT00613912,2,likely_eligible,,1,1,1381,772,0.002643,0,0,5
+agent_v3,trec-20211|NCT03224104,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202137|NCT00837785,2,needs_review,,1,1,1761,1402,0.004424,0,1,9
+agent_v3,trec-202173|NCT01746511,2,not_eligible,Any infant with bilirubin level within 2 mg/dL of exchange transfusion.,1,1,2096,2562,0.012446,0,1,10
+agent_v3,trec-202122|NCT04786041,2,likely_eligible,,1,0,618,401,0.000262,0,0,2
+agent_v3,trec-202131|NCT02554565,1,needs_review,,1,1,1257,1295,0.003802,0,1,6
+agent_v3,trec-202137|NCT00942591,1,not_eligible,> 3 Lesions on spinal or brain-MRI,1,1,1654,1824,0.002977,0,1,14
+agent_v3,trec-202116|NCT02927366,2,not_eligible,Idiopathic PAH,1,1,2897,2659,0.005598,0,0,16
+agent_v3,trec-202154|NCT00001541,1,needs_review,,1,1,1986,1399,0.005532,0,1,10
+agent_v3,trec-202127|NCT01055821,1,not_eligible,Chronically infected patients with Hepatitis C virus Genotype 1 (1a or 1b) with detectable viremia (HCV RNA in blood) for more than 6 months and naïve to treatment;,1,1,2998,3174,0.004482,0,0,23
+agent_v3,trec-20211|NCT00683761,1,needs_review,,1,1,3368,2961,0.009824,0,1,17
+agent_v3,trec-202128|NCT00495586,2,not_eligible,Criteria for hospitalisation,1,1,1625,2283,0.005336,0,0,15
+agent_v3,trec-20219|NCT00048490,1,not_eligible,"Patients are on a stable anti-convulsant regimen defined as unchanged medicines and dose modifications lower than 20% in the last month. Blood levels of anticonvulsants will be measured at the beginning of the study, prior to stimulation and after the study to assure that the type and dose of medication will remain constant.",1,1,1937,2043,0.003835,0,1,12
+agent_v3,trec-202111|NCT00463814,2,needs_review,,1,2,2062,1981,0.007539,0,0,7
+agent_v3,trec-202162|NCT03027752,1,needs_review,,1,1,2300,1877,0.005525,0,1,14
+agent_v3,trec-202143|NCT02423967,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202114|NCT04839419,1,not_eligible,no treatment with CPAP nor NIV,1,1,1715,594,0.00332,0,1,4
+agent_v3,trec-202128|NCT03018652,1,needs_review,,1,1,2359,2379,0.007268,0,1,17
+agent_v3,trec-202175|NCT02098642,1,not_eligible,PD patients stage 3 H&Y with FOG,1,1,1259,556,0.002192,0,0,2
+agent_v3,trec-202165|NCT04682457,1,not_eligible,Adults with a clinical diagnosis of Type 1 diabetes within the previous 100 days.,1,1,1490,1152,0.002541,0,1,7
+agent_v3,trec-202164|NCT02265237,1,not_eligible,Treatment-naive: Participant has never received antiviral treatment for hepatitis C infection OR,1,1,2388,1844,0.005084,0,0,12
+agent_v3,trec-202151|NCT03506256,1,not_eligible,"Clinical signs of invasiveness such as fever (axillary body temperature >38 degrees Celsius), costovertebral pain or tenderness, rigors, nausea or vomiting",1,1,1796,1484,0.003376,0,0,13
+agent_v3,trec-202116|NCT03139084,1,not_eligible,Idiopathic Primary Pulmonary Arterial Hypertension (IPAH),1,1,2562,2331,0.007154,0,1,16
+agent_v3,trec-20218|NCT00001586,1,not_eligible,Risk Category: Low Risk,1,1,2220,2325,0.004603,0,0,15
+agent_v3,trec-20214|NCT01314014,1,not_eligible,Group 1: (indolent histologies): Patients must have demonstrated relapsed or refractory disease to 1 prior treatment regimen. The maximum number of prior regimens used for treatment is not specified.,1,1,2954,2716,0.006018,0,2,24
+agent_v3,trec-202111|NCT02178345,1,not_eligible,Thyroidectomy or lobectomy planned as definitive treatment for Thyroid Cancer or patients on active surveillance management approach,1,1,1594,1812,0.002897,0,1,13
+agent_v3,trec-202130|NCT04249271,1,not_eligible,"manifest thyroidal pathology, such as Graves disease",1,1,1466,1390,0.003522,0,0,6
+agent_v3,trec-202115|NCT03085004,1,not_eligible,"Patients with a previously-detected pancreatic cyst(s) 2-5 cm in diameter which is consistent with a mucinous type cyst as per ASGE guidelines, including indeterminate type cysts.",1,1,2826,2267,0.005383,0,0,12
+agent_v3,trec-202144|NCT04539522,1,not_eligible,Patients with Cobb angle greater than or equal to 10° and less than 45°.,1,1,1486,1124,0.002628,0,1,10
+agent_v3,trec-202138|NCT03905473,1,needs_review,,1,1,1552,793,0.003812,0,0,5
+agent_v3,trec-202124|NCT04831476,1,not_eligible,"Adult male patient with moderate to severe BPH symptoms receiving either monotherapy, dual medication as monoproducts or other stable combination and not responding adequately to treatment.",1,1,1714,724,0.002707,0,0,3
+agent_v3,trec-202122|NCT03754777,1,needs_review,,1,1,1663,1773,0.005991,0,0,10
+agent_v3,trec-202123|NCT00292838,1,not_eligible,Steroid naive or on not more than 500 µg a day of beclomethasone or equivalent.,1,1,1767,1851,0.00627,0,1,12
+agent_v3,trec-202132|NCT02685527,1,not_eligible,age under 18 years,0,0,0,0,0.0,2,1,3
+agent_v3,trec-202145|NCT01702246,1,needs_review,,1,1,2250,3023,0.007912,0,1,16
+agent_v3,trec-202129|NCT01945060,1,not_eligible,Participant did not start insulin at diagnosis but upon investigator review likely needed insulin (significant hyperglycemia that did not respond to oral agents) and did eventually require insulin that has been used continually,1,1,3046,2398,0.004893,0,1,24
+agent_v3,trec-202141|NCT04677621,1,not_eligible,"Pre-operative inclusion criteria: A good response to levodopa is required in order to exclude patients with Parkinson's plus syndromes, and will be defined as a 30% improvement in parkinsonian motor signs based upon the Unified PD Rating Scale (UPDRS) motor examination subscore, following the administration of 1.5 times the typical dopaminergic dose during the screening neurological examination. Patients must also have PD for a minimum of 5 years duration.",1,1,1715,1142,0.002823,0,1,7
+agent_v3,trec-202117|NCT03836053,1,not_eligible,"Renal function as follows: calculated or measured creatinine clearance ≥30 mL/min using the Cockcroft-Gault equation or via 24-hour urine collection with plasma and urine creatinine concentrations, respectively",1,1,2255,1882,0.003864,0,1,14
+agent_v3,trec-20212|NCT04514250,1,not_eligible,Impaired left ventricular function (ejection fraction <50%),0,0,0,0,0.0,14,2,16
+agent_v3,trec-202139|NCT03599258,1,needs_review,,1,1,1966,1100,0.003813,0,0,7
+agent_v3,trec-202125|NCT02666261,1,needs_review,,1,1,1606,1011,0.003835,0,0,7
+agent_v3,trec-202158|NCT02848820,1,not_eligible,No guarding,1,1,1789,2560,0.005432,0,1,23
+agent_v3,trec-20216|NCT03462459,1,not_eligible,Currently receiving systemic antibiotics for a non-CDI condition with anticipated duration of no more than 2 weeks.,1,1,2461,3200,0.00925,0,0,18
+agent_v3,trec-202136|NCT00349635,1,needs_review,,1,1,1344,311,0.002165,0,1,2
+agent_v3,trec-202159|NCT00710255,1,not_eligible,FEV1 > 70% predicted,1,1,1359,1174,0.003022,0,1,10
+agent_v3,trec-202172|NCT03900585,1,needs_review,,1,1,1894,1292,0.004675,0,0,11
+agent_v3,trec-202112|NCT04775108,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202170|NCT00103415,1,needs_review,,1,1,1454,1410,0.004181,0,1,8
+agent_v3,trec-202167|NCT01145781,1,needs_review,,1,1,1178,942,0.003439,0,1,7
+agent_v3,trec-202160|NCT04060589,1,needs_review,,1,1,2135,2233,0.006597,0,0,12
+agent_v3,trec-202118|NCT04352257,1,not_eligible,urinary retention diabetes mellitus neurologic deficit LUTS medications prior lower urinary tract surgery concomitant bladder pathology small bladder capacity (< 150 ml) urethral stricture evident prostate carcinoma.,1,1,1337,1281,0.002832,0,0,2
+agent_v3,trec-202126|NCT01339325,1,not_eligible,"no previous upper GI or right colonic surgery with severe adhesions gallstones with absence of clinical signs of acute cholecystitis, bile duct stones or pancreatitis.",1,1,1691,1632,0.003932,0,1,9
+agent_v3,trec-202134|NCT01138007,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202161|NCT02481128,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202147|NCT04129125,1,not_eligible,"Large vessel occlusion of the intracranial internal carotid artery (ICA), middle cerebral artery (MCA)-M1 or M2 segments, basilar, or vertebral arteries as evidenced by MRA or CTA",1,1,2430,2209,0.003551,0,0,21
+agent_v3,trec-20213|NCT00526214,1,not_eligible,Secondary ICH due to trauma or aneurismal rupture or etc,1,1,1475,1596,0.004082,0,0,8
+agent_v3,trec-202168|NCT02586402,1,not_eligible,hemolytic syndromes or coagulation disorder,1,1,2266,2149,0.004651,0,0,18
+agent_v3,trec-202153|NCT04054505,0,not_eligible,"Healthy volunteers whose circulating serum vitamin A1, E, B1,B2,B6,B12,C,D, Calcium, Iron, IGF-1 and FT-3 are within normal limits.",1,1,2074,881,0.004813,0,0,4
+agent_v3,trec-20217|NCT02024347,1,not_eligible,"Decompensated liver cirrhosis, i.e. Child's B or C liver cirrhosis",1,1,2066,2155,0.004717,0,0,16
+agent_v3,trec-202125|NCT04019678,0,not_eligible,Neoadjuvant chemotherapy performed,1,1,1701,2145,0.003694,0,1,15
+agent_v3,trec-202120|NCT02269306,0,likely_eligible,,1,0,864,563,0.000368,0,1,2
+agent_v3,trec-202116|NCT04518709,0,not_eligible,Patients with an age range of 1 day - 18 years,1,1,2201,2241,0.004685,0,0,16
+agent_v3,trec-202174|NCT02385188,0,not_eligible,"Non-invasive vulvar Paget's disease, primary or recurrence after earlier surgery;",1,1,1662,1485,0.002678,0,0,12
+agent_v3,trec-202163|NCT02748525,0,not_eligible,No evidence of gallbladder stones on any prior anatomic imaging studies.,1,1,1619,1245,0.003429,0,1,7
+agent_v3,trec-202171|NCT02701504,0,not_eligible,Patients with coronary artery disease scheduled to undergo non-urgent coronary artery bypass surgery,1,1,1623,1204,0.002788,0,0,9
+agent_v3,trec-202154|NCT00753103,0,likely_eligible,,1,1,1705,1176,0.002913,0,0,5
+agent_v3,trec-202145|NCT00359840,0,not_eligible,patients diagnosed as solid tumor or malignant lymphoma,1,1,1810,1864,0.004829,0,0,12
+agent_v3,trec-202139|NCT04447989,0,not_eligible,Criteria 3 and 4 define severe BPD for the purposes of this study,1,1,2538,2443,0.005676,0,3,23
+agent_v3,trec-20214|NCT00310128,0,not_eligible,"Follicular large B-cell lymphoma (follicular, grade 3)",1,1,2039,1691,0.006958,0,0,12
+agent_v3,trec-202130|NCT00397345,0,not_eligible,"Locally advanced or metastatic, histologically proven clear cell renal carcinoma.",1,1,2560,2722,0.006171,0,0,24
+agent_v3,trec-202144|NCT03487120,0,not_eligible,aged 19 or older,1,1,1297,1062,0.002842,0,0,7
+agent_v3,trec-202149|NCT00355030,0,not_eligible,male or female children with ISS,1,1,1477,1423,0.003969,0,2,11
+agent_v3,trec-20213|NCT03788512,0,not_eligible,Diagnosed as ischemic stroke or transient ischemic attack (TIA).,1,1,1804,1331,0.00456,0,0,6
+agent_v3,trec-20218|NCT01130402,0,not_eligible,Patients with previously untreated neck masses underwent neck US,1,1,1537,819,0.002763,0,0,3
+agent_v3,trec-202112|NCT01675440,0,not_eligible,"ii. mean gradient > 40 mmHg or jet velocity greater than 4.0 m/sec by either resting or dobutamine stress echocardiogram (if the LVEF < 50%), or simultaneous pressure recordings at cardiac catheterization either resting or with dobutamine stress (if the LVEF < 50%) AND iii. an initial aortic valve area of ≤ 0.8 cm2 (or aortic valve area index ≤0.5 cm2/m2) by resting echocardiogram or simultaneous pressure recordings at cardiac catheterization",0,0,0,0,0.0,20,1,21
+agent_v3,trec-20217|NCT02353039,0,not_eligible,Patients with esophageal varix,1,1,2059,1924,0.003594,0,0,16
+agent_v3,trec-202111|NCT04396912,0,needs_review,,1,1,1428,1598,0.004196,0,0,6
+agent_v3,trec-202135|NCT01592708,0,not_eligible,Undergoing elective orthognathic surgery involving a maxillary osteotomy,1,1,1438,1492,0.002644,0,0,11
+agent_v3,trec-202142|NCT03244735,0,not_eligible,pregnancy or lactation,1,1,1831,1199,0.00368,0,0,7
+agent_v3,trec-202114|NCT02814045,0,not_eligible,Previous diagnosis of OSA.,1,1,2703,2489,0.006385,0,0,15
+agent_v3,trec-202170|NCT00285584,0,not_eligible,Receiving treatment for depression with antidepressant medication for any length of time within the year prior to study entry,1,1,1932,2037,0.003602,0,0,16
+agent_v3,trec-20211|NCT03174782,0,not_eligible,patients who require major lower extremity amputations,1,1,1386,962,0.002446,0,0,2
+agent_v3,trec-202173|NCT01682122,0,needs_review,,0,0,0,0,0.0,0,2,2
+agent_v3,trec-202138|NCT01056419,0,not_eligible,"Hyperthyroidism and moderate to severe Graves' ophthalmopathy within 6 months,",1,1,1742,1502,0.004877,0,0,5
+agent_v3,trec-202140|NCT04650113,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202161|NCT04563507,0,not_eligible,Eligible for treatment with CDK4/6 + aromatase inhibitors,1,1,2352,2524,0.006139,0,3,23
+agent_v3,trec-202137|NCT00028184,0,not_eligible,Patients with single ischemic hemispheric lesions at least 12 months after the stroke who had a severe paresis (below MRC grade 2) of the affected arm initially. An anatomical MRI scan will be acquired at the NIH if a recent one (within 6 months) is not available.,1,1,2226,2260,0.004452,0,0,14
+agent_v3,trec-202113|NCT04155359,0,not_eligible,"For continued enrollment in the validation of the miR SentinelMales and females between the ages of 45 and 85 years of age BCR Test, previous malignancies including bladder cancer, treatment with chemotherapeutic of immunotherapeutic agents",1,1,1861,1077,0.003151,0,0,8
+agent_v3,trec-202143|NCT03395626,0,not_eligible,"Adults with the following criteria (1) If the symptoms are relieved by bowel movements and changes in the number of bowel movements with less than two stomach complaints or stomach complaints every three months (2), these two forms of bowel movements have started (3)",1,1,2256,2382,0.005298,0,0,17
+agent_v3,trec-202151|NCT04470583,0,not_eligible,COVID-19 infection,1,1,1592,1816,0.003628,0,0,8
+agent_v3,trec-202110|NCT00827398,0,not_eligible,Newly diagnosed acute grade II-IV GVHD or chronic GVHD with an acute pattern matching grade II-IV after allogeneic stem cell transplantation,1,1,1897,1621,0.004654,0,0,8
+agent_v3,trec-20219|NCT02885207,0,not_eligible,No evidence of injury (excluding temporal or hyperintensity of hippocampal sclerosis) on brain MRI with focus on regions of interest cuts.,1,1,2461,2409,0.006045,0,0,20
+agent_v3,trec-202150|NCT01875640,0,not_eligible,"Patient clinical diagnosis of ambiguous genitalia (eg, 46,XX,Prader 2+; proximal hypospadias with uni/bilateral undescended testes) or sex chromosomes discordant with genital phenotype.",1,1,1454,1491,0.002857,0,0,4
+agent_v3,trec-202156|NCT02357498,0,not_eligible,Patients with suspected nonfunctioning pituitary macroadenomas (≥ 1 cm) with planned transsphenoidal surgery,1,1,1360,1305,0.003162,0,1,9
+agent_v3,trec-202126|NCT04682860,0,not_eligible,Patients with watery stools starting in the last 2 weeks and 3 times in 24 hours and abdominal pain,1,1,1662,1315,0.003659,0,0,8
+agent_v3,trec-202148|NCT02859519,0,not_eligible,Distal subungual onychomycosis (DSO) of at least one of the great toenail(s) affecting 20% to 60% of the target nail,1,1,1799,1751,0.0029,0,1,16
+agent_v3,trec-202119|NCT03734562,0,not_eligible,Prior ICD implantation,1,1,1621,2127,0.00315,0,1,14
+agent_v3,trec-202155|NCT04112381,0,not_eligible,Diagnosis of medication-refractory Essential Tremor,1,1,1724,1767,0.003494,0,0,16
+agent_v3,trec-202165|NCT01074801,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202167|NCT03178136,0,needs_review,,1,1,979,742,0.002042,0,0,2
+agent_v3,trec-202164|NCT03777969,0,not_eligible,Group 1: Patients with history of HBV-related clinical endpoint events,1,1,2295,3038,0.005788,0,0,17
+agent_v3,trec-202152|NCT02286245,0,not_eligible,Fever: temperature ≥ 38 ° C,1,1,1638,1093,0.003068,0,2,10
+agent_v3,trec-202160|NCT03630926,0,not_eligible,Males 18-80 years of age,0,0,0,0,0.0,11,2,13
+agent_v3,trec-202169|NCT02124889,0,not_eligible,Planning to undergo a Roux En Y Gastric Bypass or Sleeve Gastrectomy at Wake Forest Baptist Health,1,1,1174,1144,0.002266,0,0,6
+agent_v3,trec-202166|NCT01622114,0,not_eligible,BMI > 27 kg/m².,0,0,0,0,0.0,10,1,11
+agent_v3,trec-202134|NCT00809562,0,not_eligible,"at least 3 lifetime treatment failures, at least 2 of which must have occurred within the current depressive episode;",1,1,1549,952,0.002535,0,1,8
+agent_v3,trec-202129|NCT04756141,0,not_eligible,Diagnosis of medication (steroid) induced hyperglycemia (persistent glucose more than 180 mg/dl).,1,1,2235,1802,0.00444,0,0,14
+agent_v3,trec-202117|NCT02312206,0,not_eligible,"Newly diagnosed, AL amyloidosis treatment naïve",1,1,1584,1758,0.004697,0,1,11
+b5,trec-20217|NCT02826005,2,likely_eligible,,1,0,850,465,0.000318,0,0,2
+b5,trec-202127|NCT00028275,2,needs_review,,1,0,1779,1950,0.001153,0,0,15
+b5,trec-202120|NCT02952885,2,needs_review,,1,0,1229,1714,0.00098,0,0,12
+b5,trec-202114|NCT04570540,2,not_eligible,"Any medical, psychological or other condition impairing the patient's ability to provide informed consent.",1,0,1017,1253,0.000728,0,0,8
+b5,trec-202156|NCT01000090,2,not_eligible,in treatment control,1,0,626,630,0.000378,0,0,6
+b5,trec-20212|NCT03163329,2,needs_review,,1,0,1032,1033,0.00062,0,0,7
+b5,trec-202126|NCT02858986,2,needs_review,,1,0,979,1431,0.000813,0,0,12
+b5,trec-202146|NCT00005739,2,needs_review,,1,0,836,251,0.000209,0,0,2
+b5,trec-202159|NCT01914757,2,not_eligible,"Documented treatment with ICS and LABA for at least 3 months prior to Visit 1 with or without oral corticosteroids and additional asthma controllers. The ICS and LABA can be parts of a combination product or given by separate inhalers. The ICS dose must be greater than or equal to 500 μg/day fluticasone propionate dry powder formulation or equivalent daily. For ICS/LABA combination preparations, the mid-strength approved maintenance dose in the local country will meet this ICS criterion.",1,0,1364,1439,0.000856,0,0,10
+b5,trec-202162|NCT00271076,2,not_eligible,Women of childbearing potential must have a negative pregnancy test within 7 days prior to treatment.,1,0,1574,2257,0.001286,0,0,14
+b5,trec-202165|NCT02893306,2,not_eligible,differential diagnosis of Type 1 Diabetes,1,0,866,1204,0.000689,0,0,10
+b5,trec-202117|NCT01142232,2,not_eligible,Phase I: Patients with diagnosis of multiple myeloma at any stage of disease undergoing high dose chemotherapy and stem cell transplantation.,1,0,1288,2134,0.001196,0,0,14
+b5,trec-20216|NCT01241994,2,not_eligible,Patients with progressive acute pathology (neoplasia…),1,0,1084,1680,0.000948,0,0,13
+b5,trec-202167|NCT00682552,2,needs_review,,1,0,720,1260,0.000702,0,0,7
+b5,trec-202123|NCT02363192,2,needs_review,,1,0,1062,1106,0.000659,0,0,11
+b5,trec-202139|NCT04365998,2,not_eligible,Total bilirubinaemia level is equal or excess 100 μmol / L of the indication of phototherapy.,1,0,1260,2999,0.001625,0,0,14
+b5,trec-202129|NCT01652911,2,not_eligible,History of non-adherence to prescribed regimens.,1,0,1709,1970,0.001156,0,0,15
+b5,trec-202168|NCT01921816,2,needs_review,,1,0,815,848,0.000505,0,0,6
+b5,trec-202134|NCT00361218,2,needs_review,,1,0,901,1402,0.000791,0,0,8
+b5,trec-202142|NCT04604535,2,not_eligible,"Singleton pregnancies, between 24+0 to 36+6 weeks gestation with new onset gestational hypertension (defined by ISSHP2018 as new onset BP >140/90 and no evidence of proteinuria, biochemical or haematological abnormalities or fetal growth restriction) Or",1,0,1835,2615,0.001491,0,0,21
+b5,trec-202147|NCT00887328,2,not_eligible,NIHSS score of ≥ 4 - 26 with clinical signs of hemispheric infarction.,1,0,1418,1227,0.000755,0,0,10
+b5,trec-202157|NCT04145843,2,needs_review,,1,0,773,537,0.000346,0,0,4
+b5,trec-202152|NCT00098384,2,not_eligible,Enrolled and started on prophylaxis within 72 hours of arrival in Mexico,1,0,1391,1718,0.000998,0,0,20
+b5,trec-20215|NCT02124928,2,needs_review,,1,0,1066,1486,0.00085,0,0,9
+b5,trec-202175|NCT04620980,2,needs_review,,1,0,798,1240,0.0007,0,0,7
+b5,trec-202160|NCT04340934,2,not_eligible,Patients with active urinary tract infection or in retention of urine,1,0,954,1404,0.000797,0,0,9
+b5,trec-202124|NCT00427219,2,needs_review,,1,0,1276,1248,0.000752,0,0,11
+b5,trec-202136|NCT04327375,2,not_eligible,"Endocrine diseases (diabetes mellitus, hypo or hyperthyroidism, hypopituitarism, etc.),",1,0,874,1539,0.000857,0,0,11
+b5,trec-202112|NCT04577248,2,not_eligible,Transcatheter mitral or tricuspid valve therapy considered best option by heart-team decision,1,0,701,871,0.000506,0,0,5
+b5,trec-202138|NCT02473952,2,not_eligible,"Prednisone (up to 60 mg/day or equivalent) for at least 2 months prior to Screening, OR",1,0,1819,2183,0.001273,0,0,24
+b5,trec-202161|NCT02681640,2,needs_review,,1,0,717,1190,0.000667,0,0,8
+b5,trec-202141|NCT02051205,2,likely_eligible,,1,0,615,71,9.7e-05,0,0,1
+b5,trec-20218|NCT01346020,2,needs_review,,1,0,783,264,0.00021,0,0,3
+b5,trec-202166|NCT02725879,2,not_eligible,Healthy individuals 5 to 18 years old.,1,0,1368,2197,0.001235,0,0,17
+b5,trec-202148|NCT01519752,2,not_eligible,"If female and of child bearing potential, prepare to abstain from sexual intercourse or use a reliable method of contraception during the study {e.g., condom, IUD, oral, transdermal, injected or implanted hormonal contraceptives)and (must have used the same product for at least 30 days prior to the study start and use the same product throughout the duration of the study), transdermal or implanted hormonal contraceptives}",1,0,1181,1200,0.000718,0,0,9
+b5,trec-202115|NCT01129167,2,not_eligible,Underwent surgical resection for adenocarcinoma at the Columbia University Medical Center between 2001-2009.,1,0,939,691,0.000439,0,0,3
+b5,trec-202128|NCT00495586,2,not_eligible,Criteria for hospitalisation,1,0,1008,1982,0.001092,0,0,15
+b5,trec-202111|NCT00463814,2,not_eligible,evidence of post-menopausal status or negative pregnancy test,1,0,754,1575,0.000863,0,0,7
+b5,trec-202116|NCT02927366,2,not_eligible,Idiopathic PAH,1,0,1798,2460,0.00141,0,0,16
+b5,trec-202171|NCT00531505,2,needs_review,,1,0,969,1368,0.000781,0,0,10
+b5,trec-202133|NCT03390166,2,not_eligible,Receipt of any non-study vaccine within four weeks prior to enrollment or refusal to postpone receipt of such vaccines until after the Day 21 visit.,1,0,1473,2738,0.001516,0,0,18
+b5,trec-202154|NCT00315393,2,needs_review,,1,0,1539,1974,0.001141,0,0,23
+b5,trec-202170|NCT00613912,2,needs_review,,1,0,731,679,0.000413,0,0,5
+b5,trec-202125|NCT00174655,2,not_eligible,"Histologically proven breast cancer. Interval between definitive surgery that includes axillary lymph node dissection and registration must be less than 60 days. A representative sample of the primary tumor (either blocks or slides) must be sent to the operational office, for central pathology reviews, after patients randomization.",1,0,1938,2883,0.001635,0,0,24
+b5,trec-202130|NCT02013479,2,needs_review,,1,0,1135,1704,0.000965,0,0,16
+b5,trec-202145|NCT00005783,2,needs_review,,1,0,1041,1332,0.00077,0,0,12
+b5,trec-202122|NCT04786041,2,likely_eligible,,1,0,618,401,0.000262,0,0,2
+b5,trec-202137|NCT00837785,2,needs_review,,1,0,1041,1275,0.000742,0,0,9
+b5,trec-202131|NCT02554565,1,needs_review,,1,0,669,960,0.000547,0,0,6
+b5,trec-202127|NCT01055821,1,not_eligible,Chronically infected patients with Hepatitis C virus Genotype 1 (1a or 1b) with detectable viremia (HCV RNA in blood) for more than 6 months and naïve to treatment;,1,0,2232,3054,0.00175,0,0,23
+b5,trec-202173|NCT01746511,2,needs_review,,1,0,1288,2153,0.001205,0,0,10
+b5,trec-20211|NCT03224104,2,not_eligible,"Newly diagnosed glioblastoma or anaplastic astrocytoma, IDH1R132H-non-mutant by immunohistochemistry locally assessed, with FFPE tissue available for central MGMT testing and optional biomarker studies (treatment allocation will be performed based on centrally assessed MGMT result)",1,0,1396,2375,0.001327,0,0,12
+b5,trec-202154|NCT00001541,1,needs_review,,1,0,1042,1213,0.000711,0,0,10
+b5,trec-202137|NCT00942591,1,not_eligible,> 3 Lesions on spinal or brain-MRI,1,0,1020,1408,0.000806,0,0,14
+b5,trec-202164|NCT02265237,1,not_eligible,Treatment-naive: Participant has never received antiviral treatment for hepatitis C infection OR,1,0,1393,1630,0.000954,0,0,12
+b5,trec-202114|NCT04839419,1,not_eligible,no treatment with CPAP nor NIV,1,0,890,740,0.000459,0,0,4
+b5,trec-20219|NCT00048490,1,not_eligible,"Patients are on a stable anti-convulsant regimen defined as unchanged medicines and dose modifications lower than 20% in the last month. Blood levels of anticonvulsants will be measured at the beginning of the study, prior to stimulation and after the study to assure that the type and dose of medication will remain constant.",1,0,1135,1558,0.000892,0,0,12
+b5,trec-202143|NCT02423967,1,not_eligible,Eligible children between aged 1 and 18 years must have had Clostridium difficile infection that has not been eradicated despite at least two courses of antibiotics ( either metronidazole or vancomycin).,1,0,763,649,0.000401,0,0,7
+b5,trec-202175|NCT02098642,1,not_eligible,PD patients stage 3 H&Y with FOG,1,0,668,486,0.00031,0,0,2
+b5,trec-20211|NCT00683761,1,needs_review,,1,0,1820,2230,0.001297,0,0,17
+b5,trec-202116|NCT03139084,1,not_eligible,Male or females between 18 to 75 years of age at inclusion,1,0,1470,2112,0.001203,0,0,16
+b5,trec-202151|NCT03506256,1,not_eligible,"Clinical signs of invasiveness such as fever (axillary body temperature >38 degrees Celsius), costovertebral pain or tenderness, rigors, nausea or vomiting",1,0,1099,1365,0.000792,0,0,13
+b5,trec-202162|NCT03027752,1,needs_review,,1,0,1298,2044,0.001152,0,0,14
+b5,trec-20218|NCT00001586,1,not_eligible,Risk Category: Low Risk,1,0,1381,2154,0.001215,0,0,15
+b5,trec-202130|NCT04249271,1,not_eligible,"previous infertility with known thyroidal function (TSH, anti-TPO)",1,0,785,1244,0.0007,0,0,6
+b5,trec-202165|NCT04682457,1,not_eligible,Adults with a clinical diagnosis of Type 1 diabetes within the previous 100 days.,1,0,916,1697,0.00094,0,0,7
+b5,trec-202128|NCT03018652,1,needs_review,,1,0,1400,2110,0.001195,0,0,17
+b5,trec-202115|NCT03085004,1,not_eligible,"Patients with a previously-detected pancreatic cyst(s) 2-5 cm in diameter which is consistent with a mucinous type cyst as per ASGE guidelines, including indeterminate type cysts.",1,0,1748,2065,0.001207,0,0,12
+b5,trec-202124|NCT04831476,1,not_eligible,"Adult male patient with moderate to severe BPH symptoms receiving either monotherapy, dual medication as monoproducts or other stable combination and not responding adequately to treatment.",1,0,905,657,0.000419,0,0,3
+b5,trec-202123|NCT00292838,1,not_eligible,Steroid naive or on not more than 500 µg a day of beclomethasone or equivalent.,1,0,1047,1733,0.000971,0,0,12
+b5,trec-20214|NCT01314014,1,not_eligible,Group 1: (indolent histologies): Patients must have demonstrated relapsed or refractory disease to 1 prior treatment regimen. The maximum number of prior regimens used for treatment is not specified.,1,0,1968,2562,0.001478,0,0,24
+b5,trec-202138|NCT03905473,1,needs_review,,1,0,786,603,0.00038,0,0,5
+b5,trec-202144|NCT04539522,1,not_eligible,Patients with Cobb angle greater than or equal to 10° and less than 45°.,1,0,915,1136,0.00066,0,0,10
+b5,trec-202122|NCT03754777,1,needs_review,,1,0,869,1412,0.000793,0,0,10
+b5,trec-202111|NCT02178345,1,not_eligible,Thyroidectomy or lobectomy planned as definitive treatment for Thyroid Cancer or patients on active surveillance management approach,1,0,1003,1496,0.000848,0,0,13
+b5,trec-202141|NCT04677621,1,not_eligible,"Pre-operative inclusion criteria: A good response to levodopa is required in order to exclude patients with Parkinson's plus syndromes, and will be defined as a 30% improvement in parkinsonian motor signs based upon the Unified PD Rating Scale (UPDRS) motor examination subscore, following the administration of 1.5 times the typical dopaminergic dose during the screening neurological examination. Patients must also have PD for a minimum of 5 years duration.",1,0,1153,1135,0.000683,0,0,7
+b5,trec-202132|NCT02685527,1,not_eligible,age under 18 years,1,0,732,675,0.000411,0,0,3
+b5,trec-202129|NCT01945060,1,not_eligible,Participant did not start insulin at diagnosis but upon investigator review likely needed insulin (significant hyperglycemia that did not respond to oral agents) and did eventually require insulin that has been used continually,1,0,2070,2448,0.001431,0,0,24
+b5,trec-202158|NCT02848820,1,not_eligible,No guarding,1,0,1116,2098,0.001161,0,0,23
+b5,trec-202117|NCT03836053,1,not_eligible,"Renal function as follows: calculated or measured creatinine clearance ≥30 mL/min using the Cockcroft-Gault equation or via 24-hour urine collection with plasma and urine creatinine concentrations, respectively",1,0,1491,1934,0.001116,0,0,14
+b5,trec-202145|NCT01702246,1,needs_review,,1,0,1235,2217,0.001232,0,0,16
+b5,trec-202139|NCT03599258,1,needs_review,,1,0,1097,951,0.000585,0,0,7
+b5,trec-202125|NCT02666261,1,needs_review,,1,0,883,822,0.000499,0,0,7
+b5,trec-202118|NCT04352257,1,not_eligible,urinary retention diabetes mellitus neurologic deficit LUTS medications prior lower urinary tract surgery concomitant bladder pathology small bladder capacity (< 150 ml) urethral stricture evident prostate carcinoma.,1,0,684,1195,0.000666,0,0,2
+b5,trec-20216|NCT03462459,1,needs_review,,1,0,1374,2638,0.001456,0,0,18
+b5,trec-202126|NCT01339325,1,not_eligible,"no previous upper GI or right colonic surgery with severe adhesions gallstones with absence of clinical signs of acute cholecystitis, bile duct stones or pancreatitis.",1,0,935,1577,0.000882,0,0,9
+b5,trec-202147|NCT04129125,1,not_eligible,"Large vessel occlusion of the intracranial internal carotid artery (ICA), middle cerebral artery (MCA)-M1 or M2 segments, basilar, or vertebral arteries as evidenced by MRA or CTA",1,0,1585,2146,0.001231,0,0,21
+b5,trec-202172|NCT03900585,1,needs_review,,1,0,1123,1042,0.000633,0,0,11
+b5,trec-202159|NCT00710255,1,not_eligible,FEV1 > 70% predicted,1,0,794,1267,0.000713,0,0,10
+b5,trec-202136|NCT00349635,1,not_eligible,"Both genders, BMI ≥ 30 kg/m² and <40 kg/m².",1,0,711,438,0.00029,0,0,2
+b5,trec-202112|NCT04775108,1,not_eligible,Subjects of age ≥ 60 years;,1,0,867,787,0.00048,0,0,8
+b5,trec-202160|NCT04060589,1,needs_review,,1,0,1133,1879,0.001053,0,0,12
+b5,trec-20213|NCT00526214,1,not_eligible,Secondary ICH due to trauma or aneurismal rupture or etc,1,0,844,1392,0.00078,0,0,8
+b5,trec-202168|NCT02586402,1,not_eligible,hemolytic syndromes or coagulation disorder,1,0,1463,1957,0.001125,0,0,18
+b5,trec-202167|NCT01145781,1,needs_review,,1,0,670,688,0.000411,0,0,7
+b5,trec-202170|NCT00103415,1,not_eligible,Not able to do exercise,1,0,778,1238,0.000697,0,0,8
+b5,trec-20217|NCT02024347,1,not_eligible,"Decompensated liver cirrhosis, i.e. Child's B or C liver cirrhosis",1,0,1224,1962,0.001103,0,0,16
+b5,trec-202153|NCT04054505,0,not_eligible,"Healthy volunteers whose circulating serum vitamin A1, E, B1,B2,B6,B12,C,D, Calcium, Iron, IGF-1 and FT-3 are within normal limits.",1,0,1037,650,0.000429,0,0,4
+b5,trec-20212|NCT04514250,1,not_eligible,Age ≥ 50 years,1,0,1556,1977,0.001144,0,0,16
+b5,trec-202116|NCT04518709,0,not_eligible,Patients with an age range of 1 day - 18 years,1,0,1291,2071,0.001165,0,0,16
+b5,trec-202174|NCT02385188,0,not_eligible,"Non-invasive vulvar Paget's disease, primary or recurrence after earlier surgery;",1,0,1021,1427,0.000816,0,0,12
+b5,trec-202163|NCT02748525,0,not_eligible,Patients with evidence of gallbladder stones on other imaging modalities.,1,0,910,1045,0.000614,0,0,7
+b5,trec-202161|NCT02481128,1,not_eligible,"extensive ductal carcinoma in situ as verified by core cut biopsy (at least 5 cm or at least 2,5 cm and G3 grading)",1,0,1070,2229,0.001221,0,0,19
+b5,trec-202171|NCT02701504,0,not_eligible,Patients with coronary artery disease scheduled to undergo non-urgent coronary artery bypass surgery,1,0,908,1134,0.000658,0,0,9
+b5,trec-20214|NCT00310128,0,not_eligible,"Follicular large B-cell lymphoma (follicular, grade 3)",1,0,1079,1261,0.000738,0,0,12
+b5,trec-202145|NCT00359840,0,not_eligible,patients diagnosed as solid tumor or malignant lymphoma,1,0,1009,1633,0.000917,0,0,12
+b5,trec-202134|NCT01138007,1,not_eligible,Subject must have the current depressive episode's duration of >=8 weeks but <24 months.,1,0,2173,2586,0.00151,0,0,24
+b5,trec-202154|NCT00753103,0,needs_review,,1,0,926,1105,0.000645,0,0,5
+b5,trec-202130|NCT00397345,0,not_eligible,"Locally advanced or metastatic, histologically proven clear cell renal carcinoma.",1,0,1648,2425,0.001377,0,0,24
+b5,trec-20213|NCT03788512,0,not_eligible,Diagnosed as ischemic stroke or transient ischemic attack (TIA).,1,0,939,1113,0.00065,0,0,6
+b5,trec-202120|NCT02269306,0,needs_review,,1,0,1039,978,0.000593,0,0,2
+b5,trec-202144|NCT03487120,0,not_eligible,aged 19 or older,1,0,704,951,0.000546,0,0,7
+b5,trec-20218|NCT01130402,0,not_eligible,Patients with previously untreated neck masses underwent neck US,1,0,789,737,0.000447,0,0,3
+b5,trec-202114|NCT02814045,0,not_eligible,Patients diagnosed of mild probable AD according to NIA-AA criteria (MMSE>20).,1,0,1645,2188,0.001259,0,0,15
+b5,trec-20217|NCT02353039,0,not_eligible,Patients with esophageal varix,1,0,1287,1823,0.00104,0,0,16
+b5,trec-202135|NCT01592708,0,not_eligible,Undergoing elective orthognathic surgery involving a maxillary osteotomy,1,0,835,1428,0.000798,0,0,11
+b5,trec-202125|NCT04019678,0,not_eligible,Neoadjuvant chemotherapy performed,1,0,1073,2228,0.001221,0,0,15
+b5,trec-202142|NCT03244735,0,not_eligible,pregnancy or lactation,1,0,986,1063,0.00063,0,0,7
+b5,trec-202111|NCT04396912,0,needs_review,,1,0,755,1390,0.000771,0,0,6
+b5,trec-202170|NCT00285584,0,not_eligible,Receiving treatment for depression with antidepressant medication for any length of time within the year prior to study entry,1,0,1279,1916,0.001086,0,0,16
+b5,trec-202149|NCT00355030,0,not_eligible,male or female children with ISS,1,0,957,1456,0.000824,0,0,11
+b5,trec-202138|NCT01056419,0,not_eligible,"Hyperthyroidism and moderate to severe Graves' ophthalmopathy within 6 months,",1,0,892,1256,0.000717,0,0,5
+b5,trec-20211|NCT03174782,0,not_eligible,patients who require major lower extremity amputations,1,0,735,900,0.000523,0,0,2
+b5,trec-202137|NCT00028184,0,not_eligible,Patients with single ischemic hemispheric lesions at least 12 months after the stroke who had a severe paresis (below MRC grade 2) of the affected arm initially. An anatomical MRI scan will be acquired at the NIH if a recent one (within 6 months) is not available.,1,0,1395,2100,0.00119,0,0,14
+b5,trec-202139|NCT04447989,0,not_eligible,< 29 weeks gestational age at birth,1,0,1695,2434,0.001386,0,0,23
+b5,trec-202143|NCT03395626,0,not_eligible,"Adults with the following criteria (1) If the symptoms are relieved by bowel movements and changes in the number of bowel movements with less than two stomach complaints or stomach complaints every three months (2), these two forms of bowel movements have started (3)",1,0,1483,2128,0.001212,0,0,17
+b5,trec-202173|NCT01682122,0,not_eligible,"Infants with gestational age > or = 35weeks and birth weight > 2500g, who are hemodynamically stable, have no cardiorespiratory abnormalities and have no evidence of sepsis. If a blood culture was drawn due to the presence of maternal risk factors (e.g. maternal fever, prolonged rupture of membranes), patients will be included only if the blood culture result is negative and in case of intrapartum antibiotic treatment, ancillary blood tests (CBC with differential, CRP) are also within the normal range",1,0,963,638,0.000415,0,0,2
+b5,trec-202113|NCT04155359,0,not_eligible,"For continued enrollment in the validation of the miR SentinelMales and females between the ages of 45 and 85 years of age BCR Test, previous malignancies including bladder cancer, treatment with chemotherapeutic of immunotherapeutic agents",1,0,1029,988,0.000597,0,0,8
+b5,trec-20219|NCT02885207,0,not_eligible,No evidence of injury (excluding temporal or hyperintensity of hippocampal sclerosis) on brain MRI with focus on regions of interest cuts.,1,0,1483,2121,0.001209,0,0,20
+b5,trec-202110|NCT00827398,0,not_eligible,Newly diagnosed acute grade II-IV GVHD or chronic GVHD with an acute pattern matching grade II-IV after allogeneic stem cell transplantation,1,0,999,1416,0.000808,0,0,8
+b5,trec-202151|NCT04470583,0,not_eligible,COVID-19 infection,1,0,914,1682,0.000932,0,0,8
+b5,trec-202112|NCT01675440,0,not_eligible,"Subject must have co-morbidities such that one cardiologist and two cardiac surgeons agree that medical factors preclude operation, based on a conclusion that the probability of death or serious morbidity exceeds the probability of meaningful improvement. Specifically, the predicted operative risk of death or serious, irreversible morbidity is ≥ 50% at 30 days.",1,0,2121,2156,0.00129,0,0,21
+b5,trec-202150|NCT01875640,0,not_eligible,"Patient clinical diagnosis of ambiguous genitalia (eg, 46,XX,Prader 2+; proximal hypospadias with uni/bilateral undescended testes) or sex chromosomes discordant with genital phenotype.",1,0,809,1413,0.000787,0,0,4
+b5,trec-202164|NCT03777969,0,not_eligible,Group 1: Patients with history of HBV-related clinical endpoint events,1,0,1409,2790,0.001536,0,0,17
+b5,trec-202161|NCT04563507,0,not_eligible,Eligible for treatment with CDK4/6 + aromatase inhibitors,1,0,1727,2633,0.001489,0,0,23
+b5,trec-202156|NCT02357498,0,not_eligible,Patients with suspected nonfunctioning pituitary macroadenomas (≥ 1 cm) with planned transsphenoidal surgery,1,0,783,1380,0.000768,0,0,9
+b5,trec-202126|NCT04682860,0,needs_review,,1,0,880,1173,0.000674,0,0,8
+b5,trec-202155|NCT04112381,0,not_eligible,Diagnosis of medication-refractory Essential Tremor,1,0,1051,1645,0.000928,0,0,16
+b5,trec-202140|NCT04650113,0,not_eligible,Medically free children who will be able and cooperative in all steps of the study.,1,0,1001,1984,0.001092,0,0,7
+b5,trec-202129|NCT04756141,0,not_eligible,Patients with diagnosis of COVID-19 respiratory infection.,1,0,1270,1646,0.00095,0,0,14
+b5,trec-202148|NCT02859519,0,not_eligible,Distal subungual onychomycosis (DSO) of at least one of the great toenail(s) affecting 20% to 60% of the target nail,1,0,1157,1821,0.001026,0,0,16
+b5,trec-202167|NCT03178136,0,needs_review,,1,0,511,670,0.000386,0,0,2
+b5,trec-202169|NCT02124889,0,not_eligible,Planning to undergo a Roux En Y Gastric Bypass or Sleeve Gastrectomy at Wake Forest Baptist Health,1,0,659,1081,0.000606,0,0,6
+b5,trec-202119|NCT03734562,0,not_eligible,Prior ICD implantation,1,0,985,1661,0.000929,0,0,14
+b5,trec-202152|NCT02286245,0,not_eligible,Fever: temperature ≥ 38 ° C,1,0,951,1150,0.00067,0,0,10
+b5,trec-202134|NCT00809562,0,not_eligible,"at least 3 lifetime treatment failures, at least 2 of which must have occurred within the current depressive episode;",1,0,896,900,0.00054,0,0,8
+b5,trec-202165|NCT01074801,0,not_eligible,The subject is between 12 and 18 years of age (inclusive),1,0,1101,1619,0.00092,0,0,12
+b5,trec-202117|NCT02312206,0,not_eligible,"Newly diagnosed, AL amyloidosis treatment naïve",1,0,913,1662,0.000922,0,0,11
+b5,trec-202160|NCT03630926,0,not_eligible,Subjects with prostate cancer,1,0,1110,1592,0.000907,0,0,13
+b5,trec-202166|NCT01622114,0,not_eligible,Healthy females between the ages of 18-40 (inclusive),1,0,962,1484,0.000838,0,0,11
+b4,trec-202159|NCT01914757,2,not_eligible,"History of physician-diagnosed asthma requiring treatment with medium-to-high dose ICS (>250µg fluticasone dry powder formulation equivalents total daily dose) and a LABA, for at least 12 months prior to Visit 1.",0,1,1364,485,0.007578,0,0,10
+b4,trec-202126|NCT02858986,2,needs_review,,0,1,979,505,0.007008,0,0,12
+b4,trec-202120|NCT02952885,2,not_eligible,"Adult patients (at least 18 years old) with confirmed acromegaly whose IGF-I levels are persistently but modestly (1.0 ULN < [IGF-1 serum level] < 1.5 ULN) elevated following medical therapy such as SSA, PEGV, cabergoline alone or in combination.",0,1,1229,569,0.008148,0,0,12
+b4,trec-202127|NCT00028275,2,not_eligible,"Previous adequate therapy with alpha interferon and ribavirin without a sustained virological response. An adequate course of therapy is defined as at least 24 weeks of alpha interferon in starting doses of 3 million units thrice weekly and ribavirin in starting doses of at least 1000 mg daily. Patients who initiated therapy at these doses, but required dose modification due to side effects will also be eligible.",0,1,1779,632,0.009878,0,0,15
+b4,trec-20217|NCT02826005,2,likely_eligible,,0,1,850,136,0.00306,0,0,2
+b4,trec-202114|NCT04570540,2,not_eligible,"Any medical, psychological or other condition impairing the patient's ability to provide informed consent.",0,1,1017,343,0.005464,0,0,8
+b4,trec-20212|NCT03163329,2,needs_review,,0,1,1032,325,0.005314,0,0,7
+b4,trec-202162|NCT00271076,2,needs_review,,0,1,1574,632,0.009468,0,0,14
+b4,trec-202146|NCT00005739,2,needs_review,,0,1,836,117,0.002842,0,0,2
+b4,trec-202156|NCT01000090,2,not_eligible,in treatment control,0,1,626,724,0.008492,0,0,6
+b4,trec-202142|NCT04604535,2,not_eligible,"Singleton pregnancies, between 24+0 to 36+6 weeks gestation with new onset gestational hypertension (defined by ISSHP2018 as new onset BP >140/90 and no evidence of proteinuria, biochemical or haematological abnormalities or fetal growth restriction) Or",0,1,1835,803,0.0117,0,0,21
+b4,trec-202129|NCT01652911,2,not_eligible,History of non-adherence to prescribed regimens.,0,1,1709,630,0.009718,0,0,15
+b4,trec-20216|NCT01241994,2,needs_review,,0,1,1084,562,0.007788,0,0,13
+b4,trec-202165|NCT02893306,2,not_eligible,diagnosed performed at most 1 year before enrollment,0,1,866,441,0.006142,0,0,10
+b4,trec-202123|NCT02363192,2,needs_review,,0,1,1062,484,0.006964,0,0,11
+b4,trec-202167|NCT00682552,2,needs_review,,0,1,720,336,0.0048,0,0,7
+b4,trec-202147|NCT00887328,2,needs_review,,0,1,1418,489,0.007726,0,0,10
+b4,trec-202168|NCT01921816,2,needs_review,,0,1,815,252,0.00415,0,0,6
+b4,trec-202117|NCT01142232,2,not_eligible,Phase II: Patients with myeloma undergoing a first high dose chemotherapy and stem cell transplantation after achieving at least stable disease following induction therapy. Any induction regimen prior to transplantation is allowed. No more than 2 prior lines of therapy prior to transplantation are allowed.,0,1,1288,701,0.009586,0,0,14
+b4,trec-202136|NCT04327375,2,needs_review,,0,1,874,438,0.006128,0,0,11
+b4,trec-202134|NCT00361218,2,needs_review,,0,1,901,386,0.005662,0,0,8
+b4,trec-202160|NCT04340934,2,not_eligible,Patients with active urinary tract infection or in retention of urine,0,1,954,415,0.006058,0,0,9
+b4,trec-202157|NCT04145843,2,needs_review,,0,1,773,197,0.003516,0,0,4
+b4,trec-202139|NCT04365998,2,not_eligible,Minor relative,0,1,1260,711,0.00963,0,0,14
+b4,trec-202175|NCT04620980,2,needs_review,,0,1,798,338,0.004976,0,0,7
+b4,trec-20215|NCT02124928,2,not_eligible,symptomatic stenosis of internal carotid artery >60%,0,1,1066,432,0.006452,0,0,9
+b4,trec-202152|NCT00098384,2,not_eligible,Enrolled and started on prophylaxis within 72 hours of arrival in Mexico,0,1,1391,732,0.010102,0,0,20
+b4,trec-202125|NCT00174655,2,not_eligible,"Definitive surgical treatment must be either mastectomy or breast conserving surgery, with axillary lymph node dissection (not sampling) for operable breast cancer (clinical T1-3, N0-1, M0). Margins of resected specimen from definitive surgery must be histologically free of invasive adenocarcinoma and ductal carcinoma in situ (DCIS). Lobular carcinoma in-situ does not count as a positive margin. Patients with histologically-documented infiltration of the skin (pT4) will not be eligible. Patients who have a breast conserving procedure with a positive margin may become eligible if they subsequently undergo adequate resection or mastectomy with clear margins.",0,1,1938,944,0.013316,0,0,24
+b4,trec-202112|NCT04577248,2,not_eligible,Transcatheter mitral or tricuspid valve therapy considered best option by heart-team decision,0,1,701,239,0.003792,0,0,5
+b4,trec-202133|NCT03390166,2,needs_review,,0,1,1473,739,0.010336,0,0,18
+b4,trec-202124|NCT00427219,2,needs_review,,0,1,1276,509,0.007642,0,0,11
+b4,trec-202171|NCT00531505,2,not_eligible,Previous enrollment in LABS-1 and LABS-2,0,1,969,473,0.006668,0,0,10
+b4,trec-202141|NCT02051205,2,likely_eligible,,0,1,615,83,0.00206,0,0,1
+b4,trec-20218|NCT01346020,2,needs_review,,0,1,783,165,0.003216,0,0,3
+b4,trec-202161|NCT02681640,2,needs_review,,0,1,717,381,0.005244,0,0,8
+b4,trec-202138|NCT02473952,2,not_eligible,"Prednisone (up to 60 mg/day or equivalent) for at least 2 months prior to Screening, OR",0,1,1819,869,0.012328,0,0,24
+b4,trec-202115|NCT01129167,2,not_eligible,Underwent surgical resection for adenocarcinoma at the Columbia University Medical Center between 2001-2009.,0,1,939,184,0.003718,0,0,3
+b4,trec-202148|NCT01519752,2,needs_review,,0,1,1181,394,0.006302,0,0,9
+b4,trec-202166|NCT02725879,2,not_eligible,Healthy individuals 5 to 18 years old.,0,1,1368,748,0.010216,0,0,17
+b4,trec-202111|NCT00463814,2,needs_review,,0,1,754,369,0.005198,0,0,7
+b4,trec-202128|NCT00495586,2,needs_review,,0,1,1008,678,0.008796,0,0,15
+b4,trec-202130|NCT02013479,2,not_eligible,Serum-TPO-Ab ≥ 100 IU/mL measured within the last 12 months.,0,1,1135,712,0.00939,0,0,16
+b4,trec-202145|NCT00005783,2,needs_review,,0,1,1041,517,0.007252,0,0,12
+b4,trec-202116|NCT02927366,2,not_eligible,Idiopathic PAH,0,1,1798,780,0.011396,0,0,16
+b4,trec-202170|NCT00613912,2,needs_review,,0,1,731,273,0.004192,0,0,5
+b4,trec-202137|NCT00837785,2,needs_review,,0,1,1041,420,0.006282,0,0,9
+b4,trec-20211|NCT03224104,2,not_eligible,"Newly diagnosed glioblastoma or anaplastic astrocytoma, IDH1R132H-non-mutant by immunohistochemistry locally assessed, with FFPE tissue available for central MGMT testing and optional biomarker studies (treatment allocation will be performed based on centrally assessed MGMT result)",0,1,1396,564,0.008432,0,0,12
+b4,trec-202154|NCT00315393,2,needs_review,,0,1,1539,1042,0.013498,0,0,23
+b4,trec-202122|NCT04786041,2,likely_eligible,,0,1,618,104,0.002276,0,0,2
+b4,trec-202173|NCT01746511,2,needs_review,,0,1,1288,524,0.007816,0,0,10
+b4,trec-202131|NCT02554565,1,needs_review,,0,1,669,269,0.004028,0,0,6
+b4,trec-202154|NCT00001541,1,needs_review,,0,1,1042,423,0.006314,0,0,10
+b4,trec-202137|NCT00942591,1,needs_review,,0,1,1020,596,0.008,0,0,14
+b4,trec-20219|NCT00048490,1,not_eligible,"Patients are on a stable anti-convulsant regimen defined as unchanged medicines and dose modifications lower than 20% in the last month. Blood levels of anticonvulsants will be measured at the beginning of the study, prior to stimulation and after the study to assure that the type and dose of medication will remain constant.",0,1,1135,555,0.00782,0,0,12
+b4,trec-202114|NCT04839419,1,not_eligible,no treatment with CPAP nor NIV,0,1,890,196,0.00374,0,0,4
+b4,trec-202127|NCT01055821,1,not_eligible,Chronically infected patients with Hepatitis C virus Genotype 1 (1a or 1b) with detectable viremia (HCV RNA in blood) for more than 6 months and naïve to treatment;,0,1,2232,999,0.014454,0,0,23
+b4,trec-20211|NCT00683761,1,not_eligible,"Have a negative serum pregnancy test within 14 days of study drug administration, if female and of child bearing potential.",0,1,1820,709,0.01073,0,0,17
+b4,trec-202164|NCT02265237,1,not_eligible,Treatment-naive: Participant has never received antiviral treatment for hepatitis C infection OR,0,1,1393,589,0.008676,0,0,12
+b4,trec-202175|NCT02098642,1,not_eligible,PD patients stage 3 H&Y with FOG,0,1,668,139,0.002726,0,0,2
+b4,trec-202162|NCT03027752,1,needs_review,,0,1,1298,567,0.008266,0,0,14
+b4,trec-202116|NCT03139084,1,not_eligible,Male or females between 18 to 75 years of age at inclusion,0,1,1470,743,0.01037,0,0,16
+b4,trec-202143|NCT02423967,1,not_eligible,Eligible children between aged 1 and 18 years must have had Clostridium difficile infection that has not been eradicated despite at least two courses of antibiotics ( either metronidazole or vancomycin).,0,1,763,322,0.004746,0,0,7
+b4,trec-202128|NCT03018652,1,needs_review,,0,1,1400,704,0.00984,0,0,17
+b4,trec-202151|NCT03506256,1,not_eligible,"Clinical signs of invasiveness such as fever (axillary body temperature >38 degrees Celsius), costovertebral pain or tenderness, rigors, nausea or vomiting",0,1,1099,511,0.007308,0,0,13
+b4,trec-202165|NCT04682457,1,not_eligible,Adults with a clinical diagnosis of Type 1 diabetes within the previous 100 days.,0,1,916,762,0.009452,0,0,7
+b4,trec-202130|NCT04249271,1,needs_review,,0,1,785,330,0.00487,0,0,6
+b4,trec-20214|NCT01314014,1,not_eligible,Group 1: (indolent histologies): Patients must have demonstrated relapsed or refractory disease to 1 prior treatment regimen. The maximum number of prior regimens used for treatment is not specified.,0,1,1968,971,0.013646,0,0,24
+b4,trec-20218|NCT00001586,1,not_eligible,Risk Category: Low Risk,0,1,1381,742,0.010182,0,0,15
+b4,trec-202123|NCT00292838,1,not_eligible,Steroid naive or on not more than 500 µg a day of beclomethasone or equivalent.,0,1,1047,572,0.007814,0,0,12
+b4,trec-202124|NCT04831476,1,not_eligible,"Adult male patient with moderate to severe BPH symptoms receiving either monotherapy, dual medication as monoproducts or other stable combination and not responding adequately to treatment.",0,1,905,165,0.00346,0,0,3
+b4,trec-202115|NCT03085004,1,not_eligible,"Patients with a previously-detected pancreatic cyst(s) 2-5 cm in diameter which is consistent with a mucinous type cyst as per ASGE guidelines, including indeterminate type cysts.",0,1,1748,569,0.009186,0,0,12
+b4,trec-202111|NCT02178345,1,not_eligible,Thyroidectomy or lobectomy planned as definitive treatment for Thyroid Cancer or patients on active surveillance management approach,0,1,1003,593,0.007936,0,0,13
+b4,trec-202138|NCT03905473,1,needs_review,,0,1,786,231,0.003882,0,0,5
+b4,trec-202144|NCT04539522,1,not_eligible,Patients with Cobb angle greater than or equal to 10° and less than 45°.,0,1,915,442,0.00625,0,0,10
+b4,trec-202141|NCT04677621,1,not_eligible,"Pre-operative inclusion criteria: A good response to levodopa is required in order to exclude patients with Parkinson's plus syndromes, and will be defined as a 30% improvement in parkinsonian motor signs based upon the Unified PD Rating Scale (UPDRS) motor examination subscore, following the administration of 1.5 times the typical dopaminergic dose during the screening neurological examination. Patients must also have PD for a minimum of 5 years duration.",0,1,1153,372,0.006026,0,0,7
+b4,trec-202122|NCT03754777,1,needs_review,,0,1,869,456,0.006298,0,0,10
+b4,trec-202129|NCT01945060,1,not_eligible,No data are available from the time of diagnosis but the participant has a convincing history of medical care and biochemical parameters consistent with T1DM,0,1,2070,902,0.01316,0,0,24
+b4,trec-202132|NCT02685527,1,not_eligible,age under 18 years,0,1,732,172,0.003184,0,0,3
+b4,trec-202158|NCT02848820,1,not_eligible,No guarding,0,1,1116,862,0.010852,0,0,23
+b4,trec-202126|NCT01339325,1,not_eligible,"no previous upper GI or right colonic surgery with severe adhesions gallstones with absence of clinical signs of acute cholecystitis, bile duct stones or pancreatitis.",0,1,935,462,0.00649,0,0,9
+b4,trec-202117|NCT03836053,1,not_eligible,"Renal function as follows: calculated or measured creatinine clearance ≥30 mL/min using the Cockcroft-Gault equation or via 24-hour urine collection with plasma and urine creatinine concentrations, respectively",0,1,1491,576,0.008742,0,0,14
+b4,trec-202145|NCT01702246,1,needs_review,,0,1,1235,676,0.00923,0,0,16
+b4,trec-202159|NCT00710255,1,not_eligible,FEV1 > 70% predicted,0,1,794,445,0.006038,0,0,10
+b4,trec-202125|NCT02666261,1,needs_review,,0,1,883,330,0.005066,0,0,7
+b4,trec-202118|NCT04352257,1,not_eligible,urinary retention diabetes mellitus neurologic deficit LUTS medications prior lower urinary tract surgery concomitant bladder pathology small bladder capacity (< 150 ml) urethral stricture evident prostate carcinoma.,0,1,684,122,0.002588,0,0,2
+b4,trec-202139|NCT03599258,1,needs_review,,0,1,1097,348,0.005674,0,0,7
+b4,trec-20212|NCT04514250,1,not_eligible,Age ≥ 50 years,0,1,1556,740,0.010512,0,0,16
+b4,trec-202136|NCT00349635,1,not_eligible,"Both genders, BMI ≥ 30 kg/m² and <40 kg/m².",0,1,711,372,0.005142,0,0,2
+b4,trec-20216|NCT03462459,1,not_eligible,Current use of oral vancomycin,0,1,1374,817,0.010918,0,0,18
+b4,trec-202172|NCT03900585,1,needs_review,,0,1,1123,497,0.007216,0,0,11
+b4,trec-202147|NCT04129125,1,not_eligible,"Large vessel occlusion of the intracranial internal carotid artery (ICA), middle cerebral artery (MCA)-M1 or M2 segments, basilar, or vertebral arteries as evidenced by MRA or CTA",0,1,1585,824,0.01141,0,0,21
+b4,trec-202112|NCT04775108,1,not_eligible,Subjects of age ≥ 60 years;,0,1,867,340,0.005134,0,0,8
+b4,trec-202167|NCT01145781,1,needs_review,,0,1,670,316,0.0045,0,0,7
+b4,trec-202170|NCT00103415,1,needs_review,,0,1,778,380,0.005356,0,0,8
+b4,trec-20213|NCT00526214,1,not_eligible,Secondary ICH due to trauma or aneurismal rupture or etc,0,1,844,366,0.005348,0,0,8
+b4,trec-202160|NCT04060589,1,needs_review,,0,1,1133,544,0.007706,0,0,12
+b4,trec-202168|NCT02586402,1,not_eligible,hemolytic syndromes or coagulation disorder,0,1,1463,754,0.010466,0,0,18
+b4,trec-202153|NCT04054505,0,not_eligible,"Healthy volunteers whose circulating serum vitamin A1, E, B1,B2,B6,B12,C,D, Calcium, Iron, IGF-1 and FT-3 are within normal limits.",0,1,1037,231,0.004384,0,0,4
+b4,trec-202134|NCT01138007,1,not_eligible,Subject must have the current depressive episode's duration of >=8 weeks but <24 months.,0,1,2173,924,0.013586,0,0,24
+b4,trec-20217|NCT02024347,1,not_eligible,"Decompensated liver cirrhosis, i.e. Child's B or C liver cirrhosis",0,1,1224,683,0.009278,0,0,16
+b4,trec-202161|NCT02481128,1,not_eligible,"extensive ductal carcinoma in situ as verified by core cut biopsy (at least 5 cm or at least 2,5 cm and G3 grading)",0,1,1070,787,0.01001,0,0,19
+b4,trec-202125|NCT04019678,0,not_eligible,Neoadjuvant chemotherapy performed,0,1,1073,704,0.009186,0,0,15
+b4,trec-202163|NCT02748525,0,not_eligible,No evidence of gallbladder stones on any prior anatomic imaging studies.,0,1,910,319,0.00501,0,0,7
+b4,trec-202174|NCT02385188,0,not_eligible,"Non-invasive vulvar Paget's disease, primary or recurrence after earlier surgery;",0,1,1021,490,0.006942,0,0,12
+b4,trec-202116|NCT04518709,0,not_eligible,Patients with an age range of 1 day - 18 years,0,1,1291,675,0.009332,0,0,16
+b4,trec-202120|NCT02269306,0,not_eligible,"Patients having one or more of these criteria were excluded; Age <18 years or >40 years, body mass index (BMI) <18.5 kg/m2 or >35 kg/m2, pregnancy, endocrine disorders, systemic disease, current or previous (within the last 3 months) use of oral contraceptives, glucocorticoids, antiandrogens, ovulation induction or dopaminergic agents, use of antidiabetes, antiobesity drugs or history of tubal or ovarian surgery.",0,1,1039,145,0.003528,0,0,2
+b4,trec-202171|NCT02701504,0,not_eligible,Patients with coronary artery disease scheduled to undergo non-urgent coronary artery bypass surgery,0,1,908,421,0.006026,0,0,9
+b4,trec-20214|NCT00310128,0,not_eligible,"Follicular large B-cell lymphoma (follicular, grade 3)",0,1,1079,628,0.008438,0,0,12
+b4,trec-202145|NCT00359840,0,not_eligible,patients diagnosed as solid tumor or malignant lymphoma,0,1,1009,560,0.007618,0,0,12
+b4,trec-202154|NCT00753103,0,likely_eligible,,0,1,926,287,0.004722,0,0,5
+b4,trec-20213|NCT03788512,0,not_eligible,Diagnosed as ischemic stroke or transient ischemic attack (TIA).,0,1,939,312,0.004998,0,0,6
+b4,trec-202139|NCT04447989,0,not_eligible,< 29 weeks gestational age at birth,0,1,1695,961,0.013,0,0,23
+b4,trec-202149|NCT00355030,0,not_eligible,male or female children with ISS,0,1,957,486,0.006774,0,0,11
+b4,trec-20218|NCT01130402,0,not_eligible,Patients with previously untreated neck masses underwent neck US,0,1,789,194,0.003518,0,0,3
+b4,trec-202144|NCT03487120,0,not_eligible,aged 19 or older,0,1,704,347,0.004878,0,0,7
+b4,trec-202130|NCT00397345,0,not_eligible,"Locally advanced or metastatic, histologically proven clear cell renal carcinoma.",0,1,1648,934,0.012636,0,0,24
+b4,trec-202135|NCT01592708,0,not_eligible,Undergoing elective orthognathic surgery involving a maxillary osteotomy,0,1,835,471,0.00638,0,0,11
+b4,trec-202114|NCT02814045,0,not_eligible,Previous diagnosis of OSA.,0,1,1645,674,0.01003,0,0,15
+b4,trec-20217|NCT02353039,0,not_eligible,Patients with esophageal varix,0,1,1287,728,0.009854,0,0,16
+b4,trec-202111|NCT04396912,0,needs_review,,0,1,755,253,0.00404,0,0,6
+b4,trec-202112|NCT01675440,0,not_eligible,"Subject must have co-morbidities such that one cardiologist and two cardiac surgeons agree that medical factors preclude operation, based on a conclusion that the probability of death or serious morbidity exceeds the probability of meaningful improvement. Specifically, the predicted operative risk of death or serious, irreversible morbidity is ≥ 50% at 30 days.",0,1,2121,827,0.012512,0,0,21
+b4,trec-202142|NCT03244735,0,not_eligible,Diagnosis of CCH (less than 30 consecutive days of attacks remission in the last year),0,1,986,354,0.005512,0,0,7
+b4,trec-20211|NCT03174782,0,not_eligible,patients who require major lower extremity amputations,0,1,735,122,0.00269,0,0,2
+b4,trec-202138|NCT01056419,0,not_eligible,"Hyperthyroidism and moderate to severe Graves' ophthalmopathy within 6 months,",0,1,892,306,0.004844,0,0,5
+b4,trec-202170|NCT00285584,0,not_eligible,Receiving treatment for depression with antidepressant medication for any length of time within the year prior to study entry,0,1,1279,650,0.009058,0,0,16
+b4,trec-202161|NCT04563507,0,not_eligible,Eligible for treatment with CDK4/6 + aromatase inhibitors,0,1,1727,936,0.012814,0,0,23
+b4,trec-202173|NCT01682122,0,not_eligible,"Infants with gestational age > or = 35weeks and birth weight > 2500g, who are hemodynamically stable, have no cardiorespiratory abnormalities and have no evidence of sepsis. If a blood culture was drawn due to the presence of maternal risk factors (e.g. maternal fever, prolonged rupture of membranes), patients will be included only if the blood culture result is negative and in case of intrapartum antibiotic treatment, ancillary blood tests (CBC with differential, CRP) are also within the normal range",0,1,963,352,0.005446,0,0,2
+b4,trec-202137|NCT00028184,0,not_eligible,Patients with single ischemic hemispheric lesions at least 12 months after the stroke who had a severe paresis (below MRC grade 2) of the affected arm initially. An anatomical MRI scan will be acquired at the NIH if a recent one (within 6 months) is not available.,0,1,1395,639,0.00918,0,0,14
+b4,trec-202143|NCT03395626,0,not_eligible,"Adults with the following criteria (1) If the symptoms are relieved by bowel movements and changes in the number of bowel movements with less than two stomach complaints or stomach complaints every three months (2), these two forms of bowel movements have started (3)",0,1,1483,753,0.010496,0,0,17
+b4,trec-202140|NCT04650113,0,not_eligible,Medically free children who will be able and cooperative in all steps of the study.,0,1,1001,320,0.005202,0,0,7
+b4,trec-202113|NCT04155359,0,not_eligible,"For continued enrollment in the validation of the miR SentinelMales and females between the ages of 45 and 85 years of age BCR Test, previous malignancies including bladder cancer, treatment with chemotherapeutic of immunotherapeutic agents",0,1,1029,342,0.005478,0,0,8
+b4,trec-202110|NCT00827398,0,not_eligible,Newly diagnosed acute grade II-IV GVHD or chronic GVHD with an acute pattern matching grade II-IV after allogeneic stem cell transplantation,0,1,999,375,0.005748,0,0,8
+b4,trec-202151|NCT04470583,0,not_eligible,COVID-19 infection,0,1,914,411,0.005938,0,0,8
+b4,trec-202156|NCT02357498,0,not_eligible,Patients with suspected nonfunctioning pituitary macroadenomas (≥ 1 cm) with planned transsphenoidal surgery,0,1,783,401,0.005576,0,0,9
+b4,trec-20219|NCT02885207,0,not_eligible,No evidence of injury (excluding temporal or hyperintensity of hippocampal sclerosis) on brain MRI with focus on regions of interest cuts.,0,1,1483,862,0.011586,0,0,20
+b4,trec-202150|NCT01875640,0,not_eligible,"Patient clinical diagnosis of ambiguous genitalia (eg, 46,XX,Prader 2+; proximal hypospadias with uni/bilateral undescended testes) or sex chromosomes discordant with genital phenotype.",0,1,809,237,0.003988,0,0,4
+b4,trec-202126|NCT04682860,0,not_eligible,Patients with watery stools starting in the last 2 weeks and 3 times in 24 hours and abdominal pain,0,1,880,377,0.00553,0,0,8
+b4,trec-202164|NCT03777969,0,not_eligible,Group 1: Patients with history of HBV-related clinical endpoint events,0,1,1409,737,0.010188,0,0,17
+b4,trec-202148|NCT02859519,0,not_eligible,Distal subungual onychomycosis (DSO) of at least one of the great toenail(s) affecting 20% to 60% of the target nail,0,1,1157,650,0.008814,0,0,16
+b4,trec-202119|NCT03734562,0,not_eligible,Prior ICD implantation,0,1,985,603,0.008,0,0,14
+b4,trec-202152|NCT02286245,0,not_eligible,Fever: temperature ≥ 38 ° C,0,1,951,435,0.006252,0,0,10
+b4,trec-202165|NCT01074801,0,not_eligible,The subject is between 12 and 18 years of age (inclusive),0,1,1101,521,0.007412,0,0,12
+b4,trec-202129|NCT04756141,0,not_eligible,Patients with diagnosis of COVID-19 respiratory infection.,0,1,1270,556,0.0081,0,0,14
+b4,trec-202155|NCT04112381,0,not_eligible,Diagnosis of medication-refractory Essential Tremor,0,1,1051,694,0.009042,0,0,16
+b4,trec-202167|NCT03178136,0,needs_review,,0,1,511,153,0.002552,0,0,2
+b4,trec-202169|NCT02124889,0,not_eligible,Planning to undergo a Roux En Y Gastric Bypass or Sleeve Gastrectomy at Wake Forest Baptist Health,0,1,659,270,0.004018,0,0,6
+b4,trec-202134|NCT00809562,0,needs_review,,0,1,896,377,0.005562,0,0,8
+b4,trec-202117|NCT02312206,0,not_eligible,"Newly diagnosed, AL amyloidosis treatment naïve",0,1,913,569,0.007516,0,0,11
+b4,trec-202160|NCT03630926,0,not_eligible,Subjects with prostate cancer,0,1,1110,562,0.00784,0,0,13
+b4,trec-202166|NCT01622114,0,not_eligible,Healthy females between the ages of 18-40 (inclusive),0,1,962,508,0.007004,0,0,11

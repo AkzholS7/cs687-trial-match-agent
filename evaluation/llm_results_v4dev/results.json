@@ -1,0 +1,72 @@
+{
+ "benchmark": "trec_2021",
+ "per_label": 10,
+ "seed": 687,
+ "provider": "anthropic",
+ "models": {
+  "low": "claude-haiku-5-5",
+  "strong": "claude-sonnet-5-5"
+ },
+ "prices_per_million_tokens": {
+  "low": [
+   0.1,
+   0.5
+  ],
+  "strong": [
+   2.0,
+   10.0
+  ]
+ },
+ "results": {
+  "agent_v3": {
+   "name": "Agent v3 (verify only the failing criteria)",
+   "pairs": 30,
+   "eligible_kept": 0.6,
+   "ineligible_ruled_out": 0.7,
+   "excluded_ruled_out": 0.6,
+   "not_relevant_ruled_out": 0.8,
+   "balanced_accuracy": 0.65,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.367,
+   "calls_low": 28,
+   "calls_strong": 28,
+   "tokens_in": 53858,
+   "tokens_out": 45538,
+   "cost_total": 0.13027,
+   "cost_per_pair": 0.004342,
+   "criteria_skipped": 1,
+   "rule_checks": 26,
+   "stats": {
+    "ci95": [
+     0.475,
+     0.825
+    ]
+   }
+  },
+  "agent_v4": {
+   "name": "Agent v4 (clean criteria + grounded rejections)",
+   "pairs": 30,
+   "eligible_kept": 0.7,
+   "ineligible_ruled_out": 0.75,
+   "excluded_ruled_out": 0.6,
+   "not_relevant_ruled_out": 0.9,
+   "balanced_accuracy": 0.725,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.367,
+   "calls_low": 28,
+   "calls_strong": 27,
+   "tokens_in": 56541,
+   "tokens_out": 49714,
+   "cost_total": 0.18216,
+   "cost_per_pair": 0.006072,
+   "criteria_skipped": 1,
+   "rule_checks": 26,
+   "stats": {
+    "ci95": [
+     0.55,
+     0.875
+    ]
+   }
+  }
+ }
+}

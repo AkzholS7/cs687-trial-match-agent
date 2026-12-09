@@ -1,0 +1,167 @@
+{
+ "benchmark": "trec_2021",
+ "per_label": 50,
+ "seed": 2026,
+ "provider": "anthropic",
+ "models": {
+  "low": "claude-haiku-5-5",
+  "strong": "claude-sonnet-5-5"
+ },
+ "prices_per_million_tokens": {
+  "low": [
+   0.1,
+   0.5
+  ],
+  "strong": [
+   2.0,
+   10.0
+  ]
+ },
+ "results": {
+  "rules": {
+   "name": "Rules only (no LLM)",
+   "pairs": 150,
+   "eligible_kept": 0.86,
+   "ineligible_ruled_out": 0.21,
+   "excluded_ruled_out": 0.26,
+   "not_relevant_ruled_out": 0.16,
+   "balanced_accuracy": 0.535,
+   "eligible_confirmed": 0.0,
+   "needs_review_rate": 0.813,
+   "calls_low": 0,
+   "calls_strong": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_total": 0.0,
+   "cost_per_pair": 0.0,
+   "criteria_skipped": 175,
+   "rule_checks": 76,
+   "stats": {
+    "ci95": [
+     0.47,
+     0.595
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 18,
+     "only_b4_right": 63,
+     "p": 0.0
+    }
+   }
+  },
+  "agent": {
+   "name": "Agent (cascade)",
+   "pairs": 150,
+   "eligible_kept": 0.38,
+   "ineligible_ruled_out": 0.8,
+   "excluded_ruled_out": 0.7,
+   "not_relevant_ruled_out": 0.9,
+   "balanced_accuracy": 0.59,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.213,
+   "calls_low": 135,
+   "calls_strong": 43,
+   "tokens_in": 182980,
+   "tokens_out": 209001,
+   "cost_total": 0.30163,
+   "cost_per_pair": 0.002011,
+   "criteria_skipped": 69,
+   "rule_checks": 76,
+   "stats": {
+    "ci95": [
+     0.515,
+     0.67
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 4,
+     "only_b4_right": 14,
+     "p": 0.0309
+    }
+   }
+  },
+  "agent_v3": {
+   "name": "Agent v3 (verify only the failing criteria)",
+   "pairs": 150,
+   "eligible_kept": 0.48,
+   "ineligible_ruled_out": 0.8,
+   "excluded_ruled_out": 0.7,
+   "not_relevant_ruled_out": 0.9,
+   "balanced_accuracy": 0.64,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.247,
+   "calls_low": 135,
+   "calls_strong": 136,
+   "tokens_in": 256045,
+   "tokens_out": 226053,
+   "cost_total": 0.61828,
+   "cost_per_pair": 0.004122,
+   "criteria_skipped": 69,
+   "rule_checks": 76,
+   "stats": {
+    "ci95": [
+     0.56,
+     0.72
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 5,
+     "only_b4_right": 10,
+     "p": 0.3018
+    }
+   }
+  },
+  "b5": {
+   "name": "B5: low-cost model on all",
+   "pairs": 150,
+   "eligible_kept": 0.5,
+   "ineligible_ruled_out": 0.81,
+   "excluded_ruled_out": 0.72,
+   "not_relevant_ruled_out": 0.9,
+   "balanced_accuracy": 0.655,
+   "eligible_confirmed": 0.06,
+   "needs_review_rate": 0.273,
+   "calls_low": 150,
+   "calls_strong": 0,
+   "tokens_in": 168212,
+   "tokens_out": 227347,
+   "cost_total": 0.13049,
+   "cost_per_pair": 0.00087,
+   "criteria_skipped": 0,
+   "rule_checks": 0,
+   "stats": {
+    "ci95": [
+     0.575,
+     0.735
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 9,
+     "only_b4_right": 12,
+     "p": 0.6636
+    }
+   }
+  },
+  "b4": {
+   "name": "B4: strong model on all",
+   "pairs": 150,
+   "eligible_kept": 0.56,
+   "ineligible_ruled_out": 0.81,
+   "excluded_ruled_out": 0.7,
+   "not_relevant_ruled_out": 0.92,
+   "balanced_accuracy": 0.685,
+   "eligible_confirmed": 0.06,
+   "needs_review_rate": 0.287,
+   "calls_low": 0,
+   "calls_strong": 150,
+   "tokens_in": 168212,
+   "tokens_out": 76011,
+   "cost_total": 1.09653,
+   "cost_per_pair": 0.00731,
+   "criteria_skipped": 0,
+   "rule_checks": 0,
+   "stats": {
+    "ci95": [
+     0.605,
+     0.765
+    ]
+   }
+  }
+ }
+}

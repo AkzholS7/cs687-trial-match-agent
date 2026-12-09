@@ -1,0 +1,1501 @@
+config,pair_id,label,status,stopped_by,calls_low,calls_strong,tokens_in,tokens_out,cost,skipped,rule,criteria
+rules,trec-202222|NCT01894958,2,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202244|NCT04028466,2,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202220|NCT03526731,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202211|NCT03313700,2,needs_review,,0,0,0,0,0.0,0,2,19
+rules,trec-202238|NCT02883738,2,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202230|NCT01444365,2,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202234|NCT03935516,2,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202239|NCT02566655,2,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202215|NCT00016653,2,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202248|NCT03520712,2,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202250|NCT02957227,2,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202240|NCT04053699,2,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202243|NCT03293368,2,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202235|NCT01992718,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202233|NCT03236571,2,needs_review,,0,0,0,0,0.0,0,1,5
+rules,trec-202226|NCT00005664,2,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202210|NCT01662947,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20225|NCT01614717,2,needs_review,,0,0,0,0,0.0,0,1,15
+rules,trec-202249|NCT00005571,2,needs_review,,0,0,0,0,0.0,0,1,12
+rules,trec-202218|NCT01244230,2,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-20229|NCT04480216,2,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202237|NCT03343470,2,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202247|NCT00041977,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202221|NCT03020797,2,needs_review,,0,0,0,0,0.0,0,0,19
+rules,trec-20224|NCT02955225,2,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202245|NCT00954382,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20221|NCT00204269,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-20223|NCT00440986,2,not_eligible,Not obese (BMI <30),0,0,0,0,0.0,3,2,5
+rules,trec-202227|NCT02147249,2,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202242|NCT03812913,2,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-20226|NCT04806373,2,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202212|NCT04760548,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202228|NCT00904709,2,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202231|NCT03173378,2,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202241|NCT03658889,2,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-20222|NCT02700789,2,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202223|NCT02641912,2,needs_review,,0,0,0,0,0.0,0,0,22
+rules,trec-202232|NCT02307994,2,needs_review,,0,0,0,0,0.0,0,0,11
+rules,trec-202236|NCT00105742,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20227|NCT00001466,2,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202225|NCT04320407,2,needs_review,,0,0,0,0,0.0,0,0,13
+rules,trec-202216|NCT04388566,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202224|NCT00001153,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202213|NCT01407432,2,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202214|NCT03506919,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202219|NCT00102570,2,needs_review,,0,0,0,0,0.0,0,1,6
+rules,trec-202229|NCT02806167,2,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202244|NCT03436914,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-20228|NCT00630838,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202211|NCT04393584,2,needs_review,,0,0,0,0,0.0,0,2,24
+rules,trec-20224|NCT02825238,2,needs_review,,0,0,0,0,0.0,0,2,4
+rules,trec-202250|NCT03657745,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202215|NCT02078076,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202246|NCT04518410,2,needs_review,,0,0,0,0,0.0,0,0,24
+rules,trec-202211|NCT04295473,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202211|NCT04327050,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202250|NCT03472183,2,not_eligible,Any neurological/neurodegenerative condition different from the group to which it belongs (e.g other than Alzheimer's disease for Alzheimer's disease group or other than Parkinson's disease for Parkinson's disease group….),0,0,0,0,0.0,2,0,17
+rules,trec-20224|NCT02146105,2,needs_review,,0,0,0,0,0.0,0,0,20
+rules,trec-202235|NCT00155870,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202239|NCT00232466,2,needs_review,,0,0,0,0,0.0,0,0,13
+rules,trec-202223|NCT00542763,2,needs_review,,0,0,0,0,0.0,0,1,13
+rules,trec-202211|NCT02426034,2,not_eligible,"Pregnancy test (serum or urine) has to be performed for woman of childbearing age within 7 days before enrolment and the test result must be negative. They shall take appropriate methods for contraception during the study until the 8th week post the last administration of study drug. For men, (previous surgical sterilization accepted), shall agree to take appropriate methods of contraception during the study until the 8th week post the last administration of study drug.",0,0,0,0,0.0,7,2,17
+rules,trec-202220|NCT02781870,2,needs_review,,0,0,0,0,0.0,0,1,11
+rules,trec-202235|NCT04690491,2,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202248|NCT00243659,2,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202244|NCT04120025,2,needs_review,,0,0,0,0,0.0,0,0,1
+rules,trec-20224|NCT04506411,2,needs_review,,0,0,0,0,0.0,0,1,19
+rules,trec-20226|NCT00313066,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202239|NCT00511693,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202235|NCT04756739,2,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202247|NCT04508205,2,needs_review,,0,0,0,0,0.0,0,0,20
+rules,trec-20224|NCT03164070,2,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-20221|NCT02081300,2,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202217|NCT00013377,2,needs_review,,0,0,0,0,0.0,0,0,1
+rules,trec-20224|NCT03083548,2,not_eligible,"Major co-morbidities (e.g. severe malignancies, severe diabetes mellitus, severe infections, uncontrollable hypertension, severe cardiovascular disease or severe respiratory disease)",0,0,0,0,0.0,1,1,13
+rules,trec-202249|NCT01570023,2,needs_review,,0,0,0,0,0.0,0,0,11
+rules,trec-202221|NCT03081338,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20224|NCT00414557,2,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202230|NCT01899508,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202249|NCT00112385,2,needs_review,,0,0,0,0,0.0,0,1,23
+rules,trec-202246|NCT04591613,2,needs_review,,0,0,0,0,0.0,0,0,11
+rules,trec-202242|NCT01813630,2,needs_review,,0,0,0,0,0.0,0,2,8
+rules,trec-202223|NCT02503163,2,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202211|NCT04219332,2,needs_review,,0,0,0,0,0.0,0,2,19
+rules,trec-202250|NCT04132193,2,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202246|NCT03154515,2,needs_review,,0,0,0,0,0.0,0,0,11
+rules,trec-20226|NCT00469196,2,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202246|NCT04363593,2,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202240|NCT01391052,2,needs_review,,0,0,0,0,0.0,0,0,13
+rules,trec-202215|NCT02516085,2,needs_review,,0,0,0,0,0.0,0,1,6
+rules,trec-20224|NCT02010918,2,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202220|NCT01622322,2,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202211|NCT03117283,2,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202233|NCT04709965,2,needs_review,,0,0,0,0,0.0,0,1,5
+rules,trec-202248|NCT03499522,2,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202211|NCT02372747,2,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202211|NCT01913223,2,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202247|NCT02761174,2,needs_review,,0,0,0,0,0.0,0,0,24
+rules,trec-202215|NCT03963453,2,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202230|NCT04732793,1,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-20223|NCT00224081,1,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202214|NCT00958438,1,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202235|NCT01717794,1,not_eligible,Age ≤ 75 years,0,0,0,0,0.0,9,1,10
+rules,trec-202250|NCT04804618,2,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202225|NCT02307916,1,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202234|NCT03718637,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202215|NCT01982695,1,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202223|NCT02705937,1,needs_review,,0,0,0,0,0.0,0,0,16
+rules,trec-202245|NCT03544840,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-20221|NCT00512707,1,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-20229|NCT01249300,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20222|NCT02932761,1,needs_review,,0,0,0,0,0.0,0,0,21
+rules,trec-202248|NCT04647227,1,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202216|NCT03528070,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202237|NCT02180217,1,needs_review,,0,0,0,0,0.0,0,1,20
+rules,trec-202246|NCT02283203,1,needs_review,,0,0,0,0,0.0,0,2,18
+rules,trec-202250|NCT02814045,1,not_eligible,"Severe Alzheimer's disease, other types of dementia or patients with mild Alzheimer's disease with current acetylcholinesterase inhibitors or memantine treatment.",0,0,0,0,0.0,9,0,15
+rules,trec-20224|NCT02800759,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202243|NCT03944278,1,needs_review,,0,0,0,0,0.0,0,0,22
+rules,trec-202222|NCT03140813,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202220|NCT04541316,1,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-20228|NCT01566409,1,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-20227|NCT02311322,1,not_eligible,Bone age delay (greater than 3 years) or,0,0,0,0,0.0,13,1,14
+rules,trec-202244|NCT04711655,1,needs_review,,0,0,0,0,0.0,0,2,18
+rules,trec-20226|NCT00720954,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202239|NCT01825785,1,needs_review,,0,0,0,0,0.0,0,1,8
+rules,trec-202224|NCT03287648,1,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202221|NCT00390104,1,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202232|NCT03181243,1,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202242|NCT00406926,1,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202240|NCT02932618,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202241|NCT03026504,1,needs_review,,0,0,0,0,0.0,0,2,23
+rules,trec-202218|NCT03676933,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202226|NCT02282150,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202233|NCT03059043,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202211|NCT03250091,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20225|NCT04533425,1,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202229|NCT04728685,1,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202238|NCT02111369,1,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202228|NCT00113568,1,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202247|NCT01125930,1,needs_review,,0,0,0,0,0.0,0,0,16
+rules,trec-202213|NCT04704141,1,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202217|NCT03759483,1,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202236|NCT01442623,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202249|NCT03981744,1,needs_review,,0,0,0,0,0.0,0,0,18
+rules,trec-202227|NCT03201042,1,needs_review,,0,0,0,0,0.0,0,0,24
+rules,trec-202212|NCT01413698,1,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-20223|NCT01158794,1,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202230|NCT03174080,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202248|NCT02280265,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202231|NCT04702152,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20222|NCT02275546,1,needs_review,,0,0,0,0,0.0,0,0,17
+rules,trec-202248|NCT03947567,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202223|NCT04843345,1,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202230|NCT00265447,1,not_eligible,"age<50,inability to exercise and ambulate independently, physical limitation secondary to a condition that is not modifiable by exercise (e.g., active cancer), knee replacement (past or scheduled), total hip joint replacement less than 6 months ago, current participation in regular conditioning exercise, participation in another research study,",0,0,0,0,0.0,2,1,3
+rules,trec-202214|NCT01145274,1,needs_review,,0,0,0,0,0.0,0,0,17
+rules,trec-202230|NCT02837900,1,needs_review,,0,0,0,0,0.0,0,0,19
+rules,trec-202248|NCT04456387,1,needs_review,,0,0,0,0,0.0,0,1,22
+rules,trec-202234|NCT01476605,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202230|NCT00000406,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202246|NCT04574765,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202223|NCT00565669,1,needs_review,,0,0,0,0,0.0,0,0,18
+rules,trec-202248|NCT03947320,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202234|NCT01746420,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202241|NCT04010097,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202222|NCT03816540,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202210|NCT02445118,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-20222|NCT03077555,1,needs_review,,0,0,0,0,0.0,0,2,7
+rules,trec-202246|NCT04621461,1,needs_review,,0,0,0,0,0.0,0,2,16
+rules,trec-202214|NCT02344862,1,needs_review,,0,0,0,0,0.0,0,2,11
+rules,trec-202248|NCT04567511,1,not_eligible,"Adequate hepatic function, defined as total bilirubin ≤1.5 × age-adapted upper limit of normal (ULN) (excluding Gilbert's syndrome) and both AST and ALT ≤3 × age-adapted ULN at the time of screening, and no clinical signs or known laboratory/radiographic evidence consistent with cirrhosis",0,0,0,0,0.0,20,2,22
+rules,trec-202244|NCT01453985,1,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-20221|NCT00351819,1,needs_review,,0,0,0,0,0.0,0,0,22
+rules,trec-20228|NCT00153114,1,not_eligible,Adolescent female patients must not be pregnant or lactating.,0,0,0,0,0.0,18,0,20
+rules,trec-202230|NCT03562429,1,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202246|NCT04426006,1,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202225|NCT01959152,1,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202248|NCT01589848,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202219|NCT00358761,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202248|NCT02502149,1,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-20221|NCT01893281,1,needs_review,,0,0,0,0,0.0,0,0,17
+rules,trec-202244|NCT00236197,1,not_eligible,"If female, not of childbearing potential by reason of surgery or menopause, or of childbearing potential, but using an approved method of contraception since the last menstrual period. Females of childbearing potential must have a negative serum pregnancy test before starting the study.",0,0,0,0,0.0,6,1,8
+rules,trec-202244|NCT00641602,1,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202235|NCT01932723,1,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202239|NCT02803190,1,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202248|NCT00914459,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202244|NCT01241149,1,needs_review,,0,0,0,0,0.0,0,1,13
+rules,trec-202248|NCT02225483,1,needs_review,,0,0,0,0,0.0,0,1,6
+rules,trec-20224|NCT04796129,1,not_eligible,"Having any systemic disease like the diabetes mellitus, hypertension, coronary after disease",0,0,0,0,0.0,2,0,6
+rules,trec-202244|NCT02320968,1,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202210|NCT04716309,1,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-20222|NCT00305227,1,needs_review,,0,0,0,0,0.0,0,1,24
+rules,trec-20224|NCT03637595,1,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202248|NCT01105546,1,not_eligible,"Family history of thrombosis at an early age (< 40 years), known thrombophilia, any previous thrombosis including catheter-related deep vein thrombosis, previous neonatal thrombosis.",0,0,0,0,0.0,15,1,16
+rules,trec-202248|NCT02306694,1,needs_review,,0,0,0,0,0.0,0,1,7
+rules,trec-202237|NCT02663609,1,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202248|NCT02279199,1,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202224|NCT01917110,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202236|NCT04709146,0,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-20228|NCT03980327,0,needs_review,,0,0,0,0,0.0,0,1,6
+rules,trec-202216|NCT00262132,0,needs_review,,0,0,0,0,0.0,0,1,15
+rules,trec-202228|NCT04584580,0,not_eligible,Prothrombin time (PT) ≥2 seconds above the upper limit of age-appropriate local reference range within the past 24 hours,0,0,0,0,0.0,12,1,13
+rules,trec-20221|NCT00001181,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202215|NCT02760264,1,needs_review,,0,0,0,0,0.0,0,1,21
+rules,trec-202212|NCT01687647,0,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202210|NCT00881595,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202235|NCT02372123,0,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202227|NCT04822909,0,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202225|NCT02667301,0,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202217|NCT04693702,0,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-20229|NCT03759756,0,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202231|NCT01461473,0,needs_review,,0,0,0,0,0.0,0,1,17
+rules,trec-202219|NCT01202487,0,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202233|NCT00348218,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202245|NCT03982511,0,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202221|NCT02103075,0,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202240|NCT02264730,0,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202234|NCT02266433,0,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202213|NCT01585831,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-20225|NCT04768608,0,needs_review,,0,0,0,0,0.0,0,3,21
+rules,trec-202249|NCT00001871,0,needs_review,,0,0,0,0,0.0,0,1,4
+rules,trec-20223|NCT01522794,0,needs_review,,0,0,0,0,0.0,0,1,15
+rules,trec-202244|NCT01899183,0,needs_review,,0,0,0,0,0.0,0,1,2
+rules,trec-202220|NCT01429480,1,needs_review,,0,0,0,0,0.0,0,1,12
+rules,trec-202237|NCT00001180,0,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202242|NCT00522353,0,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202229|NCT01089491,0,needs_review,,0,0,0,0,0.0,0,1,6
+rules,trec-202226|NCT04682340,0,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-20227|NCT04513171,0,needs_review,,0,0,0,0,0.0,0,1,17
+rules,trec-202232|NCT02872532,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202223|NCT01105221,0,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-20226|NCT03272997,0,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202214|NCT02083510,0,needs_review,,0,0,0,0,0.0,0,1,22
+rules,trec-20222|NCT04758871,1,needs_review,,0,0,0,0,0.0,0,2,19
+rules,trec-202239|NCT01374412,0,needs_review,,0,0,0,0,0.0,0,0,2
+rules,trec-202211|NCT00579410,0,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202243|NCT01078467,0,needs_review,,0,0,0,0,0.0,0,1,14
+rules,trec-202215|NCT04387864,0,needs_review,,0,0,0,0,0.0,0,1,9
+rules,trec-202220|NCT04839848,0,needs_review,,0,0,0,0,0.0,0,0,5
+rules,trec-202250|NCT02579252,0,not_eligible,Other focal lesions which may be responsible for the cognitive status of the patient or any other abnormalities associated with significant central nervous disease other than Alzheimer's disease.,0,0,0,0,0.0,2,1,24
+rules,trec-202246|NCT00378846,0,needs_review,,0,0,0,0,0.0,0,0,9
+rules,trec-202218|NCT03443765,0,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202222|NCT04845776,0,needs_review,,0,0,0,0,0.0,0,1,17
+rules,trec-202230|NCT04290442,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202241|NCT00870922,0,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202247|NCT02322866,0,needs_review,,0,0,0,0,0.0,0,1,23
+rules,trec-202248|NCT02953249,0,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202224|NCT02466932,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202225|NCT04601909,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-20228|NCT01952080,0,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-20222|NCT03385551,0,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202236|NCT03850353,0,needs_review,,0,0,0,0,0.0,0,1,11
+rules,trec-202227|NCT00000938,0,needs_review,,0,0,0,0,0.0,0,1,18
+rules,trec-20224|NCT04303026,0,needs_review,,0,0,0,0,0.0,0,2,16
+rules,trec-20229|NCT00451841,0,needs_review,,0,0,0,0,0.0,0,1,10
+rules,trec-202210|NCT03168646,0,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202210|NCT00628537,0,needs_review,,0,0,0,0,0.0,0,0,18
+rules,trec-20225|NCT00871611,0,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202238|NCT04067622,0,needs_review,,0,0,0,0,0.0,0,0,15
+rules,trec-202210|NCT02067624,0,needs_review,,0,0,0,0,0.0,0,1,8
+rules,trec-202231|NCT02484846,0,needs_review,,0,0,0,0,0.0,0,2,14
+rules,trec-202249|NCT01002781,0,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-20221|NCT00797433,0,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202219|NCT02586961,0,needs_review,,0,0,0,0,0.0,0,0,17
+rules,trec-202234|NCT03996928,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202213|NCT01082913,0,needs_review,,0,0,0,0,0.0,0,0,1
+rules,trec-202240|NCT02084342,0,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202235|NCT00204074,0,needs_review,,0,0,0,0,0.0,0,0,12
+rules,trec-202212|NCT04253405,0,not_eligible,Significant pulmonary arterial hypertension characterized by: Right ventricular failure on Doppler echocardiogram or Cardiac index <2L / min / m2 in catheterization of right chambers;,0,0,0,0,0.0,8,0,18
+rules,trec-202225|NCT02554422,0,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202235|NCT03368898,0,needs_review,,0,0,0,0,0.0,0,0,16
+rules,trec-202217|NCT00366405,0,needs_review,,0,0,0,0,0.0,0,0,14
+rules,trec-202227|NCT00958139,0,needs_review,,0,0,0,0,0.0,0,1,7
+rules,trec-202231|NCT00501215,0,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202225|NCT00377260,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-20229|NCT01703780,0,needs_review,,0,0,0,0,0.0,0,1,11
+rules,trec-20225|NCT04304560,0,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202227|NCT02389777,0,needs_review,,0,0,0,0,0.0,0,0,8
+rules,trec-202217|NCT00001166,0,needs_review,,0,0,0,0,0.0,0,0,1
+rules,trec-202231|NCT00755495,0,needs_review,,0,0,0,0,0.0,0,1,23
+rules,trec-20228|NCT04614935,0,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202233|NCT01829191,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202236|NCT01867515,0,needs_review,,0,0,0,0,0.0,0,0,6
+rules,trec-202235|NCT03281109,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+rules,trec-202217|NCT04747808,0,needs_review,,0,0,0,0,0.0,0,1,6
+rules,trec-202236|NCT02379819,0,needs_review,,0,0,0,0,0.0,0,2,10
+rules,trec-202225|NCT01780025,0,needs_review,,0,0,0,0,0.0,0,0,1
+rules,trec-20228|NCT04361656,0,not_eligible,Has a negative urine pregnancy test (hCG) for female of reproductive age.,0,0,0,0,0.0,11,1,14
+rules,trec-202237|NCT04599374,0,needs_review,,0,0,0,0,0.0,0,1,2
+rules,trec-202231|NCT01680380,0,needs_review,,0,0,0,0,0.0,0,1,3
+rules,trec-202247|NCT02404285,0,needs_review,,0,0,0,0,0.0,0,0,17
+rules,trec-202210|NCT00438672,0,needs_review,,0,0,0,0,0.0,0,1,7
+rules,trec-202216|NCT00040248,0,needs_review,,0,0,0,0,0.0,0,1,16
+rules,trec-202210|NCT02219555,0,needs_review,,0,0,0,0,0.0,0,1,19
+rules,trec-202213|NCT03167008,0,needs_review,,0,0,0,0,0.0,0,0,3
+rules,trec-202228|NCT00355108,0,needs_review,,0,0,0,0,0.0,0,0,10
+rules,trec-202227|NCT00358761,0,needs_review,,0,0,0,0,0.0,0,0,7
+rules,trec-202249|NCT04643470,0,needs_review,,0,0,0,0,0.0,0,0,4
+rules,trec-202233|NCT01760668,0,needs_review,,0,0,0,0,0.0,0,2,12
+rules,trec-202235|NCT03608215,0,needs_review,,0,0,0,0,0.0,0,0,12
+agent_v3,trec-202239|NCT02566655,2,needs_review,,1,1,2018,1822,0.004837,0,0,15
+agent_v3,trec-202244|NCT04028466,2,needs_review,,1,1,1906,2032,0.005656,0,1,16
+agent_v3,trec-202211|NCT03313700,2,needs_review,,1,1,1943,2058,0.005521,0,2,19
+agent_v3,trec-202222|NCT01894958,2,not_eligible,Deletions,1,1,2408,2181,0.004749,0,1,16
+agent_v3,trec-202238|NCT02883738,2,likely_eligible,,1,0,670,1019,0.000576,0,0,5
+agent_v3,trec-202234|NCT03935516,2,not_eligible,Both bone forearm fractures in which the fracture of the radius and/or ulna is located in the proximal one half of the bone,1,1,1707,1887,0.003371,0,0,15
+agent_v3,trec-202230|NCT01444365,2,needs_review,,1,2,2202,1747,0.009026,0,0,5
+agent_v3,trec-202215|NCT00016653,2,needs_review,,1,1,2128,2474,0.007737,0,1,16
+agent_v3,trec-202226|NCT00005664,2,likely_eligible,,1,1,1740,1424,0.003297,0,0,6
+agent_v3,trec-202220|NCT03526731,2,likely_eligible,,1,1,1324,1956,0.008097,0,0,2
+agent_v3,trec-202240|NCT04053699,2,not_eligible,Currently receiving frequent on-demand treatment with a VWF-containing product,1,1,1915,2024,0.003643,0,1,16
+agent_v3,trec-202250|NCT02957227,2,not_eligible,cohort 2: Older adults who test normally on neuropsychologic testing and have no history of neurologic disorders.,1,1,1352,442,0.00223,0,0,3
+agent_v3,trec-202248|NCT03520712,2,needs_review,,1,1,2734,1564,0.007147,0,1,10
+agent_v3,trec-20224|NCT02955225,2,needs_review,,1,1,2645,3018,0.009953,0,1,16
+agent_v3,trec-202243|NCT03293368,2,needs_review,,1,1,1910,1459,0.004219,0,0,8
+agent_v3,trec-202246|NCT04518410,2,not_eligible,temperature > 38°C (100.4°F),1,1,2249,2008,0.002865,0,0,24
+agent_v3,trec-202210|NCT01662947,2,likely_eligible,,1,0,557,159,0.000135,0,0,2
+agent_v3,trec-202235|NCT01992718,2,needs_review,,1,1,1546,1038,0.003389,0,0,7
+agent_v3,trec-202233|NCT03236571,2,needs_review,,1,1,1306,1209,0.003614,0,1,5
+agent_v3,trec-202249|NCT00005571,2,not_eligible,Patients may be on stable (times 28 days prior to Visit 2) dose of MTX or AZA.,1,1,1874,2222,0.007346,0,1,12
+agent_v3,trec-202218|NCT01244230,2,needs_review,,1,1,1329,1196,0.005095,0,0,5
+agent_v3,trec-20225|NCT01614717,2,needs_review,,1,1,2449,2527,0.008238,0,1,15
+agent_v3,trec-202247|NCT00041977,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202223|NCT02641912,2,not_eligible,Recent history (within the last 1 year) of alcohol or other substance abuse,1,1,2379,2726,0.005483,0,0,22
+agent_v3,trec-202237|NCT03343470,2,needs_review,,1,1,1581,1339,0.005085,0,0,8
+agent_v3,trec-20229|NCT04480216,2,not_eligible,Candy cane syndrome;,1,1,1747,1938,0.004883,0,0,14
+agent_v3,trec-20226|NCT04806373,2,needs_review,,1,1,1526,1211,0.004773,0,1,9
+agent_v3,trec-20223|NCT00440986,2,not_eligible,Not obese (BMI <30),0,0,0,0,0.0,3,2,5
+agent_v3,trec-202245|NCT00954382,2,needs_review,,1,1,1030,686,0.00204,0,0,2
+agent_v3,trec-202221|NCT03020797,2,needs_review,,1,1,2228,2883,0.009052,0,0,19
+agent_v3,trec-202227|NCT02147249,2,needs_review,,1,1,1155,695,0.002221,0,0,3
+agent_v3,trec-20221|NCT00204269,2,not_eligible,hypergonadotropic hypogonadism,1,1,1352,1297,0.003176,0,0,7
+agent_v3,trec-202217|NCT00013377,2,likely_eligible,,1,0,543,165,0.000137,0,0,1
+agent_v3,trec-202242|NCT03812913,2,not_eligible,girls with diagnosed isolated growth hormone deficiency,1,1,1490,1537,0.003165,0,0,14
+agent_v3,trec-202212|NCT04760548,2,needs_review,,1,1,1424,589,0.00293,0,0,2
+agent_v3,trec-202228|NCT00904709,2,needs_review,,1,1,1469,1139,0.005164,0,0,8
+agent_v3,trec-202231|NCT03173378,2,not_eligible,No narcolepsy,1,1,1304,1611,0.002995,0,1,9
+agent_v3,trec-20222|NCT02700789,2,not_eligible,Final diagnosis not known,1,1,1525,1175,0.003341,0,0,5
+agent_v3,trec-202241|NCT03658889,2,needs_review,,1,2,2100,1207,0.005328,0,0,6
+agent_v3,trec-202236|NCT00105742,2,likely_eligible,,1,0,608,222,0.000172,0,0,2
+agent_v3,trec-202213|NCT01407432,2,needs_review,,1,1,1823,1810,0.005537,0,0,14
+agent_v3,trec-20227|NCT00001466,2,not_eligible,Phacomatoses;,1,1,1340,1226,0.003971,0,0,6
+agent_v3,trec-202232|NCT02307994,2,needs_review,,1,1,2040,1878,0.005659,0,0,11
+agent_v3,trec-202216|NCT04388566,2,needs_review,,1,1,1347,829,0.002643,0,0,4
+agent_v3,trec-202225|NCT04320407,2,needs_review,,1,1,2070,1764,0.007486,0,0,13
+agent_v3,trec-202214|NCT03506919,2,likely_eligible,,1,0,663,332,0.000232,0,0,2
+agent_v3,trec-202224|NCT00001153,2,needs_review,,1,1,1285,985,0.002745,0,0,4
+agent_v3,trec-20228|NCT00630838,2,likely_eligible,,1,1,1484,937,0.003262,0,0,2
+agent_v3,trec-202219|NCT00102570,2,not_eligible,Must be biological Parent,1,1,1347,978,0.002792,0,1,6
+agent_v3,trec-202244|NCT03436914,2,needs_review,,1,1,1430,1299,0.003606,0,0,7
+agent_v3,trec-202229|NCT02806167,2,needs_review,,1,1,1814,1882,0.006437,0,0,14
+agent_v3,trec-202239|NCT00232466,2,needs_review,,1,1,1694,1668,0.004606,0,0,13
+agent_v3,trec-202215|NCT02078076,2,needs_review,,1,1,1169,724,0.002375,0,0,4
+agent_v3,trec-202250|NCT03657745,2,needs_review,,1,1,1351,857,0.004033,0,0,4
+agent_v3,trec-202211|NCT04393584,2,needs_review,,1,1,2432,2673,0.008959,0,2,24
+agent_v3,trec-20224|NCT02825238,2,likely_eligible,,1,1,1600,1285,0.007405,0,2,4
+agent_v3,trec-202211|NCT04327050,2,needs_review,,1,1,1149,608,0.001948,0,0,4
+agent_v3,trec-202211|NCT04295473,2,needs_review,,1,1,1363,1152,0.004054,0,0,7
+agent_v3,trec-202235|NCT04690491,2,needs_review,,1,2,2214,2140,0.011147,0,0,12
+agent_v3,trec-202235|NCT00155870,2,needs_review,,1,1,1233,1028,0.004597,0,0,2
+agent_v3,trec-202250|NCT03472183,2,not_eligible,patients with Parkinson Disease according to the United Kingdom Parkinson's Disease Society Brain Bank (UKPDSBB) criteria,1,1,2163,2175,0.005499,0,0,17
+agent_v3,trec-202223|NCT02503163,2,needs_review,,1,1,1326,811,0.002391,0,0,4
+agent_v3,trec-20224|NCT02146105,2,not_eligible,Signs of inflammation,1,1,1800,2425,0.007068,0,0,20
+agent_v3,trec-202211|NCT02426034,2,not_eligible,Failure of prior therapy (during or after treatment) in patients who have received at least two prior chemotherapy regimens;,1,1,2087,1880,0.003311,0,2,17
+agent_v3,trec-202223|NCT00542763,2,needs_review,,1,1,2106,1869,0.007413,0,1,13
+agent_v3,trec-202244|NCT04120025,2,likely_eligible,,1,0,592,58,8.8e-05,0,0,1
+agent_v3,trec-202220|NCT02781870,2,needs_review,,1,1,1310,1489,0.002869,0,1,11
+agent_v3,trec-202235|NCT04756739,2,needs_review,,1,1,1767,1867,0.005159,0,0,12
+agent_v3,trec-202248|NCT00243659,2,not_eligible,"Male, at least 12 years old, with severe hemophilia A undergoing major elective major surgery requiring FVIII replacement for at least 6 days. Negative FVIII inhibitor test at screening and no past history of inhibitor.",1,1,1311,810,0.002563,0,0,3
+agent_v3,trec-20226|NCT00313066,2,needs_review,,1,1,1215,614,0.002971,0,0,2
+agent_v3,trec-202239|NCT00511693,2,needs_review,,1,1,1741,1060,0.004001,0,0,4
+agent_v3,trec-202246|NCT04363593,2,not_eligible,No suggestive clinical picture associated with RT-PCR SARS-CoV-2 (-) or Evocative clinical picture with RT-PCR SARS-CoV-2 (-) and negative chest CT scan,1,1,1689,1573,0.003841,0,0,10
+agent_v3,trec-20224|NCT03164070,2,needs_review,,1,1,1461,1347,0.003538,0,0,9
+agent_v3,trec-20224|NCT04506411,2,needs_review,,1,2,3497,3484,0.012209,0,1,19
+agent_v3,trec-202247|NCT04508205,2,needs_review,,1,1,2586,2680,0.009453,0,0,20
+agent_v3,trec-20221|NCT02081300,2,needs_review,,1,1,2221,2591,0.008173,0,1,14
+agent_v3,trec-20224|NCT03083548,2,needs_review,,1,1,2269,1947,0.005534,0,1,13
+agent_v3,trec-202249|NCT01570023,2,needs_review,,1,1,1909,1812,0.006003,0,0,11
+agent_v3,trec-202221|NCT03081338,2,likely_eligible,,1,1,1199,913,0.002317,0,0,2
+agent_v3,trec-202230|NCT01899508,2,needs_review,,1,1,1299,1106,0.003035,0,0,4
+agent_v3,trec-202249|NCT00112385,2,needs_review,,1,1,3531,3632,0.010151,0,1,23
+agent_v3,trec-202250|NCT04804618,2,needs_review,,1,1,1477,937,0.002799,0,0,6
+agent_v3,trec-20224|NCT00414557,2,needs_review,,1,1,1728,1890,0.005986,0,0,12
+agent_v3,trec-202246|NCT04591613,2,not_eligible,"AND persistence of at least one symptom present in the first 3 weeks of a COVID-19, more than 8 weeks away from the first symptoms of COVID-19. OR late onset of at least one new symptom a minimum of 3 weeks and a maximum of 6 months after the first symptoms of a CoV-2 SARS infection.",1,1,1600,1105,0.002668,0,0,11
+agent_v3,trec-202242|NCT01813630,2,needs_review,,1,1,1328,1302,0.004132,0,2,8
+agent_v3,trec-202250|NCT04132193,2,likely_eligible,,1,1,1236,567,0.002279,0,0,2
+agent_v3,trec-202211|NCT04219332,2,needs_review,,1,1,2043,2151,0.006577,0,2,19
+agent_v3,trec-202246|NCT03154515,2,not_eligible,Interval between onset of symptoms and enrollment to the study not more than 48 hours,1,1,1537,1281,0.002434,0,0,11
+agent_v3,trec-20226|NCT00469196,2,needs_review,,1,1,1383,946,0.004149,0,0,5
+agent_v3,trec-202247|NCT02761174,2,not_eligible,"Telangiectasias may be observed in connection with rosacea, but rosacea must not demonstrate clinical active inflammation or acne",1,1,1999,3036,0.004074,0,0,24
+agent_v3,trec-202220|NCT01622322,2,likely_eligible,,1,1,1298,1502,0.00257,0,0,9
+agent_v3,trec-202240|NCT01391052,2,needs_review,,1,1,1624,1408,0.003749,0,0,13
+agent_v3,trec-202215|NCT02516085,2,needs_review,,1,1,1349,1210,0.003991,0,1,6
+agent_v3,trec-202233|NCT04709965,2,not_eligible,Biochemically or genetically confirmed diagnosis of inborn disorder of metabolism where no well described dysmorphic facial features are known to be associated with disorder,1,1,1351,922,0.002456,0,1,5
+agent_v3,trec-202215|NCT03963453,2,needs_review,,1,1,1290,1166,0.003598,0,0,6
+agent_v3,trec-202211|NCT03117283,2,needs_review,,1,1,1450,1363,0.003946,0,0,9
+agent_v3,trec-20224|NCT02010918,2,needs_review,,1,2,2696,2527,0.00774,0,0,15
+agent_v3,trec-202248|NCT03499522,2,needs_review,,1,1,1399,1240,0.003213,0,0,7
+agent_v3,trec-202211|NCT02372747,2,needs_review,,1,1,1398,1399,0.004732,0,0,8
+agent_v3,trec-202211|NCT01913223,2,not_eligible,"in the esophagus: squamous cell carcinoma (well differentiated G1) or high grade dysplasia or neoplasia on barrett esophagus with high grade dysplasia or adenocarcinoma confirmed by two different pathologists, with only superficial tissue (mucosal invasion (T1m) and no lymph nodes on EUS endoscopy radial and mini probe), larger than 15 mm of diameter, with an extension of less than 10 cm high and less than two thirds of the esophageal circumference",1,1,2196,1922,0.004515,0,0,14
+agent_v3,trec-202248|NCT04647227,1,not_eligible,Have an elective surgical procedure planned during the duration of their participation in the study*,1,1,1913,2249,0.003761,0,0,15
+agent_v3,trec-202230|NCT04732793,1,needs_review,,1,2,2371,2055,0.006832,0,0,9
+agent_v3,trec-202235|NCT01717794,1,not_eligible,Age ≤ 75 years,0,0,0,0,0.0,9,1,10
+agent_v3,trec-202241|NCT03026504,1,not_eligible,Subjects demonstrating symptoms of visual loss (transient or permanent blindness) or diplopia attributable to GCA.,1,1,2980,2564,0.00363,0,2,23
+agent_v3,trec-20223|NCT00224081,1,not_eligible,Chronic hemodialysis,1,1,1435,1948,0.005069,0,0,7
+agent_v3,trec-202214|NCT00958438,1,not_eligible,Acute gout flare within 2 weeks of the screening visit or during screening;,1,1,1618,1645,0.0035,0,1,10
+agent_v3,trec-202234|NCT03718637,1,likely_eligible,,1,0,685,618,0.000378,0,0,2
+agent_v3,trec-202225|NCT02307916,1,not_eligible,Active otitis media or chronic otorrhea from the middle ear,1,1,1712,1893,0.004002,0,1,14
+agent_v3,trec-202245|NCT03544840,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202210|NCT02445118,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202215|NCT01982695,1,needs_review,,1,1,1473,1262,0.004348,0,1,9
+agent_v3,trec-20229|NCT01249300,1,likely_eligible,,1,0,837,371,0.000269,0,0,2
+agent_v3,trec-20221|NCT00512707,1,needs_review,,1,1,2294,2686,0.008302,0,1,16
+agent_v3,trec-202223|NCT02705937,1,not_eligible,Patients seen in the psychiatry department requiring the prescription of psychotropic drugs (antidepressants anxiolytics) for over 6 weeks,1,1,1722,1579,0.003327,0,0,16
+agent_v3,trec-202216|NCT03528070,1,needs_review,,1,1,1409,1610,0.005168,0,0,2
+agent_v3,trec-202250|NCT02814045,1,needs_review,,1,1,2546,2544,0.007339,0,0,15
+agent_v3,trec-20222|NCT02932761,1,not_eligible,Clearly diagnosed with CSD.,1,1,2013,2855,0.006022,0,0,21
+agent_v3,trec-20224|NCT02800759,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202237|NCT02180217,1,not_eligible,Hypertensive patients with uncontrolled blood pressure.,1,1,2488,3273,0.006263,0,1,20
+agent_v3,trec-202222|NCT03140813,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202246|NCT02283203,1,not_eligible,Fever onset less than 24 hours,1,1,1565,1730,0.003047,0,2,18
+agent_v3,trec-20228|NCT01566409,1,not_eligible,Children between 2 and 16 years and referral to our out patient clinic with either constipation or fecal incontinence.,1,1,1789,1522,0.004172,0,0,6
+agent_v3,trec-20227|NCT02311322,1,not_eligible,Bone age delay (greater than 3 years) or,0,0,0,0,0.0,13,1,14
+agent_v3,trec-202220|NCT04541316,1,not_eligible,Patients who underwent inguinal hernia repair with the 3D dynamic responsive device named ProFlor,1,1,1396,1308,0.003773,0,0,4
+agent_v3,trec-202243|NCT03944278,1,needs_review,,1,2,3596,3054,0.011607,0,0,22
+agent_v3,trec-202244|NCT04711655,1,not_eligible,Patients with sliding hiatal hernia> 2 cm.,1,1,2083,1985,0.007043,0,2,18
+agent_v3,trec-20226|NCT00720954,1,not_eligible,Patients who went under pleural biopsy before,1,1,1455,2183,0.00852,0,0,10
+agent_v3,trec-202238|NCT02111369,1,not_eligible,Diagnosis of essential voice tremor,1,1,1393,1207,0.002878,0,0,6
+agent_v3,trec-202239|NCT01825785,1,not_eligible,"Low bone mineral density, defined by bone mineral density (BMD) T-scores between -1.0 and -2.5, inclusive, for the lumbar spine [L1-L4] or total evaluable vertebrae [if fewer than L1-L4] or total hip)",1,1,1746,1220,0.004013,0,1,8
+agent_v3,trec-202221|NCT00390104,1,not_eligible,having a clinical and/or pathological diagnosis of a muscular dystrophy,1,1,1391,1374,0.002603,0,0,8
+agent_v3,trec-202240|NCT02932618,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202224|NCT03287648,1,needs_review,,1,1,1396,1649,0.003981,0,0,9
+agent_v3,trec-202218|NCT03676933,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202232|NCT03181243,1,not_eligible,"Malformation of genital organs (e.g. spermatic cord, testicle)",1,1,1454,1303,0.002729,0,0,7
+agent_v3,trec-202231|NCT04702152,1,not_eligible,Participants with a history of neurological disorders or of sleep disorders will be excluded.,1,1,1206,945,0.002615,0,0,2
+agent_v3,trec-202226|NCT02282150,1,not_eligible,Diagnosed with adrenal insufficiency due to hypopituitarism,1,1,1575,1309,0.002784,0,0,12
+agent_v3,trec-202233|NCT03059043,1,not_eligible,Evidence of connective tissue disease or other systemic diseases that may confound the results of the study;,1,1,1528,1304,0.002498,0,0,12
+agent_v3,trec-202242|NCT00406926,1,needs_review,,1,2,2183,2042,0.009455,0,1,9
+agent_v3,trec-202211|NCT03250091,1,not_eligible,Known gastric cancer Unwillingness or inability to co-operate,1,1,1107,1048,0.003844,0,0,2
+agent_v3,trec-20225|NCT04533425,1,not_eligible,Adult patients 40 years of age or older who present to the Emergency Department with syncope or presyncope.,1,1,1939,880,0.003184,0,0,6
+agent_v3,trec-202228|NCT00113568,1,needs_review,,1,2,1937,1293,0.007198,0,0,5
+agent_v3,trec-202229|NCT04728685,1,not_eligible,"At least one additional neurological sign should be present including- (a) Diminished Achillis/Hamstring tendon reflex, tested in the supine position or (b) Hyposthesia in any of the L4-S2 dermatome, or (c) Muscle weakness in any of the L4-S2 myotome.",1,1,1667,1827,0.005302,0,0,8
+agent_v3,trec-202213|NCT04704141,1,likely_eligible,,1,1,1243,1196,0.004834,0,0,5
+agent_v3,trec-202247|NCT01125930,1,not_eligible,"Papulopustular, Ocular-only, Phymatous rosacea, Steroid rosacea, pyoderma faciale",1,1,1673,1776,0.004682,0,0,16
+agent_v3,trec-202217|NCT03759483,1,needs_review,,1,1,1189,718,0.002572,0,0,4
+agent_v3,trec-202212|NCT01413698,1,not_eligible,Hemodynamic instability and/or SOB.,1,1,1536,1427,0.003485,0,1,9
+agent_v3,trec-202219|NCT00358761,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202236|NCT01442623,1,not_eligible,"Fluctuating Symptoms (Meniere's disease, migrainous vertigo) or active BPPV.",1,1,1577,1601,0.002928,0,0,10
+agent_v3,trec-202249|NCT03981744,1,not_eligible,Has PM or DM which is considered active despite receiving at least 1 standard-of-care treatment by the investigator,1,1,3115,2172,0.004977,0,0,18
+agent_v3,trec-202248|NCT02280265,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-20223|NCT01158794,1,not_eligible,"History of ≥ 12 lifetime erythrocyte transfusions who have not yet initiated treatment to unload iron (iron chelation or therapeutic phlebotomy), or",1,1,1602,835,0.004047,0,0,4
+agent_v3,trec-202227|NCT03201042,1,not_eligible,"Documented new onset of Lyme disease symptoms without a typical EM rash or with no rash. If a rash is present, photographic evidence must be provided.",1,1,2047,2176,0.003962,0,0,24
+agent_v3,trec-202230|NCT03174080,1,not_eligible,Patients over the age of 50 years old,1,1,1447,1333,0.002424,0,0,10
+agent_v3,trec-202248|NCT03947567,1,needs_review,,1,1,2344,2071,0.007774,0,0,12
+agent_v3,trec-202230|NCT00265447,1,not_eligible,"age<50,inability to exercise and ambulate independently, physical limitation secondary to a condition that is not modifiable by exercise (e.g., active cancer), knee replacement (past or scheduled), total hip joint replacement less than 6 months ago, current participation in regular conditioning exercise, participation in another research study,",0,0,0,0,0.0,2,1,3
+agent_v3,trec-202230|NCT02837900,1,needs_review,,1,1,3022,2638,0.011387,0,0,19
+agent_v3,trec-202223|NCT04843345,1,not_eligible,Interstitial lung disease due to alternative autoimmune etiology,1,1,2321,2110,0.008444,0,0,15
+agent_v3,trec-20222|NCT02275546,1,not_eligible,"healthy, non-pregnant, pre-menopausal female who is not using NuvaRing.",1,1,2465,2928,0.005588,0,0,17
+agent_v3,trec-202234|NCT01476605,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202230|NCT00000406,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202214|NCT01145274,1,not_eligible,the patient show gout attack on taking allopurinol,1,1,1892,1874,0.002979,0,0,17
+agent_v3,trec-202246|NCT04574765,1,not_eligible,Asymptomatic as per daily screening.,1,1,1462,1832,0.003979,0,0,12
+agent_v3,trec-202248|NCT03947320,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202234|NCT01746420,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202223|NCT00565669,1,needs_review,,1,1,2277,2647,0.008612,0,0,18
+agent_v3,trec-202214|NCT02344862,1,not_eligible,Gouty arthritis within two weeks before start of study treatment,1,1,1534,1284,0.002731,0,2,11
+agent_v3,trec-202241|NCT04010097,1,not_eligible,Patients free from GCA,1,1,1559,1217,0.002731,0,0,10
+agent_v3,trec-202248|NCT04456387,1,needs_review,,1,2,3599,3327,0.01519,0,1,22
+agent_v3,trec-202222|NCT03816540,1,not_eligible,"Males and females between the ages of 50-90 with a molecular documentation of a fragile X premutation, diagnosed with FXTAS.",1,1,2170,1204,0.004117,0,0,10
+agent_v3,trec-202230|NCT03562429,1,not_eligible,age between 50,1,1,1472,2029,0.00738,0,0,9
+agent_v3,trec-202248|NCT04567511,1,not_eligible,"Adequate hepatic function, defined as total bilirubin ≤1.5 × age-adapted upper limit of normal (ULN) (excluding Gilbert's syndrome) and both AST and ALT ≤3 × age-adapted ULN at the time of screening, and no clinical signs or known laboratory/radiographic evidence consistent with cirrhosis",0,0,0,0,0.0,20,2,22
+agent_v3,trec-20222|NCT03077555,1,not_eligible,contraindicated to use combined hormonal contraception,1,1,1291,1444,0.005491,0,2,7
+agent_v3,trec-202246|NCT04621461,1,not_eligible,Age 60 years and older,1,1,1457,1695,0.003573,0,2,16
+agent_v3,trec-20224|NCT03637595,1,needs_review,,1,1,1894,2034,0.006629,0,1,14
+agent_v3,trec-202244|NCT01453985,1,not_eligible,"any distinct hiatal hernia detectable by gastroscopy or barium radiography, dysphagia, esophageal strictures, poor physical status (American Society of Anesthesiologists (ASA) scores III and IV) and pregnancy.",1,1,1456,1236,0.002738,0,0,2
+agent_v3,trec-20224|NCT04796129,1,not_eligible,"Having any systemic disease like the diabetes mellitus, hypertension, coronary after disease",1,1,1433,1179,0.002986,0,0,6
+agent_v3,trec-202246|NCT04426006,1,not_eligible,Report of known active SARS-CoV-2 infection within 10 days prior to the date of signing the consent. Known active SARS-CoV-2 infection is defined as a positive result on a diagnostic RT-PCR test.,1,1,1664,1163,0.003184,0,0,9
+agent_v3,trec-20228|NCT00153114,1,not_eligible,Male or female outpatients between the ages of 4 to 16 years.,1,1,2083,2449,0.006124,0,0,20
+agent_v3,trec-20221|NCT00351819,1,not_eligible,Non-cancer chronic pain,1,1,2170,3253,0.011005,0,0,22
+agent_v3,trec-202225|NCT01959152,1,not_eligible,"Up to a moderate sensorineural hearing loss in the low-to-mid frequencies (pure tone average ≤ 65 dB HL for 125, 250, 500, and 1000 Hz) and a severe-to-profound sensorineural hearing loss in the high frequencies (pure tone average ≥ 70 dB HL for 2,000, 4,000, and 8,000 Hz) in the ear to be implanted",1,1,2211,1828,0.006613,0,0,12
+agent_v3,trec-202235|NCT01932723,1,needs_review,,1,1,1634,1047,0.004833,0,0,6
+agent_v3,trec-202248|NCT01589848,1,not_eligible,Must be referred women who sign the informed consent form.,1,1,1468,1406,0.005395,0,0,10
+agent_v3,trec-202248|NCT02502149,1,not_eligible,"Have severe hemophilia A, defined as <1 IU/dL (<1%) endogenous FVIII as determined by one-stage clotting assay from the central laboratory at Screening.",1,1,2308,1783,0.006824,0,0,10
+agent_v3,trec-202244|NCT00236197,1,needs_review,,1,1,1607,1490,0.003322,0,1,8
+agent_v3,trec-202244|NCT00641602,1,needs_review,,1,2,2009,1077,0.004978,0,0,5
+agent_v3,trec-202248|NCT00914459,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-20221|NCT01893281,1,not_eligible,"Male participants with a diagnosis of hypogonadism and documented biochemical failure (total testosterone <300 ng/dL) when treated with the highest dose of a topical testosterone gel tolerated by the participant. Documentation of biochemical failure includes: the name and dose of the topical testosterone gel, a lab report showing a total testosterone level <300 ng/dL while on therapy, or a written chart report stating that there was a clear lack of efficacy, including the participant's serum total testosterone level at the time of failure",1,1,2487,2343,0.004238,0,0,17
+agent_v3,trec-202248|NCT02279199,1,not_eligible,Acute bleed or injury in the last two weeks that prevents activity,1,1,1245,1174,0.004783,0,0,5
+agent_v3,trec-202239|NCT02803190,1,needs_review,,1,1,1677,1285,0.004319,0,0,8
+agent_v3,trec-202248|NCT02225483,1,not_eligible,documented circulating FVIII level of ≤1%,1,1,1248,901,0.004541,0,1,6
+agent_v3,trec-202244|NCT01241149,1,needs_review,,1,2,2310,2194,0.009557,0,1,13
+agent_v3,trec-202244|NCT02320968,1,not_eligible,"Clinically diagnosed with gastroesophageal reflux disease with extra-esophageal symptoms (i.e. chronic cough, choking, aspiration, chronic post nasal drip, globus, sore throat, throat clearing);",1,1,1744,1594,0.002961,0,1,16
+agent_v3,trec-202215|NCT02760264,1,needs_review,,1,1,3177,2332,0.008386,0,1,21
+agent_v3,trec-202248|NCT01105546,1,not_eligible,"Family history of thrombosis at an early age (< 40 years), known thrombophilia, any previous thrombosis including catheter-related deep vein thrombosis, previous neonatal thrombosis.",0,0,0,0,0.0,15,1,16
+agent_v3,trec-202210|NCT04716309,1,not_eligible,"distal radius fractures of AO- A2, A3 and C1 which should be operated on in accordance with Norwegian guidelines",1,1,1419,1470,0.00264,0,0,15
+agent_v3,trec-202220|NCT01429480,1,not_eligible,Patients undergoing elective primary unilateral open tension-free mesh inguinal hernia repair,1,1,1334,1449,0.002518,0,1,12
+agent_v3,trec-202237|NCT02663609,1,not_eligible,Diagnosed with ACTH independent endogenous Cushing's Syndrome,1,1,1420,1127,0.00278,0,0,5
+agent_v3,trec-202224|NCT01917110,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202248|NCT02306694,1,needs_review,,1,1,1495,1323,0.004594,0,1,7
+agent_v3,trec-20222|NCT00305227,1,not_eligible,current symptomatic uncomplicated cystitis,1,1,2133,2459,0.004352,0,1,24
+agent_v3,trec-20228|NCT03980327,0,needs_review,,1,1,1448,951,0.004342,0,1,6
+agent_v3,trec-202228|NCT04584580,0,not_eligible,Prothrombin time (PT) ≥2 seconds above the upper limit of age-appropriate local reference range within the past 24 hours,0,0,0,0,0.0,12,1,13
+agent_v3,trec-20221|NCT00001181,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202216|NCT00262132,0,not_eligible,"New acute pulmonary sarcoidosis defined as a FVC or FEV1 less than 80 percent of predicted plus symptoms of worsening dyspnea, cough, chest pain, or wheezing in patients without a prior history of pulmonary sarcoidosis. All such patients will also require bronchoscopy with transbronchial biopsy that demonstrates noncaseating granulomas of unknown cause. Such patients are usually treated for acute pulmonary sarcoidosis. The transbronchial biopsy specimens must have negative stains for mycobacteria and fungi.",1,1,2017,1573,0.003318,0,1,15
+agent_v3,trec-202236|NCT04709146,0,needs_review,,1,2,2004,1585,0.008298,0,0,3
+agent_v3,trec-202210|NCT00881595,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-20222|NCT04758871,1,not_eligible,Normal ultrasound examination at enrollment (or if <12 months old),1,1,2132,2364,0.005875,0,2,19
+agent_v3,trec-202225|NCT02667301,0,needs_review,,1,1,1656,1119,0.003495,0,0,4
+agent_v3,trec-202212|NCT01687647,0,needs_review,,1,1,1708,1195,0.004262,0,0,6
+agent_v3,trec-202235|NCT02372123,0,not_eligible,"Nulliparous women: aged over 18 years, diagnosis of primary dysmenorrhea according to Primary Dysmenorrhea Consensus Guideline, having regular menstrual cycles, a history of menstrual pain starting in the first few years after menarche and menstrual pain rated higher than 40 mm on a visual analog scale considering the last six months",1,1,1677,1361,0.003742,0,0,12
+agent_v3,trec-202219|NCT01202487,0,not_eligible,with a laceration that is less than 3 cm in length (the upper limit recommended for tissue adhesive repair by the manufacturer).,1,1,1611,1222,0.003487,0,1,10
+agent_v3,trec-202227|NCT04822909,0,not_eligible,"Chronic and recurrent ENL cases of leprosy regardless of age, sex and treatment status with MDT",1,1,1486,1477,0.003363,0,0,10
+agent_v3,trec-20229|NCT03759756,0,not_eligible,Histologically verified early esophageal squamous cell cancer.,1,1,1265,704,0.002289,0,0,3
+agent_v3,trec-202233|NCT00348218,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202217|NCT04693702,0,not_eligible,Patient had moderate to severe baseline vision impairment with CDVA of 20/63 or worse (decimal = 0.317 or less; logMAR greater than or equal to 0.50) in the treated eye(s),1,1,1485,1786,0.004057,0,0,7
+agent_v3,trec-20225|NCT04768608,0,not_eligible,"CRPC patients:Serum testosterone reached castration level (<50ng/dl or<1.7nmol/L) and: prostate specific antigen (PSA) increased more than 50% at intervals of one week or three consecutive times, with PSA>2 ng/ml; or imaging scans revealed two or more new lesions or enlargement of soft tissue lesions that met the criteria for evaluating solid tumor response.",1,1,2352,1730,0.004395,0,3,21
+agent_v3,trec-202231|NCT01461473,0,not_eligible,A diagnosis of obstructive sleep apnea based upon medical history and apnea- hypopnea index > = 10.0 or oxygen desaturation index (ODI; ≥4%) ≥ 10.0 on Diagnostic Polysomnogram.,1,1,2504,1853,0.004004,0,1,17
+agent_v3,trec-202221|NCT02103075,0,not_eligible,Clinical diagnosis of Spinocerebellar ataxia,1,1,1263,1343,0.003224,0,0,5
+agent_v3,trec-202213|NCT01585831,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202240|NCT02264730,0,needs_review,,1,1,1510,587,0.002952,0,0,2
+agent_v3,trec-202245|NCT03982511,0,not_eligible,Significant child or parent developmental delay,1,2,1830,1965,0.011215,0,1,9
+agent_v3,trec-202234|NCT02266433,0,not_eligible,Patients age 18 years of age or older from all racial/ethnic types,1,1,1565,1415,0.002511,0,0,6
+agent_v3,trec-202249|NCT00001871,0,needs_review,,1,1,1330,954,0.002919,0,1,4
+agent_v3,trec-202244|NCT01899183,0,likely_eligible,,1,0,717,579,0.000361,0,1,2
+agent_v3,trec-202247|NCT02322866,0,not_eligible,noninflammatory lesions (open and closed comedones),1,1,1969,2164,0.003724,0,1,23
+agent_v3,trec-202237|NCT00001180,0,not_eligible,The normal volunteers are obtained through the NIH volunteer program or are NIH employees. Normal volunteers are in excellent health and are receiving no chronic medications.,1,1,1391,527,0.00231,0,0,2
+agent_v3,trec-20223|NCT01522794,0,not_eligible,"Healthy as determined by medical history, physical examination, vital signs, 12 lead electrocardiogram, and clinical laboratory parameters",1,1,1908,1910,0.004302,0,1,15
+agent_v3,trec-202229|NCT01089491,0,not_eligible,Scheduled for epiduroscopy assisted epidural neurolysis,1,1,1401,811,0.003033,0,1,6
+agent_v3,trec-202242|NCT00522353,0,needs_review,,1,1,1345,1669,0.003148,0,0,12
+agent_v3,trec-202232|NCT02872532,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202226|NCT04682340,0,not_eligible,"Control group: thyroid autoantibody negative, normal thyroid function",1,1,1602,1642,0.004012,0,1,10
+agent_v3,trec-20227|NCT04513171,0,not_eligible,"Short stature etiologies other than GHD, such as idiopathic short stature, Turner syndrome, Prader-Willi syndrome, Russell-Silver syndrome, born small for gestational age regardless of GH status.",1,1,2166,2502,0.009757,0,1,17
+agent_v3,trec-20226|NCT03272997,0,not_eligible,Thoracic malignancies,1,1,1302,867,0.002524,0,0,7
+agent_v3,trec-202250|NCT02579252,0,needs_review,,1,1,2584,2661,0.009151,0,1,24
+agent_v3,trec-202223|NCT01105221,0,needs_review,,1,1,1835,1785,0.005322,0,0,14
+agent_v3,trec-202214|NCT02083510,0,not_eligible,Acute new-onset pericarditis or recurrent pericarditis (≥2 following criteria),1,1,2018,2398,0.005421,0,1,22
+agent_v3,trec-202239|NCT01374412,0,likely_eligible,,1,0,641,728,0.000428,0,0,2
+agent_v3,trec-202211|NCT00579410,0,needs_review,,1,1,1309,1148,0.002263,0,0,9
+agent_v3,trec-20222|NCT03385551,0,not_eligible,Hormone therapy treatment (sex hormones or vaginal treatments or steroids) in the last three months Women who had abnormal vaginal bleeding or uterine bleeding of unknown cause,1,1,2070,2078,0.003762,0,1,16
+agent_v3,trec-202243|NCT01078467,0,needs_review,,1,1,1596,1191,0.002566,0,1,14
+agent_v3,trec-202215|NCT04387864,0,not_eligible,muscle strength of >3/5 according to the manual muscle strength evaluation on the healthy lower extremity,1,1,1287,1094,0.002355,0,1,9
+agent_v3,trec-202220|NCT04839848,0,not_eligible,"All Lichtenstein and similar open mesh repairs that have been registered in the SHR from September 1, 2012, until December 31, 2018.",1,1,1283,954,0.002902,0,0,5
+agent_v3,trec-202222|NCT04845776,0,not_eligible,"A major single-gene disorder such as Fragile X, Down's Syndrome.",1,1,2474,1979,0.004851,0,1,17
+agent_v3,trec-202230|NCT04290442,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202246|NCT00378846,0,needs_review,,1,1,1392,1434,0.004757,0,0,9
+agent_v3,trec-202218|NCT03443765,0,not_eligible,Healthy individuals (control group),1,1,1380,1966,0.00342,0,0,10
+agent_v3,trec-20224|NCT04303026,0,needs_review,,1,2,2865,2277,0.008919,0,2,16
+agent_v3,trec-202224|NCT02466932,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202225|NCT04601909,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202238|NCT04067622,0,not_eligible,Requiring ICU care,1,1,1740,1827,0.00377,0,0,15
+agent_v3,trec-202241|NCT00870922,0,not_eligible,Jaw locking,1,1,1815,2072,0.008561,0,0,14
+agent_v3,trec-202248|NCT02953249,0,not_eligible,Individuals with type 1 diabetes mellitus for study group,1,1,1206,1076,0.004392,0,0,3
+agent_v3,trec-202236|NCT03850353,0,not_eligible,Group 1: subjects diagnosed with OSAS based sleep study,1,1,1580,1545,0.003313,0,1,11
+agent_v3,trec-20221|NCT00797433,0,not_eligible,Admission diagnosis of acute respiratory failure requiring endotracheal intubation and mechanical ventilation for > 24 hours,1,1,1682,1676,0.00351,0,0,10
+agent_v3,trec-20228|NCT01952080,0,not_eligible,"Current history of SBS as a result of major intestinal resection, (eg, due to necrotizing enterocolitis, midgut volvulus, intestinal atresia, or gastroschisis) for at least 12 months prior to screening",1,1,1808,1810,0.0069,0,0,7
+agent_v3,trec-202227|NCT00000938,0,not_eligible,"Have had one or more of the following symptoms and conditions that have persisted for at least 6 months (but less than 12 years) and are not attributable to another cause or condition: a) widespread musculoskeletal pain and fatigue that began coincident with or within 6 months following initial infection with B. burgdorferi. b) certain neurologic symptoms including memory impairment and nerve pain, beginning within 6 months following initial infection with B. burgdorferi.",1,1,2055,2102,0.003696,0,1,18
+agent_v3,trec-202210|NCT03168646,0,not_eligible,obvious ulnar abutment syndrome with ulnar side wrist pain,1,1,1188,839,0.002338,0,0,4
+agent_v3,trec-20229|NCT00451841,0,not_eligible,Dysphagia,1,1,1391,1192,0.002586,0,1,10
+agent_v3,trec-202235|NCT00204074,0,needs_review,,1,1,1595,1608,0.005955,0,0,12
+agent_v3,trec-20225|NCT00871611,0,needs_review,,1,1,1266,563,0.002629,0,0,3
+agent_v3,trec-202210|NCT00628537,0,not_eligible,Diagnosis of hemiplegic stroke 6 months to 20 years prior to enrollment in this study;,1,1,1947,2194,0.004351,0,0,18
+agent_v3,trec-202233|NCT01760668,0,not_eligible,Turner syndrome (TS).,1,1,1435,1471,0.004111,0,2,12
+agent_v3,trec-202210|NCT02067624,0,needs_review,,1,1,1362,1444,0.005036,0,1,8
+agent_v3,trec-202231|NCT02484846,0,not_eligible,"Diagnosed as having severe sleep apnea syndrome, narcolepsy or chronic insomnia",1,1,1568,1683,0.004726,0,2,14
+agent_v3,trec-202234|NCT03996928,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202213|NCT01082913,0,likely_eligible,,1,0,562,112,0.000112,0,0,1
+agent_v3,trec-202249|NCT01002781,0,not_eligible,"Patients must have been diagnosed with adult-onset Still's disease according to the criteria of Yamaguchi (at least 5 criteria in total, including at least 2 major criteria), although these criteria do not have to be present at the time of inclusion in the study.",1,1,2340,2036,0.005079,0,1,16
+agent_v3,trec-202219|NCT02586961,0,not_eligible,Infants aged 6 weeks to 12 months admitted in paediatric emergency,1,1,1879,1606,0.003427,0,0,17
+agent_v3,trec-202235|NCT03608215,0,not_eligible,years old PDM patients,1,1,1477,1964,0.008469,0,0,12
+agent_v3,trec-202240|NCT02084342,0,not_eligible,"blood disease，such as anaemia, idiopathic thrombocytopenic purpura(ITP)",1,1,1693,1628,0.004077,0,0,12
+agent_v3,trec-202225|NCT02554422,0,not_eligible,The targeted subject population consists of patients undergoing stapedotomy for otosclerosis and subjects with a normal ossicular chain who are subject to the placement of a cochlear implant to treat hearing loss.,1,1,1423,1048,0.002582,0,0,6
+agent_v3,trec-202231|NCT00501215,0,needs_review,,1,1,1932,1776,0.006065,0,0,10
+agent_v3,trec-202212|NCT04253405,0,not_eligible,Sequential adult patients 18 years of age or older admitted to the hospital with pulmonary fibrosis and acute onset of respiratory failure that meets criteria A and B bellow.,1,1,1946,2027,0.003224,0,0,18
+agent_v3,trec-202227|NCT00958139,0,needs_review,,1,2,1861,1300,0.005588,0,1,7
+agent_v3,trec-202225|NCT00377260,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202235|NCT03368898,0,needs_review,,1,1,2154,2596,0.007916,0,0,16
+agent_v3,trec-202217|NCT00366405,0,needs_review,,1,1,1937,2292,0.006608,0,0,14
+agent_v3,trec-202231|NCT00755495,0,not_eligible,"Based on sleep history, the subject has had primary insomnia as defined by the Diagnostic and Statistical Manual of Mental Disorders, 4th Edition Revised (DSM-IV-TR™) for at least 3 months.",1,1,2509,2249,0.004077,0,1,23
+agent_v3,trec-202217|NCT00001166,0,needs_review,,1,1,1134,329,0.002125,0,0,1
+agent_v3,trec-202227|NCT02389777,0,needs_review,,1,1,1364,1017,0.002792,0,0,8
+agent_v3,trec-20225|NCT04304560,0,not_eligible,Subjects with type-2 diabetes history >=5 years,1,1,1565,1476,0.003114,0,1,16
+agent_v3,trec-202233|NCT01829191,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-20229|NCT01703780,0,not_eligible,"Resistant hypertension,ascertained according to AHA criteria: blood pressure remaining above goal (< 140/90 mm Hg for the general population and < 130/80 mm Hg for patients with diabetes or renal disease) despite using optimal doses of 3 antihypertensive agents of different classes(including a diuretic) for half to one year.",1,1,1830,1675,0.004311,0,1,11
+agent_v3,trec-202235|NCT03281109,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202236|NCT02379819,0,needs_review,,1,2,2177,1477,0.007707,0,2,10
+agent_v3,trec-202217|NCT04747808,0,not_eligible,Diagnosed with primary open-angle glaucoma or ocular hypertension in both eyes,1,1,1342,1308,0.002599,0,1,6
+agent_v3,trec-20228|NCT04614935,0,not_eligible,Have been potty-trained for stool at some point,1,1,1540,1801,0.003391,0,0,10
+agent_v3,trec-202236|NCT01867515,0,not_eligible,individuals with hearing thresholds of 20 dB HL or better at all octave frequencies between 250 Hz and 4000 Hz,1,1,1599,1708,0.006948,0,0,6
+agent_v3,trec-202225|NCT01780025,0,not_eligible,mixed hearing loss,1,1,1136,437,0.001991,0,0,1
+agent_v3,trec-202237|NCT04599374,0,not_eligible,"secondary cause of obesity such as hypothalamic obesity, Cushing syndrome, and hypophysis dysfunction, etc.,2)pregnancy or location, 3) severe heart, liver and kidney dysfunction",1,1,1390,748,0.002451,0,1,2
+agent_v3,trec-202231|NCT01680380,0,needs_review,,1,1,1183,833,0.002311,0,1,3
+agent_v3,trec-20228|NCT04361656,0,not_eligible,Has a negative urine pregnancy test (hCG) for female of reproductive age.,1,1,1827,1877,0.003584,0,1,14
+agent_v3,trec-202213|NCT03167008,0,not_eligible,infertile male patients without any detectable cause with normal clinical examination and abnormal semen parameters.,1,1,1314,604,0.003063,0,0,3
+agent_v3,trec-202247|NCT02404285,0,not_eligible,"In the area to be treated, has no significant facial dermatological conditions other than acne (as determined by the investigator) that would interfere with any study treatment or procedure",1,1,2445,2554,0.008548,0,0,17
+agent_v3,trec-202210|NCT00438672,0,not_eligible,onset of pain within the past 6 months,1,1,1242,1062,0.00224,0,1,7
+agent_v3,trec-202249|NCT04643470,0,not_eligible,Clinical diagnosis of SLE according to the Systemic Lupus International Collaborating Clinics 2012 criteria.,1,1,1578,841,0.003225,0,0,4
+agent_v3,trec-202216|NCT00040248,0,not_eligible,A positive assay for anti-proteinase 3 or anti-myeloperoxidase autoantibodies (ANCA) and the presence of glomerulonephritis defined by red blood cell casts and proteinuria or renal biopsy showing necrotizing glomerulonephritis in the absence of immune deposits.,1,1,2399,2303,0.004346,0,1,16
+agent_v3,trec-202210|NCT02219555,0,not_eligible,Does the patient have a clinical symptoms of Carpal Tunnel Syndrome (CTS)?,1,1,1986,2236,0.006196,0,1,19
+agent_v3,trec-202228|NCT00355108,0,not_eligible,"Repeated, spontaneous epistaxis in a known Rendu Osler patient who wants global caring, these must be daily epistaxis (> 28 a month) or a total amount of 60 minutes of bleeding a month (50 % Rendu-Osler patients bleed before 20 and 99 % at 50 when penetrance is complete).",1,1,1909,1691,0.003284,0,0,10
+agent_v3,trec-202227|NCT00358761,0,not_eligible,"Acute onset (within 14 days of visit to NIH) of an annular, erythematous, expanding erythema migrans (EM)-like rash that attains a size of at least 5 cm in diameter, when no alternative explanation for the rash can be found, and thought by the study physician to have a high likelihood to be due to STARI (due to exposure history, tick identification).",1,1,1857,1535,0.003507,0,0,7
+agent_v4,trec-202211|NCT03313700,2,needs_review,,1,1,1943,2058,0.005521,0,2,19
+agent_v4,trec-202244|NCT04028466,2,needs_review,,1,1,1906,2032,0.005656,0,1,16
+agent_v4,trec-202239|NCT02566655,2,needs_review,,1,1,2018,1822,0.004837,0,0,15
+agent_v4,trec-202238|NCT02883738,2,likely_eligible,,1,0,670,1019,0.000576,0,0,5
+agent_v4,trec-202234|NCT03935516,2,not_eligible,Both bone forearm fractures in which the fracture of the radius and/or ulna is located in the proximal one half of the bone,1,1,1915,1951,0.004427,0,0,15
+agent_v4,trec-202220|NCT03526731,2,likely_eligible,,1,1,1324,1956,0.008097,0,0,2
+agent_v4,trec-202230|NCT01444365,2,needs_review,,1,2,2410,1878,0.010752,0,0,5
+agent_v4,trec-202226|NCT00005664,2,likely_eligible,,1,1,1740,1424,0.003297,0,0,6
+agent_v4,trec-20224|NCT02955225,2,needs_review,,1,1,2645,3018,0.009953,0,1,16
+agent_v4,trec-202248|NCT03520712,2,needs_review,,1,1,2734,1564,0.007147,0,1,10
+agent_v4,trec-202240|NCT04053699,2,not_eligible,Currently receiving frequent on-demand treatment with a VWF-containing product,1,1,2123,2392,0.007739,0,1,16
+agent_v4,trec-202250|NCT02957227,2,likely_eligible,,1,0,727,354,0.00025,0,0,2
+agent_v4,trec-202243|NCT03293368,2,needs_review,,1,1,1910,1459,0.004219,0,0,8
+agent_v4,trec-202235|NCT01992718,2,needs_review,,1,1,1546,1038,0.003389,0,0,7
+agent_v4,trec-202233|NCT03236571,2,needs_review,,1,1,1306,1209,0.003614,0,1,5
+agent_v4,trec-202246|NCT04518410,2,not_eligible,temperature > 38°C (100.4°F),1,1,2457,2007,0.003271,0,0,24
+agent_v4,trec-202210|NCT01662947,2,likely_eligible,,1,0,557,159,0.000135,0,0,2
+agent_v4,trec-20225|NCT01614717,2,needs_review,,1,1,2449,2527,0.008238,0,1,15
+agent_v4,trec-202222|NCT01894958,2,not_eligible,Deletions,1,1,2616,3084,0.014195,0,1,16
+agent_v4,trec-202218|NCT01244230,2,needs_review,,1,1,1329,1196,0.005095,0,0,5
+agent_v4,trec-20229|NCT04480216,2,not_eligible,Candy cane syndrome;,1,1,1747,1938,0.004883,0,0,14
+agent_v4,trec-202237|NCT03343470,2,needs_review,,1,1,1581,1339,0.005085,0,0,8
+agent_v4,trec-202247|NCT00041977,2,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202221|NCT03020797,2,needs_review,,1,1,2228,2883,0.009052,0,0,19
+agent_v4,trec-20226|NCT04806373,2,needs_review,,1,1,1526,1211,0.004773,0,1,9
+agent_v4,trec-202245|NCT00954382,2,needs_review,,1,1,1030,686,0.00204,0,0,2
+agent_v4,trec-20221|NCT00204269,2,not_eligible,hypergonadotropic hypogonadism,1,1,1560,1387,0.004492,0,0,7
+agent_v4,trec-20223|NCT00440986,2,not_eligible,Not obese (BMI <30),0,0,0,0,0.0,3,2,5
+agent_v4,trec-202227|NCT02147249,2,needs_review,,1,1,1155,695,0.002221,0,0,3
+agent_v4,trec-202215|NCT00016653,2,needs_review,,1,1,2029,1935,0.00688,0,1,14
+agent_v4,trec-202217|NCT00013377,2,likely_eligible,,1,0,543,165,0.000137,0,0,1
+agent_v4,trec-202212|NCT04760548,2,needs_review,,1,1,1424,589,0.00293,0,0,2
+agent_v4,trec-202228|NCT00904709,2,needs_review,,1,1,1469,1139,0.005164,0,0,8
+agent_v4,trec-202223|NCT02641912,2,not_eligible,Recent history (within the last 1 year) of alcohol or other substance abuse,1,1,2587,2930,0.007939,0,0,22
+agent_v4,trec-202242|NCT03812913,2,not_eligible,girls with diagnosed isolated growth hormone deficiency,1,1,1698,1591,0.004121,0,0,14
+agent_v4,trec-202231|NCT03173378,2,not_eligible,No narcolepsy,1,1,1512,1675,0.004051,0,1,9
+agent_v4,trec-202213|NCT01407432,2,needs_review,,1,1,1823,1810,0.005537,0,0,14
+agent_v4,trec-202232|NCT02307994,2,needs_review,,1,1,2040,1878,0.005659,0,0,11
+agent_v4,trec-202236|NCT00105742,2,likely_eligible,,1,0,608,222,0.000172,0,0,2
+agent_v4,trec-202249|NCT00005571,2,needs_review,,1,2,3020,2728,0.014698,0,1,12
+agent_v4,trec-202225|NCT04320407,2,needs_review,,1,1,2070,1764,0.007486,0,0,13
+agent_v4,trec-202216|NCT04388566,2,needs_review,,1,1,1347,829,0.002643,0,0,4
+agent_v4,trec-202224|NCT00001153,2,needs_review,,1,1,1285,985,0.002745,0,0,4
+agent_v4,trec-20228|NCT00630838,2,likely_eligible,,1,1,1484,937,0.003262,0,0,2
+agent_v4,trec-202214|NCT03506919,2,likely_eligible,,1,0,663,332,0.000232,0,0,2
+agent_v4,trec-202241|NCT03658889,2,not_eligible,Unable to consent,1,1,1605,1457,0.006838,0,0,6
+agent_v4,trec-202229|NCT02806167,2,needs_review,,1,1,1814,1882,0.006437,0,0,14
+agent_v4,trec-202244|NCT03436914,2,needs_review,,1,1,1430,1299,0.003606,0,0,7
+agent_v4,trec-202239|NCT00232466,2,needs_review,,1,1,1694,1668,0.004606,0,0,13
+agent_v4,trec-202211|NCT04393584,2,needs_review,,1,1,2432,2673,0.008959,0,2,24
+agent_v4,trec-20224|NCT02825238,2,likely_eligible,,1,1,1600,1285,0.007405,0,2,4
+agent_v4,trec-202250|NCT03657745,2,needs_review,,1,1,1351,857,0.004033,0,0,4
+agent_v4,trec-202215|NCT02078076,2,needs_review,,1,1,1169,724,0.002375,0,0,4
+agent_v4,trec-20222|NCT02700789,2,not_eligible,Positive urinary pregnancy test performed 18 days after oocyte retrieval in a fresh treatment cycle or 13-16 days after embryo transfer in a frozen embryo replacement cycle depending on the stage of embryo development at the time of transfer,1,1,1733,1823,0.010237,0,0,5
+agent_v4,trec-202211|NCT04295473,2,needs_review,,1,1,1363,1152,0.004054,0,0,7
+agent_v4,trec-202211|NCT04327050,2,needs_review,,1,1,1149,608,0.001948,0,0,4
+agent_v4,trec-20227|NCT00001466,2,not_eligible,Phacomatoses;,1,1,1548,1912,0.011247,0,0,6
+agent_v4,trec-20224|NCT02146105,2,not_eligible,Signs of inflammation,1,1,1800,2425,0.007068,0,0,20
+agent_v4,trec-202235|NCT00155870,2,needs_review,,1,1,1233,1028,0.004597,0,0,2
+agent_v4,trec-202223|NCT02503163,2,needs_review,,1,1,1326,811,0.002391,0,0,4
+agent_v4,trec-202223|NCT00542763,2,needs_review,,1,1,2106,1869,0.007413,0,1,13
+agent_v4,trec-202219|NCT00102570,2,not_eligible,Must be biological Parent,1,1,1555,1423,0.007658,0,1,6
+agent_v4,trec-202220|NCT02781870,2,needs_review,,1,1,1310,1489,0.002869,0,1,11
+agent_v4,trec-202235|NCT04756739,2,needs_review,,1,1,1767,1867,0.005159,0,0,12
+agent_v4,trec-202211|NCT02426034,2,not_eligible,Failure of prior therapy (during or after treatment) in patients who have received at least two prior chemotherapy regimens;,1,1,2295,1915,0.004077,0,2,17
+agent_v4,trec-202244|NCT04120025,2,likely_eligible,,1,0,592,58,8.8e-05,0,0,1
+agent_v4,trec-202235|NCT04690491,2,needs_review,,1,2,2422,2318,0.013343,0,0,12
+agent_v4,trec-20226|NCT00313066,2,needs_review,,1,1,1215,614,0.002971,0,0,2
+agent_v4,trec-202239|NCT00511693,2,needs_review,,1,1,1741,1060,0.004001,0,0,4
+agent_v4,trec-202250|NCT03472183,2,not_eligible,patients with Parkinson Disease according to the United Kingdom Parkinson's Disease Society Brain Bank (UKPDSBB) criteria,1,1,2371,2781,0.011975,0,0,17
+agent_v4,trec-202247|NCT04508205,2,needs_review,,1,1,2586,2680,0.009453,0,0,20
+agent_v4,trec-20224|NCT03164070,2,needs_review,,1,1,1461,1347,0.003538,0,0,9
+agent_v4,trec-20221|NCT02081300,2,needs_review,,1,1,2221,2591,0.008173,0,1,14
+agent_v4,trec-202249|NCT00112385,2,needs_review,,1,1,3531,3632,0.010151,0,1,23
+agent_v4,trec-20224|NCT03083548,2,needs_review,,1,1,2269,1947,0.005534,0,1,13
+agent_v4,trec-202249|NCT01570023,2,needs_review,,1,1,1909,1812,0.006003,0,0,11
+agent_v4,trec-202221|NCT03081338,2,likely_eligible,,1,1,1199,913,0.002317,0,0,2
+agent_v4,trec-20224|NCT00414557,2,needs_review,,1,1,1728,1890,0.005986,0,0,12
+agent_v4,trec-202230|NCT01899508,2,needs_review,,1,1,1299,1106,0.003035,0,0,4
+agent_v4,trec-202250|NCT04804618,2,needs_review,,1,1,1477,937,0.002799,0,0,6
+agent_v4,trec-20224|NCT04506411,2,needs_review,,1,2,3705,3875,0.016535,0,1,19
+agent_v4,trec-202242|NCT01813630,2,needs_review,,1,1,1328,1302,0.004132,0,2,8
+agent_v4,trec-202248|NCT00243659,2,not_eligible,"Male, at least 12 years old, with severe hemophilia A undergoing major elective major surgery requiring FVIII replacement for at least 6 days. Negative FVIII inhibitor test at screening and no past history of inhibitor.",1,1,1519,1314,0.008019,0,0,3
+agent_v4,trec-202211|NCT04219332,2,needs_review,,1,1,2043,2151,0.006577,0,2,19
+agent_v4,trec-202250|NCT04132193,2,likely_eligible,,1,1,1236,567,0.002279,0,0,2
+agent_v4,trec-202247|NCT02761174,2,not_eligible,"Telangiectasias may be observed in connection with rosacea, but rosacea must not demonstrate clinical active inflammation or acne",1,1,2207,3109,0.00522,0,0,24
+agent_v4,trec-20226|NCT00469196,2,needs_review,,1,1,1383,946,0.004149,0,0,5
+agent_v4,trec-202220|NCT01622322,2,likely_eligible,,1,1,1298,1502,0.00257,0,0,9
+agent_v4,trec-202240|NCT01391052,2,needs_review,,1,1,1624,1408,0.003749,0,0,13
+agent_v4,trec-202215|NCT02516085,2,needs_review,,1,1,1349,1210,0.003991,0,1,6
+agent_v4,trec-202246|NCT03154515,2,not_eligible,Interval between onset of symptoms and enrollment to the study not more than 48 hours,1,1,1745,1294,0.00298,0,0,11
+agent_v4,trec-202215|NCT03963453,2,needs_review,,1,1,1290,1166,0.003598,0,0,6
+agent_v4,trec-202211|NCT03117283,2,needs_review,,1,1,1450,1363,0.003946,0,0,9
+agent_v4,trec-202246|NCT04363593,2,not_eligible,No suggestive clinical picture associated with RT-PCR SARS-CoV-2 (-) or Evocative clinical picture with RT-PCR SARS-CoV-2 (-) and negative chest CT scan,1,1,1897,2102,0.009548,0,0,10
+agent_v4,trec-202248|NCT03499522,2,needs_review,,1,1,1399,1240,0.003213,0,0,7
+agent_v4,trec-202211|NCT02372747,2,needs_review,,1,1,1398,1399,0.004732,0,0,8
+agent_v4,trec-202233|NCT04709965,2,not_eligible,Biochemically or genetically confirmed diagnosis of inborn disorder of metabolism where no well described dysmorphic facial features are known to be associated with disorder,1,1,1559,954,0.003192,0,1,5
+agent_v4,trec-202211|NCT01913223,2,not_eligible,"in the esophagus: squamous cell carcinoma (well differentiated G1) or high grade dysplasia or neoplasia on barrett esophagus with high grade dysplasia or adenocarcinoma confirmed by two different pathologists, with only superficial tissue (mucosal invasion (T1m) and no lymph nodes on EUS endoscopy radial and mini probe), larger than 15 mm of diameter, with an extension of less than 10 cm high and less than two thirds of the esophageal circumference",1,1,2404,2068,0.006391,0,0,14
+agent_v4,trec-202241|NCT03026504,1,not_eligible,Subjects demonstrating symptoms of visual loss (transient or permanent blindness) or diplopia attributable to GCA.,1,1,3188,2629,0.004696,0,2,23
+agent_v4,trec-202246|NCT04591613,2,not_eligible,"AND persistence of at least one symptom present in the first 3 weeks of a COVID-19, more than 8 weeks away from the first symptoms of COVID-19. OR late onset of at least one new symptom a minimum of 3 weeks and a maximum of 6 months after the first symptoms of a CoV-2 SARS infection.",1,1,1788,1236,0.003489,0,0,9
+agent_v4,trec-20224|NCT02010918,2,needs_review,,1,2,2904,3068,0.013566,0,0,15
+agent_v4,trec-202248|NCT04647227,1,not_eligible,Have an elective surgical procedure planned during the duration of their participation in the study*,1,1,2121,2893,0.010617,0,0,15
+agent_v4,trec-202235|NCT01717794,1,not_eligible,Age ≤ 75 years,0,0,0,0,0.0,9,1,10
+agent_v4,trec-20221|NCT00512707,1,needs_review,,1,1,2294,2686,0.008302,0,1,16
+agent_v4,trec-202214|NCT00958438,1,not_eligible,Acute gout flare within 2 weeks of the screening visit or during screening;,1,1,1826,1954,0.007006,0,1,10
+agent_v4,trec-202234|NCT03718637,1,likely_eligible,,1,0,685,618,0.000378,0,0,2
+agent_v4,trec-202215|NCT01982695,1,needs_review,,1,1,1473,1262,0.004348,0,1,9
+agent_v4,trec-202230|NCT04732793,1,not_eligible,Subject has chronic pain requiring chronic ongoing analgesic therapy that confounds the measurement of pain in the target knee.,1,1,1799,2375,0.008888,0,0,9
+agent_v4,trec-202245|NCT03544840,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202210|NCT02445118,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-20229|NCT01249300,1,likely_eligible,,1,0,837,371,0.000269,0,0,2
+agent_v4,trec-202223|NCT02705937,1,not_eligible,Patients seen in the psychiatry department requiring the prescription of psychotropic drugs (antidepressants anxiolytics) for over 6 weeks,1,1,1930,1933,0.007283,0,0,16
+agent_v4,trec-202250|NCT02814045,1,needs_review,,1,1,2546,2544,0.007339,0,0,15
+agent_v4,trec-20223|NCT00224081,1,not_eligible,Chronic hemodialysis,1,1,1643,2728,0.013286,0,0,7
+agent_v4,trec-202225|NCT02307916,1,not_eligible,Active otitis media or chronic otorrhea from the middle ear,1,1,1920,2649,0.011978,0,1,14
+agent_v4,trec-202216|NCT03528070,1,needs_review,,1,1,1617,1840,0.007884,0,0,2
+agent_v4,trec-202246|NCT02283203,1,not_eligible,Fever onset less than 24 hours,1,1,1773,2180,0.007963,0,2,18
+agent_v4,trec-20224|NCT02800759,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202237|NCT02180217,1,not_eligible,Patients must have confirmed Cushing's disease that is persistent or recurrent.,1,1,2696,4004,0.013989,0,1,20
+agent_v4,trec-202222|NCT03140813,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-20222|NCT02932761,1,not_eligible,Clearly diagnosed with CSD.,1,1,2221,3907,0.016958,0,0,21
+agent_v4,trec-20226|NCT00720954,1,not_eligible,Patients who went under pleural biopsy before,1,1,1455,2183,0.00852,0,0,10
+agent_v4,trec-20227|NCT02311322,1,not_eligible,"Short stature (height less than - 2 SDS), either currently or previously - or Tall stature (height greater than + 2 SDS) or Bone age delay (greater than 3 years) or Bone age advancement (>1.5 years) or Predicted adult height < - 2SD",0,0,0,0,0.0,8,1,9
+agent_v4,trec-202244|NCT04711655,1,not_eligible,Patients with sliding hiatal hernia> 2 cm.,1,1,2083,1985,0.007043,0,2,18
+agent_v4,trec-20228|NCT01566409,1,not_eligible,Children between 2 and 16 years and referral to our out patient clinic with either constipation or fecal incontinence.,1,1,1997,2083,0.010198,0,0,6
+agent_v4,trec-202238|NCT02111369,1,not_eligible,Diagnosis of essential voice tremor,1,1,1601,1254,0.003764,0,0,6
+agent_v4,trec-202224|NCT03287648,1,needs_review,,1,1,1396,1649,0.003981,0,0,9
+agent_v4,trec-202221|NCT00390104,1,not_eligible,having a clinical and/or pathological diagnosis of a muscular dystrophy,1,1,1599,1424,0.003519,0,0,8
+agent_v4,trec-202243|NCT03944278,1,not_eligible,"Subject has visible signs of moderate sun-damages and/or aging facial skin with visible areas of fine rhytides, pigmentation, and erythema or telangiectasia.",1,1,2533,2943,0.008371,0,0,22
+agent_v4,trec-202239|NCT01825785,1,not_eligible,"Low bone mineral density, defined by bone mineral density (BMD) T-scores between -1.0 and -2.5, inclusive, for the lumbar spine [L1-L4] or total evaluable vertebrae [if fewer than L1-L4] or total hip)",1,1,1954,1289,0.005119,0,1,8
+agent_v4,trec-202240|NCT02932618,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202220|NCT04541316,1,not_eligible,Patients who underwent inguinal hernia repair with the 3D dynamic responsive device named ProFlor,1,1,1604,1771,0.008819,0,0,4
+agent_v4,trec-202218|NCT03676933,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202232|NCT03181243,1,not_eligible,"Malformation of genital organs (e.g. spermatic cord, testicle)",1,1,1662,1541,0.005525,0,0,7
+agent_v4,trec-202231|NCT04702152,1,not_eligible,Participants with a history of neurological disorders or of sleep disorders will be excluded.,1,1,1414,1002,0.003601,0,0,2
+agent_v4,trec-202226|NCT02282150,1,not_eligible,Diagnosed with adrenal insufficiency due to hypopituitarism,1,1,1783,1337,0.00348,0,0,12
+agent_v4,trec-202233|NCT03059043,1,not_eligible,Evidence of connective tissue disease or other systemic diseases that may confound the results of the study;,1,1,1736,1328,0.003154,0,0,12
+agent_v4,trec-20225|NCT04533425,1,not_eligible,Adult patients 40 years of age or older who present to the Emergency Department with syncope or presyncope.,1,1,2147,943,0.00423,0,0,6
+agent_v4,trec-202242|NCT00406926,1,needs_review,,1,2,2391,2126,0.010711,0,1,9
+agent_v4,trec-202211|NCT03250091,1,not_eligible,Known gastric cancer Unwillingness or inability to co-operate,1,1,1315,1251,0.00629,0,0,2
+agent_v4,trec-202213|NCT04704141,1,likely_eligible,,1,1,1243,1196,0.004834,0,0,5
+agent_v4,trec-202217|NCT03759483,1,needs_review,,1,1,1189,718,0.002572,0,0,4
+agent_v4,trec-202229|NCT04728685,1,not_eligible,"At least one additional neurological sign should be present including- (a) Diminished Achillis/Hamstring tendon reflex, tested in the supine position or (b) Hyposthesia in any of the L4-S2 dermatome, or (c) Muscle weakness in any of the L4-S2 myotome.",1,1,1875,1990,0.007348,0,0,8
+agent_v4,trec-202228|NCT00113568,1,needs_review,,1,2,2145,1401,0.008694,0,0,5
+agent_v4,trec-202247|NCT01125930,1,not_eligible,"Papulopustular, Ocular-only, Phymatous rosacea, Steroid rosacea, pyoderma faciale",1,1,1881,2019,0.007528,0,0,16
+agent_v4,trec-202236|NCT01442623,1,not_eligible,"Fluctuating Symptoms (Meniere's disease, migrainous vertigo) or active BPPV.",1,1,1785,1965,0.006985,0,0,10
+agent_v4,trec-202219|NCT00358761,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202212|NCT01413698,1,not_eligible,Hemodynamic instability and/or SOB.,1,1,1744,1824,0.007871,0,1,9
+agent_v4,trec-202230|NCT03174080,1,not_eligible,Patients over the age of 50 years old,1,1,1655,1360,0.00311,0,0,10
+agent_v4,trec-202248|NCT02280265,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202248|NCT03947567,1,needs_review,,1,1,2344,2071,0.007774,0,0,12
+agent_v4,trec-202227|NCT03201042,1,not_eligible,"Documented new onset of Lyme disease symptoms without a typical EM rash or with no rash. If a rash is present, photographic evidence must be provided.",1,1,2255,2354,0.006158,0,0,24
+agent_v4,trec-202230|NCT02837900,1,needs_review,,1,1,3022,2638,0.011387,0,0,19
+agent_v4,trec-202249|NCT03981744,1,not_eligible,Has PM or DM which is considered active despite receiving at least 1 standard-of-care treatment by the investigator,1,1,3323,2809,0.011763,0,0,18
+agent_v4,trec-202230|NCT00265447,1,not_eligible,"age<50,inability to exercise and ambulate independently, physical limitation secondary to a condition that is not modifiable by exercise (e.g., active cancer), knee replacement (past or scheduled), total hip joint replacement less than 6 months ago, current participation in regular conditioning exercise, participation in another research study,",0,0,0,0,0.0,2,1,3
+agent_v4,trec-20223|NCT01158794,1,not_eligible,"History of ≥ 12 lifetime erythrocyte transfusions who have not yet initiated treatment to unload iron (iron chelation or therapeutic phlebotomy), or History of ≥ 12 lifetime erythrocyte transfusions who have initiated treatment to unload iron, but had liver iron content measurement (by R2*MRI) within 3 months prior to initiation of iron unloading treatment",1,1,1582,914,0.003762,0,0,3
+agent_v4,trec-202223|NCT00565669,1,needs_review,,1,1,2277,2647,0.008612,0,0,18
+agent_v4,trec-202214|NCT01145274,1,not_eligible,the patient show gout attack on taking allopurinol,1,1,2100,2106,0.005715,0,0,17
+agent_v4,trec-202234|NCT01476605,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202230|NCT00000406,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202248|NCT04456387,1,not_eligible,"Severe hemophilia A. The activity of the coagulation factor VIII (FVIII:C) < 1%, and previously treated with FVIII concentrate (s) for a minimum of 150 exposure days (EDs) prior to study entry.",1,1,2452,2425,0.003876,0,1,22
+agent_v4,trec-202214|NCT02344862,1,not_eligible,Gouty arthritis within two weeks before start of study treatment,1,1,1742,1310,0.003407,0,2,11
+agent_v4,trec-202248|NCT03947320,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202234|NCT01746420,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202246|NCT04574765,1,not_eligible,Asymptomatic as per daily screening.,1,1,1670,1956,0.005635,0,0,12
+agent_v4,trec-202241|NCT04010097,1,not_eligible,Patients free from GCA,1,1,1767,1235,0.003327,0,0,10
+agent_v4,trec-20222|NCT02275546,1,not_eligible,"healthy, non-pregnant, pre-menopausal female who is not using NuvaRing.",1,1,2673,3914,0.015864,0,0,17
+agent_v4,trec-202222|NCT03816540,1,not_eligible,"Males and females between the ages of 50-90 with a molecular documentation of a fragile X premutation, diagnosed with FXTAS.",1,1,2378,1776,0.010253,0,0,10
+agent_v4,trec-202223|NCT04843345,1,not_eligible,Known or suspected interstitial lung disease regardless of radiographic pattern,1,1,2531,2665,0.014099,0,0,14
+agent_v4,trec-20224|NCT03637595,1,needs_review,,1,1,1894,2034,0.006629,0,1,14
+agent_v4,trec-202248|NCT04567511,1,not_eligible,"Adequate hepatic function, defined as total bilirubin ≤1.5 × age-adapted upper limit of normal (ULN) (excluding Gilbert's syndrome) and both AST and ALT ≤3 × age-adapted ULN at the time of screening, and no clinical signs or known laboratory/radiographic evidence consistent with cirrhosis",0,0,0,0,0.0,20,2,22
+agent_v4,trec-202244|NCT01453985,1,not_eligible,"any distinct hiatal hernia detectable by gastroscopy or barium radiography, dysphagia, esophageal strictures, poor physical status (American Society of Anesthesiologists (ASA) scores III and IV) and pregnancy.",1,1,1664,1258,0.003374,0,0,2
+agent_v4,trec-20221|NCT00351819,1,not_eligible,Non-cancer chronic pain,1,1,2170,3253,0.011005,0,0,22
+agent_v4,trec-20222|NCT03077555,1,needs_review,,1,2,2143,1979,0.012545,0,2,7
+agent_v4,trec-202230|NCT03562429,1,not_eligible,age between 50,1,1,1680,2723,0.014736,0,0,9
+agent_v4,trec-202246|NCT04621461,1,not_eligible,Age 60 years and older,1,1,1665,2249,0.009529,0,2,16
+agent_v4,trec-202225|NCT01959152,1,not_eligible,"Up to a moderate sensorineural hearing loss in the low-to-mid frequencies (pure tone average ≤ 65 dB HL for 125, 250, 500, and 1000 Hz) and a severe-to-profound sensorineural hearing loss in the high frequencies (pure tone average ≥ 70 dB HL for 2,000, 4,000, and 8,000 Hz) in the ear to be implanted",1,1,2211,1828,0.006613,0,0,12
+agent_v4,trec-202246|NCT04426006,1,not_eligible,Report of known active SARS-CoV-2 infection within 10 days prior to the date of signing the consent. Known active SARS-CoV-2 infection is defined as a positive result on a diagnostic RT-PCR test.,1,1,1872,1233,0.0043,0,0,9
+agent_v4,trec-202235|NCT01932723,1,needs_review,,1,1,1634,1047,0.004833,0,0,6
+agent_v4,trec-202248|NCT02502149,1,not_eligible,"Have severe hemophilia A, defined as <1 IU/dL (<1%) endogenous FVIII as determined by one-stage clotting assay from the central laboratory at Screening.",1,1,2308,1783,0.006824,0,0,10
+agent_v4,trec-20228|NCT00153114,1,not_eligible,Male or female outpatients between the ages of 4 to 16 years.,1,1,2291,2618,0.00823,0,0,20
+agent_v4,trec-202244|NCT00236197,1,needs_review,,1,1,1607,1490,0.003322,0,1,8
+agent_v4,trec-20224|NCT04796129,1,not_eligible,Being diagnosed with hip osteoarthritis,1,1,1641,1549,0.007102,0,0,6
+agent_v4,trec-202248|NCT01589848,1,not_eligible,Must be referred women who sign the informed consent form.,1,1,1676,1630,0.008051,0,0,10
+agent_v4,trec-202239|NCT02803190,1,needs_review,,1,1,1677,1285,0.004319,0,0,8
+agent_v4,trec-202248|NCT00914459,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202244|NCT00641602,1,not_eligible,Confirmed Erosive Esophagitis within 1 week prior to starting the study.,1,1,1559,1389,0.007198,0,0,5
+agent_v4,trec-20221|NCT01893281,1,not_eligible,"Male participants with a diagnosis of hypogonadism and documented biochemical failure (total testosterone <300 ng/dL) when treated with the highest dose of a topical testosterone gel tolerated by the participant. Documentation of biochemical failure includes: the name and dose of the topical testosterone gel, a lab report showing a total testosterone level <300 ng/dL while on therapy, or a written chart report stating that there was a clear lack of efficacy, including the participant's serum total testosterone level at the time of failure",1,1,2695,2821,0.009434,0,0,17
+agent_v4,trec-202248|NCT02225483,1,not_eligible,documented circulating FVIII level of ≤1%,1,1,1456,667,0.002617,0,1,6
+agent_v4,trec-202248|NCT02279199,1,not_eligible,Acute bleed or injury in the last two weeks that prevents activity,1,1,1453,1237,0.005829,0,0,5
+agent_v4,trec-202210|NCT04716309,1,not_eligible,"distal radius fractures of AO- A2, A3 and C1 which should be operated on in accordance with Norwegian guidelines",1,1,1627,1499,0.003346,0,0,15
+agent_v4,trec-202244|NCT02320968,1,not_eligible,"Clinically diagnosed with gastroesophageal reflux disease with extra-esophageal symptoms (i.e. chronic cough, choking, aspiration, chronic post nasal drip, globus, sore throat, throat clearing);",1,1,1952,2001,0.007447,0,1,16
+agent_v4,trec-202244|NCT01241149,1,needs_review,,1,2,2518,2446,0.012493,0,1,13
+agent_v4,trec-202248|NCT01105546,1,not_eligible,"Family history of thrombosis at an early age (< 40 years), known thrombophilia, any previous thrombosis including catheter-related deep vein thrombosis, previous neonatal thrombosis.",0,0,0,0,0.0,15,1,16
+agent_v4,trec-202248|NCT02306694,1,needs_review,,1,1,1495,1323,0.004594,0,1,7
+agent_v4,trec-202220|NCT01429480,1,not_eligible,Patients undergoing elective primary unilateral open tension-free mesh inguinal hernia repair,1,1,1542,1479,0.003234,0,1,12
+agent_v4,trec-202237|NCT02663609,1,not_eligible,Diagnosed with ACTH independent endogenous Cushing's Syndrome,1,1,1628,1143,0.003356,0,0,5
+agent_v4,trec-202224|NCT01917110,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202215|NCT02760264,1,needs_review,,1,1,3234,2076,0.008391,0,1,18
+agent_v4,trec-20228|NCT03980327,0,needs_review,,1,1,1448,951,0.004342,0,1,6
+agent_v4,trec-202236|NCT04709146,0,needs_review,,1,2,2212,2054,0.013404,0,0,3
+agent_v4,trec-202228|NCT04584580,0,not_eligible,Prothrombin time (PT) ≥2 seconds above the upper limit of age-appropriate local reference range within the past 24 hours,0,0,0,0,0.0,12,1,13
+agent_v4,trec-20221|NCT00001181,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202225|NCT02667301,0,needs_review,,1,1,1656,1119,0.003495,0,0,4
+agent_v4,trec-202212|NCT01687647,0,needs_review,,1,1,1708,1195,0.004262,0,0,6
+agent_v4,trec-202210|NCT00881595,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202235|NCT02372123,0,not_eligible,"Nulliparous women: aged over 18 years, diagnosis of primary dysmenorrhea according to Primary Dysmenorrhea Consensus Guideline, having regular menstrual cycles, a history of menstrual pain starting in the first few years after menarche and menstrual pain rated higher than 40 mm on a visual analog scale considering the last six months",1,1,1885,1433,0.004878,0,0,12
+agent_v4,trec-20222|NCT04758871,1,not_eligible,"Have undergone COS as part of an ART treatment and have had an unsuccessful fresh embryo transfer in that cycle, OR, have undergone freeze all strategy",1,1,2340,3450,0.017151,0,2,19
+agent_v4,trec-202216|NCT00262132,0,not_eligible,"New acute pulmonary sarcoidosis defined as a FVC or FEV1 less than 80 percent of predicted plus symptoms of worsening dyspnea, cough, chest pain, or wheezing in patients without a prior history of pulmonary sarcoidosis. All such patients will also require bronchoscopy with transbronchial biopsy that demonstrates noncaseating granulomas of unknown cause. Such patients are usually treated for acute pulmonary sarcoidosis. The transbronchial biopsy specimens must have negative stains for mycobacteria and fungi.",1,1,2225,2157,0.009574,0,1,15
+agent_v4,trec-202227|NCT04822909,0,not_eligible,"Chronic and recurrent ENL cases of leprosy regardless of age, sex and treatment status with MDT",1,1,1694,1560,0.004609,0,0,10
+agent_v4,trec-20222|NCT00305227,1,not_eligible,current symptomatic uncomplicated cystitis,1,1,2331,3179,0.01134,0,1,23
+agent_v4,trec-20229|NCT03759756,0,not_eligible,Histologically verified early esophageal squamous cell cancer.,1,1,1473,753,0.003195,0,0,3
+agent_v4,trec-202217|NCT04693702,0,not_eligible,Patient had moderate to severe baseline vision impairment with CDVA of 20/63 or worse (decimal = 0.317 or less; logMAR greater than or equal to 0.50) in the treated eye(s),1,1,1693,1930,0.005913,0,0,7
+agent_v4,trec-202233|NCT00348218,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-20225|NCT04768608,0,not_eligible,"CRPC patients:Serum testosterone reached castration level (<50ng/dl or<1.7nmol/L) and: prostate specific antigen (PSA) increased more than 50% at intervals of one week or three consecutive times, with PSA>2 ng/ml; or imaging scans revealed two or more new lesions or enlargement of soft tissue lesions that met the criteria for evaluating solid tumor response.",1,1,2560,1849,0.006001,0,3,21
+agent_v4,trec-202245|NCT03982511,0,not_eligible,Significant child or parent developmental delay,1,2,2038,2285,0.014831,0,1,9
+agent_v4,trec-202240|NCT02264730,0,needs_review,,1,1,1510,587,0.002952,0,0,2
+agent_v4,trec-202221|NCT02103075,0,not_eligible,Clinical diagnosis of Spinocerebellar ataxia,1,1,1471,1406,0.00427,0,0,5
+agent_v4,trec-202213|NCT01585831,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202234|NCT02266433,0,not_eligible,Patients age 18 years of age or older from all racial/ethnic types,1,1,1773,1443,0.003207,0,0,6
+agent_v4,trec-202249|NCT00001871,0,needs_review,,1,1,1330,954,0.002919,0,1,4
+agent_v4,trec-20223|NCT01522794,0,not_eligible,"Healthy as determined by medical history, physical examination, vital signs, 12 lead electrocardiogram, and clinical laboratory parameters",1,1,2116,1991,0.005528,0,1,15
+agent_v4,trec-202244|NCT01899183,0,likely_eligible,,1,0,717,579,0.000361,0,1,2
+agent_v4,trec-202219|NCT01202487,0,not_eligible,with a laceration that is less than 3 cm in length (the upper limit recommended for tissue adhesive repair by the manufacturer).,1,1,1789,1825,0.008762,0,1,7
+agent_v4,trec-202247|NCT02322866,0,not_eligible,noninflammatory lesions (open and closed comedones),1,1,2177,2593,0.00843,0,1,23
+agent_v4,trec-202242|NCT00522353,0,needs_review,,1,1,1345,1669,0.003148,0,0,12
+agent_v4,trec-202231|NCT01461473,0,not_eligible,A diagnosis of obstructive sleep apnea based upon medical history and apnea- hypopnea index > = 10.0 or oxygen desaturation index (ODI; ≥4%) ≥ 10.0 on Diagnostic Polysomnogram.,1,1,2702,1931,0.00556,0,1,16
+agent_v4,trec-202237|NCT00001180,0,not_eligible,The normal volunteers are obtained through the NIH volunteer program or are NIH employees. Normal volunteers are in excellent health and are receiving no chronic medications.,1,1,1599,559,0.003046,0,0,2
+agent_v4,trec-202250|NCT02579252,0,needs_review,,1,1,2584,2661,0.009151,0,1,24
+agent_v4,trec-202232|NCT02872532,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202223|NCT01105221,0,needs_review,,1,1,1835,1785,0.005322,0,0,14
+agent_v4,trec-202229|NCT01089491,0,not_eligible,Scheduled for epiduroscopy assisted epidural neurolysis,1,1,1609,883,0.004169,0,1,6
+agent_v4,trec-20226|NCT03272997,0,not_eligible,Thoracic malignancies,1,1,1510,913,0.0034,0,0,7
+agent_v4,trec-20227|NCT04513171,0,not_eligible,"Short stature etiologies other than GHD, such as idiopathic short stature, Turner syndrome, Prader-Willi syndrome, Russell-Silver syndrome, born small for gestational age regardless of GH status.",1,1,2374,2751,0.012663,0,1,17
+agent_v4,trec-202239|NCT01374412,0,likely_eligible,,1,0,641,728,0.000428,0,0,2
+agent_v4,trec-202211|NCT00579410,0,needs_review,,1,1,1309,1148,0.002263,0,0,9
+agent_v4,trec-202243|NCT01078467,0,needs_review,,1,1,1596,1191,0.002566,0,1,14
+agent_v4,trec-202226|NCT04682340,0,not_eligible,"Control group: thyroid autoantibody negative, normal thyroid function",1,1,1810,2492,0.012928,0,1,10
+agent_v4,trec-202215|NCT04387864,0,not_eligible,muscle strength of >3/5 according to the manual muscle strength evaluation on the healthy lower extremity,1,1,1495,1352,0.005351,0,1,9
+agent_v4,trec-20222|NCT03385551,0,not_eligible,Women who have been prescribed vaginal estradiol tablets or vaginal promestriene cream· Women who have read and signed the Informed Consent Form,1,1,2278,2775,0.011148,0,1,16
+agent_v4,trec-202246|NCT00378846,0,needs_review,,1,1,1392,1434,0.004757,0,0,9
+agent_v4,trec-202220|NCT04839848,0,not_eligible,"All Lichtenstein and similar open mesh repairs that have been registered in the SHR from September 1, 2012, until December 31, 2018.",1,1,1491,1014,0.003918,0,0,5
+agent_v4,trec-202214|NCT02083510,0,not_eligible,Acute new-onset pericarditis or recurrent pericarditis (≥2 following criteria),1,1,2226,3191,0.013767,0,1,22
+agent_v4,trec-202230|NCT04290442,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202241|NCT00870922,0,not_eligible,Jaw locking,1,1,1815,2072,0.008561,0,0,14
+agent_v4,trec-202238|NCT04067622,0,not_eligible,Requiring ICU care,1,1,1948,1921,0.005126,0,0,15
+agent_v4,trec-202218|NCT03443765,0,not_eligible,Healthy individuals (control group),1,1,1588,2428,0.008456,0,0,10
+agent_v4,trec-202224|NCT02466932,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202225|NCT04601909,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-20224|NCT04303026,0,not_eligible,Continuous worsening of hip pain with an onset of minimum 3 months,1,1,2151,2465,0.009371,0,2,16
+agent_v4,trec-202248|NCT02953249,0,not_eligible,Individuals with type 1 diabetes mellitus for study group,1,1,1414,1191,0.005958,0,0,3
+agent_v4,trec-202222|NCT04845776,0,not_eligible,"Previous diagnosis of ASD by a psychiatrist, psychologist, or developmental pediatrician",1,1,2682,2732,0.012797,0,1,17
+agent_v4,trec-20221|NCT00797433,0,not_eligible,Admission diagnosis of acute respiratory failure requiring endotracheal intubation and mechanical ventilation for > 24 hours,1,1,1890,1741,0.004576,0,0,10
+agent_v4,trec-202235|NCT00204074,0,needs_review,,1,1,1595,1608,0.005955,0,0,12
+agent_v4,trec-20228|NCT01952080,0,not_eligible,"Current history of SBS as a result of major intestinal resection, (eg, due to necrotizing enterocolitis, midgut volvulus, intestinal atresia, or gastroschisis) for at least 12 months prior to screening",1,1,2016,1726,0.006476,0,0,7
+agent_v4,trec-202227|NCT00000938,0,not_eligible,"Have had one or more of the following symptoms and conditions that have persisted for at least 6 months (but less than 12 years) and are not attributable to another cause or condition: a) widespread musculoskeletal pain and fatigue that began coincident with or within 6 months following initial infection with B. burgdorferi. b) certain neurologic symptoms including memory impairment and nerve pain, beginning within 6 months following initial infection with B. burgdorferi.",1,1,2263,2168,0.004772,0,1,18
+agent_v4,trec-20229|NCT00451841,0,not_eligible,Dysphagia,1,1,1599,1193,0.003012,0,1,10
+agent_v4,trec-20225|NCT00871611,0,needs_review,,1,1,1266,563,0.002629,0,0,3
+agent_v4,trec-202210|NCT03168646,0,not_eligible,obvious ulnar abutment syndrome with ulnar side wrist pain,1,1,1396,888,0.003244,0,0,4
+agent_v4,trec-202210|NCT02067624,0,needs_review,,1,1,1362,1444,0.005036,0,1,8
+agent_v4,trec-202210|NCT00628537,0,not_eligible,Diagnosis of hemiplegic stroke 6 months to 20 years prior to enrollment in this study;,1,1,2155,2732,0.010147,0,0,18
+agent_v4,trec-202249|NCT01002781,0,not_eligible,"Patients must have been diagnosed with adult-onset Still's disease according to the criteria of Yamaguchi (at least 5 criteria in total, including at least 2 major criteria), although these criteria do not have to be present at the time of inclusion in the study.",1,1,2548,2229,0.007425,0,1,16
+agent_v4,trec-202233|NCT01760668,0,not_eligible,Turner syndrome (TS).,1,1,1643,2372,0.013537,0,2,12
+agent_v4,trec-202236|NCT03850353,0,needs_review,,1,1,1693,2011,0.009706,0,1,9
+agent_v4,trec-202234|NCT03996928,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202213|NCT01082913,0,likely_eligible,,1,0,562,112,0.000112,0,0,1
+agent_v4,trec-202219|NCT02586961,0,not_eligible,Infants aged 6 weeks to 12 months admitted in paediatric emergency,1,1,2087,1696,0.004743,0,0,17
+agent_v4,trec-202231|NCT00501215,0,needs_review,,1,1,1932,1776,0.006065,0,0,10
+agent_v4,trec-202240|NCT02084342,0,not_eligible,idiopathic scoliosis patients undergoing posterior scoliosis correction surgery,1,1,1901,1767,0.005882,0,0,12
+agent_v4,trec-202231|NCT02484846,0,not_eligible,"Diagnosed as having severe sleep apnea syndrome, narcolepsy or chronic insomnia",1,1,1766,2119,0.007497,0,2,13
+agent_v4,trec-202235|NCT03368898,0,needs_review,,1,1,2154,2596,0.007916,0,0,16
+agent_v4,trec-202217|NCT00366405,0,needs_review,,1,1,1937,2292,0.006608,0,0,14
+agent_v4,trec-202225|NCT02554422,0,not_eligible,The targeted subject population consists of patients undergoing stapedotomy for otosclerosis and subjects with a normal ossicular chain who are subject to the placement of a cochlear implant to treat hearing loss.,1,1,1631,1093,0.003448,0,0,6
+agent_v4,trec-202212|NCT04253405,0,not_eligible,Sequential adult patients 18 years of age or older admitted to the hospital with pulmonary fibrosis and acute onset of respiratory failure that meets criteria A and B bellow.,1,1,2154,2225,0.00562,0,0,18
+agent_v4,trec-202225|NCT00377260,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202231|NCT00755495,0,not_eligible,"Based on sleep history, the subject has had primary insomnia as defined by the Diagnostic and Statistical Manual of Mental Disorders, 4th Edition Revised (DSM-IV-TR™) for at least 3 months.",1,1,2717,2348,0.005483,0,1,23
+agent_v4,trec-20225|NCT04304560,0,not_eligible,Subjects with type-2 diabetes history >=5 years,1,1,1773,1462,0.00339,0,1,16
+agent_v4,trec-202227|NCT02389777,0,needs_review,,1,1,1364,1017,0.002792,0,0,8
+agent_v4,trec-202217|NCT00001166,0,needs_review,,1,1,1134,329,0.002125,0,0,1
+agent_v4,trec-202235|NCT03608215,0,not_eligible,years old PDM patients,1,1,1685,2255,0.011795,0,0,12
+agent_v4,trec-202227|NCT00958139,0,needs_review,,1,2,2069,1804,0.011044,0,1,7
+agent_v4,trec-202233|NCT01829191,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-20228|NCT04614935,0,not_eligible,Have been potty-trained for stool at some point,1,1,1748,1863,0.004428,0,0,10
+agent_v4,trec-202235|NCT03281109,0,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-20229|NCT01703780,0,not_eligible,"Resistant hypertension,ascertained according to AHA criteria: blood pressure remaining above goal (< 140/90 mm Hg for the general population and < 130/80 mm Hg for patients with diabetes or renal disease) despite using optimal doses of 3 antihypertensive agents of different classes(including a diuretic) for half to one year.",1,1,2038,2124,0.009217,0,1,11
+agent_v4,trec-202247|NCT02404285,0,not_eligible,"In the area to be treated, has no significant facial dermatological conditions other than acne (as determined by the investigator) that would interfere with any study treatment or procedure",1,1,2445,2554,0.008548,0,0,17
+agent_v4,trec-202217|NCT04747808,0,not_eligible,Diagnosed with primary open-angle glaucoma or ocular hypertension in both eyes,1,1,1550,1357,0.003505,0,1,6
+agent_v4,trec-202236|NCT02379819,0,not_eligible,Moderately severe to profound mid to high frequency hearing loss in the contralateral ear,1,1,1647,1488,0.006757,0,2,10
+agent_v4,trec-202225|NCT01780025,0,not_eligible,mixed hearing loss,1,1,1344,460,0.002637,0,0,1
+agent_v4,trec-202231|NCT01680380,0,needs_review,,1,1,1183,833,0.002311,0,1,3
+agent_v4,trec-202237|NCT04599374,0,not_eligible,"secondary cause of obesity such as hypothalamic obesity, Cushing syndrome, and hypophysis dysfunction, etc.,2)pregnancy or location, 3) severe heart, liver and kidney dysfunction",1,1,1598,777,0.003157,0,1,2
+agent_v4,trec-202213|NCT03167008,0,not_eligible,infertile male patients without any detectable cause with normal clinical examination and abnormal semen parameters.,1,1,1522,693,0.004369,0,0,3
+agent_v4,trec-20228|NCT04361656,0,not_eligible,"Has a documented or suspected bowel obstruction (small bowel obstruction, volvulus, gastric outlet obstruction, ileus, or toxic megacolon).",1,1,2035,2294,0.00817,0,1,14
+agent_v4,trec-202216|NCT00040248,0,not_eligible,A positive assay for anti-proteinase 3 or anti-myeloperoxidase autoantibodies (ANCA) and the presence of glomerulonephritis defined by red blood cell casts and proteinuria or renal biopsy showing necrotizing glomerulonephritis in the absence of immune deposits.,1,1,2607,2418,0.005912,0,1,16
+agent_v4,trec-202210|NCT00438672,0,not_eligible,onset of pain within the past 6 months,1,1,1450,1478,0.006816,0,1,7
+agent_v4,trec-202249|NCT04643470,0,not_eligible,Clinical diagnosis of SLE according to the Systemic Lupus International Collaborating Clinics 2012 criteria.,1,1,1786,968,0.004911,0,0,4
+agent_v4,trec-202228|NCT00355108,0,not_eligible,"Repeated, spontaneous epistaxis in a known Rendu Osler patient who wants global caring, these must be daily epistaxis (> 28 a month) or a total amount of 60 minutes of bleeding a month (50 % Rendu-Osler patients bleed before 20 and 99 % at 50 when penetrance is complete).",1,1,2117,1739,0.00418,0,0,10
+agent_v4,trec-202210|NCT02219555,0,not_eligible,Does the patient have a clinical symptoms of Carpal Tunnel Syndrome (CTS)?,1,1,2194,2448,0.008732,0,1,19
+agent_v4,trec-202236|NCT01867515,0,not_eligible,a conductive hearing impairment or other otological pathology,1,1,1667,1582,0.007049,0,0,5
+agent_v4,trec-202227|NCT00358761,0,not_eligible,"Acute onset (within 14 days of visit to NIH) of an annular, erythematous, expanding erythema migrans (EM)-like rash that attains a size of at least 5 cm in diameter, when no alternative explanation for the rash can be found, and thought by the study physician to have a high likelihood to be due to STARI (due to exposure history, tick identification).",1,1,2065,1792,0.006493,0,0,7
+b5,trec-202239|NCT02566655,2,needs_review,,1,0,1238,1586,0.000917,0,0,15
+b5,trec-202230|NCT01444365,2,not_eligible,"Diagnosis of rheumatoid arthritis, autoimmune disorder, arthritis other than osteoarthritis involving the study joint, or other painful syndrome that could interfere with the assessment of pain at the study joint",1,0,872,1178,0.000676,0,0,5
+b5,trec-202211|NCT03313700,2,needs_review,,1,0,1220,1734,0.000989,0,0,19
+b5,trec-202238|NCT02883738,2,likely_eligible,,1,0,670,1019,0.000576,0,0,5
+b5,trec-202234|NCT03935516,2,not_eligible,Both bone forearm fractures in which the fracture of the radius and/or ulna is located in the proximal one half of the bone,1,0,1044,1782,0.000995,0,0,15
+b5,trec-202220|NCT03526731,2,needs_review,,1,0,662,1353,0.000743,0,0,2
+b5,trec-202244|NCT04028466,2,needs_review,,1,0,1194,1893,0.001066,0,0,16
+b5,trec-202226|NCT00005664,2,needs_review,,1,0,981,1322,0.000759,0,0,6
+b5,trec-202222|NCT01894958,2,not_eligible,Results from cytogenetic testing are not acceptable but subject may be eligible if molecular genetic testing is redone.,1,0,1490,1946,0.001122,0,0,16
+b5,trec-202215|NCT00016653,2,needs_review,,1,0,1176,2149,0.001192,0,0,16
+b5,trec-202250|NCT02957227,2,not_eligible,cohort 2: Older adults who test normally on neuropsychologic testing and have no history of neurologic disorders.,1,0,726,370,0.000258,0,0,3
+b5,trec-202246|NCT04518410,2,not_eligible,temperature > 38°C (100.4°F),1,0,1723,1941,0.001143,0,0,24
+b5,trec-202243|NCT03293368,2,needs_review,,1,0,1074,1279,0.000747,0,0,8
+b5,trec-202235|NCT01992718,2,needs_review,,1,0,847,892,0.000531,0,0,7
+b5,trec-202233|NCT03236571,2,needs_review,,1,0,761,630,0.000391,0,0,5
+b5,trec-202248|NCT03520712,2,not_eligible,"Males ≥ 18 years of age with hemophilia A and residual FVIII levels ≤ 1 IU/dL as evidenced by medical history, at the time of signing the informed consent.",1,0,1460,1515,0.000904,0,0,10
+b5,trec-202210|NCT01662947,2,likely_eligible,,1,0,557,159,0.000135,0,0,2
+b5,trec-202240|NCT04053699,2,not_eligible,Currently receiving frequent on-demand treatment with a VWF-containing product,1,0,1285,2276,0.001267,0,0,16
+b5,trec-202223|NCT02641912,2,not_eligible,Recent history (within the last 1 year) of alcohol or other substance abuse,1,0,1746,2444,0.001397,0,0,22
+b5,trec-202218|NCT01244230,2,needs_review,,1,0,712,860,0.000501,0,0,5
+b5,trec-20229|NCT04480216,2,needs_review,,1,0,1014,1691,0.000947,0,0,14
+b5,trec-202237|NCT03343470,2,needs_review,,1,0,810,1045,0.000603,0,0,8
+b5,trec-20224|NCT02955225,2,needs_review,,1,0,1391,2330,0.001304,0,0,16
+b5,trec-202221|NCT03020797,2,needs_review,,1,0,1190,2313,0.001275,0,0,19
+b5,trec-202249|NCT00005571,2,not_eligible,Patients may be on stable (times 28 days prior to Visit 2) dose of MTX or AZA.,1,0,1187,1498,0.000868,0,0,12
+b5,trec-202245|NCT00954382,2,needs_review,,1,0,531,618,0.000362,0,0,2
+b5,trec-20221|NCT00204269,2,not_eligible,hypergonadotropic hypogonadism,1,0,748,1166,0.000658,0,0,7
+b5,trec-20226|NCT04806373,2,needs_review,,1,0,805,991,0.000576,0,0,9
+b5,trec-202227|NCT02147249,2,needs_review,,1,0,605,620,0.000371,0,0,3
+b5,trec-202242|NCT03812913,2,not_eligible,girls with diagnosed isolated growth hormone deficiency,1,0,927,1413,0.000799,0,0,14
+b5,trec-202217|NCT00013377,2,likely_eligible,,1,0,543,165,0.000137,0,0,1
+b5,trec-202212|NCT04760548,2,needs_review,,1,0,712,469,0.000306,0,0,2
+b5,trec-202228|NCT00904709,2,needs_review,,1,0,748,815,0.000482,0,0,8
+b5,trec-20223|NCT00440986,2,not_eligible,Not obese (BMI <30),1,0,692,1070,0.000604,0,0,5
+b5,trec-202241|NCT03658889,2,not_eligible,Unable to consent,1,0,774,997,0.000576,0,0,6
+b5,trec-20222|NCT02700789,2,not_eligible,Positive urinary pregnancy test performed 18 days after oocyte retrieval in a fresh treatment cycle or 13-16 days after embryo transfer in a frozen embryo replacement cycle depending on the stage of embryo development at the time of transfer,1,0,841,1038,0.000603,0,0,5
+b5,trec-202213|NCT01407432,2,needs_review,,1,0,1036,1499,0.000853,0,0,14
+b5,trec-202232|NCT02307994,2,needs_review,,1,0,1113,1588,0.000905,0,0,11
+b5,trec-202236|NCT00105742,2,likely_eligible,,1,0,608,222,0.000172,0,0,2
+b5,trec-20227|NCT00001466,2,not_eligible,Phacomatoses;,1,0,693,1016,0.000577,0,0,6
+b5,trec-202225|NCT04320407,2,needs_review,,1,0,1063,1292,0.000752,0,0,13
+b5,trec-202216|NCT04388566,2,needs_review,,1,0,695,739,0.000439,0,0,4
+b5,trec-202224|NCT00001153,2,needs_review,,1,0,692,880,0.000509,0,0,4
+b5,trec-20228|NCT00630838,2,needs_review,,1,0,742,807,0.000478,0,0,2
+b5,trec-202214|NCT03506919,2,likely_eligible,,1,0,663,332,0.000232,0,0,2
+b5,trec-20225|NCT01614717,2,needs_review,,1,0,1390,2428,0.001353,0,0,15
+b5,trec-202229|NCT02806167,2,needs_review,,1,0,957,1494,0.000843,0,0,14
+b5,trec-202244|NCT03436914,2,needs_review,,1,0,774,1134,0.000644,0,0,7
+b5,trec-202239|NCT00232466,2,needs_review,,1,0,958,1436,0.000814,0,0,13
+b5,trec-202247|NCT00041977,2,needs_review,,1,0,1323,2041,0.001153,0,0,18
+b5,trec-202219|NCT00102570,2,not_eligible,Must be biological Parent,1,0,802,899,0.00053,0,0,6
+b5,trec-202250|NCT03657745,2,needs_review,,1,0,710,620,0.000381,0,0,4
+b5,trec-202215|NCT02078076,2,needs_review,,1,0,616,635,0.000379,0,0,4
+b5,trec-202235|NCT04690491,2,not_eligible,"Patients with pain syndromes or routinely using opioid,",1,0,882,1369,0.000773,0,0,12
+b5,trec-202211|NCT04295473,2,needs_review,,1,0,719,929,0.000536,0,0,7
+b5,trec-202211|NCT04327050,2,needs_review,,1,0,629,551,0.000338,0,0,4
+b5,trec-202250|NCT03472183,2,not_eligible,patients with Parkinson Disease according to the United Kingdom Parkinson's Disease Society Brain Bank (UKPDSBB) criteria,1,0,1320,1902,0.001083,0,0,17
+b5,trec-20224|NCT02146105,2,needs_review,,1,0,1023,1983,0.001094,0,0,20
+b5,trec-202235|NCT00155870,2,needs_review,,1,0,629,732,0.000429,0,0,2
+b5,trec-202223|NCT02503163,2,needs_review,,1,0,706,740,0.000441,0,0,4
+b5,trec-202231|NCT03173378,2,not_eligible,No narcolepsy,1,0,775,1683,0.000919,0,0,9
+b5,trec-20224|NCT02825238,2,not_eligible,"Control group: 1) age 35-70 years, 2) no known diagnosis by a physician of knee osteoarthritis, 3) pain free in the lower extremities at the time of enrollment into the study and for 1 week prior to enrollment.",1,0,1193,1686,0.000962,0,0,4
+b5,trec-202211|NCT04393584,2,needs_review,,1,0,1466,2288,0.001291,0,0,24
+b5,trec-202235|NCT04756739,2,needs_review,,1,0,986,1597,0.000897,0,0,12
+b5,trec-202248|NCT00243659,2,not_eligible,"Male, at least 12 years old, with severe hemophilia A undergoing major elective major surgery requiring FVIII replacement for at least 6 days. Negative FVIII inhibitor test at screening and no past history of inhibitor.",1,0,689,721,0.000429,0,0,3
+b5,trec-202244|NCT04120025,2,likely_eligible,,1,0,592,58,8.8e-05,0,0,1
+b5,trec-202223|NCT00542763,2,needs_review,,1,0,1124,1509,0.000867,0,0,13
+b5,trec-20226|NCT00313066,2,needs_review,,1,0,617,466,0.000295,0,0,2
+b5,trec-202239|NCT00511693,2,needs_review,,1,0,886,884,0.000531,0,0,4
+b5,trec-202246|NCT04363593,2,not_eligible,No suggestive clinical picture associated with RT-PCR SARS-CoV-2 (-) or Evocative clinical picture with RT-PCR SARS-CoV-2 (-) and negative chest CT scan,1,0,985,1410,0.000803,0,0,10
+b5,trec-202247|NCT04508205,2,needs_review,,1,0,1447,2081,0.001185,0,0,20
+b5,trec-20224|NCT03164070,2,needs_review,,1,0,795,1194,0.000677,0,0,9
+b5,trec-202211|NCT02426034,2,not_eligible,Failure of prior therapy (during or after treatment) in patients who have received at least two prior chemotherapy regimens;,1,0,1548,1884,0.001097,0,0,17
+b5,trec-202220|NCT02781870,2,needs_review,,1,0,763,1270,0.000711,0,0,11
+b5,trec-20224|NCT04506411,2,needs_review,,1,0,1577,2477,0.001396,0,0,19
+b5,trec-202249|NCT01570023,2,needs_review,,1,0,997,1478,0.000839,0,0,11
+b5,trec-202221|NCT03081338,2,needs_review,,1,0,623,845,0.000485,0,0,2
+b5,trec-20224|NCT00414557,2,needs_review,,1,0,926,1538,0.000862,0,0,12
+b5,trec-202230|NCT01899508,2,needs_review,,1,0,681,982,0.000559,0,0,4
+b5,trec-202250|NCT04804618,2,needs_review,,1,0,833,836,0.000501,0,0,6
+b5,trec-202246|NCT04591613,2,not_eligible,"AND persistence of at least one symptom present in the first 3 weeks of a COVID-19, more than 8 weeks away from the first symptoms of COVID-19. OR late onset of at least one new symptom a minimum of 3 weeks and a maximum of 6 months after the first symptoms of a CoV-2 SARS infection.",1,0,981,1023,0.00061,0,0,11
+b5,trec-20221|NCT02081300,2,needs_review,,1,0,1191,2292,0.001265,0,0,14
+b5,trec-202247|NCT02761174,2,not_eligible,"Telangiectasias may be observed in connection with rosacea, but rosacea must not demonstrate clinical active inflammation or acne",1,0,1359,2916,0.001594,0,0,24
+b5,trec-20224|NCT03083548,2,needs_review,,1,0,1360,1719,0.000996,0,0,13
+b5,trec-202250|NCT04132193,2,needs_review,,1,0,631,491,0.000309,0,0,2
+b5,trec-202246|NCT03154515,2,not_eligible,Interval between onset of symptoms and enrollment to the study not more than 48 hours,1,0,999,1216,0.000708,0,0,11
+b5,trec-20226|NCT00469196,2,needs_review,,1,0,701,710,0.000425,0,0,5
+b5,trec-202220|NCT01622322,2,needs_review,,1,0,744,1435,0.000792,0,0,9
+b5,trec-202240|NCT01391052,2,needs_review,,1,0,947,1240,0.000715,0,0,13
+b5,trec-202242|NCT01813630,2,needs_review,,1,0,769,1076,0.000615,0,0,8
+b5,trec-20224|NCT02010918,2,not_eligible,Concomitant arthropathy that may confuse or interfere with assessing the efficacy or pain;,1,0,1224,2168,0.001206,0,0,15
+b5,trec-202215|NCT03963453,2,needs_review,,1,0,666,987,0.00056,0,0,6
+b5,trec-202211|NCT03117283,2,needs_review,,1,0,808,1163,0.000662,0,0,9
+b5,trec-202249|NCT00112385,2,needs_review,,1,0,2157,3141,0.001786,0,0,23
+b5,trec-202248|NCT03499522,2,needs_review,,1,0,778,1106,0.000631,0,0,7
+b5,trec-202211|NCT02372747,2,needs_review,,1,0,729,1123,0.000634,0,0,8
+b5,trec-202211|NCT01913223,2,not_eligible,"in the esophagus: squamous cell carcinoma (well differentiated G1) or high grade dysplasia or neoplasia on barrett esophagus with high grade dysplasia or adenocarcinoma confirmed by two different pathologists, with only superficial tissue (mucosal invasion (T1m) and no lymph nodes on EUS endoscopy radial and mini probe), larger than 15 mm of diameter, with an extension of less than 10 cm high and less than two thirds of the esophageal circumference",1,0,1231,1764,0.001005,0,0,14
+b5,trec-202248|NCT04647227,1,not_eligible,Have an elective surgical procedure planned during the duration of their participation in the study*,1,0,1246,2125,0.001187,0,0,15
+b5,trec-202215|NCT02516085,2,needs_review,,1,0,726,1243,0.000694,0,0,6
+b5,trec-202230|NCT04732793,1,not_eligible,Subject has chronic pain requiring chronic ongoing analgesic therapy that confounds the measurement of pain in the target knee.,1,0,966,1750,0.000972,0,0,9
+b5,trec-20223|NCT00224081,1,not_eligible,Chronic hemodialysis,1,0,740,1671,0.00091,0,0,7
+b5,trec-202211|NCT04219332,2,needs_review,,1,0,1222,2058,0.001151,0,0,19
+b5,trec-202233|NCT04709965,2,not_eligible,Biochemically or genetically confirmed diagnosis of inborn disorder of metabolism where no well described dysmorphic facial features are known to be associated with disorder,1,0,785,794,0.000476,0,0,5
+b5,trec-202214|NCT00958438,1,not_eligible,"Use of allopurinol, benzbromarone, febuxostat, probenecid or sulfinpyrazone within 3 months prior to the screening visit.",1,0,949,1192,0.000691,0,0,10
+b5,trec-202241|NCT03026504,1,not_eligible,"Systemic inflammatory disease in which the presence of the fever (>38 degrees Celsius for ≥ 7 days), weight loss (> 5 pounds or 10% premorbid weight), and/or night sweats were attributable to GCA and no other cause was identified.",1,0,2387,2362,0.00142,0,0,23
+b5,trec-202234|NCT03718637,1,likely_eligible,,1,0,685,618,0.000378,0,0,2
+b5,trec-202235|NCT01717794,1,not_eligible,Age ≤ 75 years,1,0,796,1932,0.001046,0,0,10
+b5,trec-202223|NCT02705937,1,not_eligible,Patients seen in the psychiatry department requiring the prescription of psychotropic drugs (antidepressants anxiolytics) for over 6 weeks,1,0,1037,1467,0.000837,0,0,16
+b5,trec-20221|NCT00512707,1,not_eligible,"Men, 40-70 years of age, in a stable relationship, with mild to moderate erectile dysfunction for at least 6 months; defined as an IIEF-EF domain score between 11 and 25 (mild to moderate ED)",1,0,1317,1892,0.001078,0,0,16
+b5,trec-202245|NCT03544840,1,not_eligible,Between the age of 6 to 24 months. This captures the full range of the outcome measure being investigated.,1,0,669,615,0.000374,0,0,5
+b5,trec-20229|NCT01249300,1,likely_eligible,,1,0,837,371,0.000269,0,0,2
+b5,trec-20222|NCT02932761,1,not_eligible,Clearly diagnosed with CSD.,1,0,1256,2544,0.001398,0,0,21
+b5,trec-202250|NCT02814045,1,needs_review,,1,0,1422,2157,0.001221,0,0,15
+b5,trec-202216|NCT03528070,1,not_eligible,"with a liver or kidney disease, or accompanied by a tumor or a severe infection ; (2)with mental disease.",1,0,752,1297,0.000724,0,0,2
+b5,trec-202215|NCT01982695,1,needs_review,,1,0,838,1189,0.000678,0,0,9
+b5,trec-202225|NCT02307916,1,not_eligible,Active otitis media or chronic otorrhea from the middle ear,1,0,1114,1942,0.001082,0,0,14
+b5,trec-20228|NCT01566409,1,not_eligible,Children between 2 and 16 years and referral to our out patient clinic with either constipation or fecal incontinence.,1,0,1003,1339,0.00077,0,0,6
+b5,trec-202210|NCT02445118,1,not_eligible,"Between 35 and 75 years of age,",1,0,936,1934,0.001061,0,0,11
+b5,trec-202243|NCT03944278,1,not_eligible,"Subject has visible signs of moderate sun-damages and/or aging facial skin with visible areas of fine rhytides, pigmentation, and erythema or telangiectasia.",1,0,1625,2425,0.001375,0,0,22
+b5,trec-202246|NCT02283203,1,not_eligible,Fever onset less than 24 hours,1,0,1056,1535,0.000873,0,0,18
+b5,trec-202220|NCT04541316,1,not_eligible,Patients who underwent inguinal hernia repair with the 3D dynamic responsive device named ProFlor,1,0,713,1131,0.000637,0,0,4
+b5,trec-20226|NCT00720954,1,needs_review,,1,0,787,1550,0.000854,0,0,10
+b5,trec-20224|NCT02800759,1,not_eligible,current medication use related to arthritis;,1,0,1033,1767,0.000987,0,0,13
+b5,trec-202237|NCT02180217,1,not_eligible,Patients must have confirmed Cushing's disease that is persistent or recurrent.,1,0,1621,2651,0.001488,0,0,20
+b5,trec-202238|NCT02111369,1,not_eligible,Diagnosis of essential voice tremor,1,0,779,1105,0.00063,0,0,6
+b5,trec-20227|NCT02311322,1,not_eligible,Tall stature (height greater than + 2 SDS) or,1,0,1319,1765,0.001014,0,0,14
+b5,trec-202224|NCT03287648,1,needs_review,,1,0,773,1456,0.000805,0,0,9
+b5,trec-202221|NCT00390104,1,not_eligible,having a clinical and/or pathological diagnosis of a muscular dystrophy,1,0,816,1302,0.000733,0,0,8
+b5,trec-202232|NCT03181243,1,not_eligible,"Malformation of genital organs (e.g. spermatic cord, testicle)",1,0,817,1227,0.000695,0,0,7
+b5,trec-202222|NCT03140813,1,not_eligible,≥ Age ≥18 years. Males and Females included in study.,1,0,2225,2031,0.001238,0,0,17
+b5,trec-202239|NCT01825785,1,not_eligible,"Low bone mineral density, defined by bone mineral density (BMD) T-scores between -1.0 and -2.5, inclusive, for the lumbar spine [L1-L4] or total evaluable vertebrae [if fewer than L1-L4] or total hip)",1,0,960,1290,0.000741,0,0,8
+b5,trec-202231|NCT04702152,1,not_eligible,Participants with a history of neurological disorders or of sleep disorders will be excluded.,1,0,622,849,0.000487,0,0,2
+b5,trec-202244|NCT04711655,1,needs_review,,1,0,1153,1701,0.000966,0,0,18
+b5,trec-202226|NCT02282150,1,not_eligible,Diagnosed with adrenal insufficiency due to hypopituitarism,1,0,952,1226,0.000708,0,0,12
+b5,trec-202233|NCT03059043,1,not_eligible,Evidence of connective tissue disease or other systemic diseases that may confound the results of the study;,1,0,947,1242,0.000716,0,0,12
+b5,trec-202211|NCT03250091,1,not_eligible,Known gastric cancer Unwillingness or inability to co-operate,1,0,573,817,0.000466,0,0,2
+b5,trec-20225|NCT04533425,1,not_eligible,Adult patients 40 years of age or older who present to the Emergency Department with syncope or presyncope.,1,0,1152,769,0.0005,0,0,6
+b5,trec-202229|NCT04728685,1,not_eligible,"At least one additional neurological sign should be present including- (a) Diminished Achillis/Hamstring tendon reflex, tested in the supine position or (b) Hyposthesia in any of the L4-S2 dermatome, or (c) Muscle weakness in any of the L4-S2 myotome.",1,0,980,1520,0.000858,0,0,8
+b5,trec-202228|NCT00113568,1,not_eligible,History or presence of clinically significant disease or abnormalities that might confound the study,1,0,701,871,0.000506,0,0,5
+b5,trec-202247|NCT01125930,1,not_eligible,"Papulopustular, Ocular-only, Phymatous rosacea, Steroid rosacea, pyoderma faciale",1,0,1059,1517,0.000864,0,0,16
+b5,trec-202213|NCT04704141,1,needs_review,,1,0,674,877,0.000506,0,0,5
+b5,trec-202217|NCT03759483,1,needs_review,,1,0,617,612,0.000368,0,0,4
+b5,trec-202242|NCT00406926,1,not_eligible,At least 9 months of age and not greater than 4 years of age.,1,0,1044,1325,0.000767,0,0,9
+b5,trec-202236|NCT01442623,1,not_eligible,"Fluctuating Symptoms (Meniere's disease, migrainous vertigo) or active BPPV.",1,0,960,1517,0.000855,0,0,10
+b5,trec-202249|NCT03981744,1,not_eligible,Has PM or DM which is considered active despite receiving at least 1 standard-of-care treatment by the investigator,1,0,2181,1982,0.001209,0,0,18
+b5,trec-202227|NCT03201042,1,not_eligible,"Documented new onset of Lyme disease symptoms without a typical EM rash or with no rash. If a rash is present, photographic evidence must be provided.",1,0,1457,2013,0.001152,0,0,24
+b5,trec-202212|NCT01413698,1,not_eligible,Hemodynamic instability and/or SOB.,1,0,882,1162,0.000669,0,0,9
+b5,trec-20223|NCT01158794,1,needs_review,,1,0,801,630,0.000395,0,0,4
+b5,trec-202230|NCT03174080,1,not_eligible,Patients over the age of 50 years old,1,0,853,1282,0.000726,0,0,10
+b5,trec-202240|NCT02932618,1,not_eligible,Age 0 to <18 years at the time of Screening.,1,0,2048,2443,0.001426,0,0,23
+b5,trec-202248|NCT03947567,1,needs_review,,1,0,1191,1617,0.000928,0,0,12
+b5,trec-20222|NCT02275546,1,not_eligible,"healthy, non-pregnant, pre-menopausal female who is not using NuvaRing.",1,0,1689,2675,0.001506,0,0,17
+b5,trec-202230|NCT02837900,1,needs_review,,1,0,1537,1907,0.001107,0,0,19
+b5,trec-202223|NCT04843345,1,not_eligible,Group 1: Interstitial Lung Disease and Other Parenchymal Lung Diseases,1,0,1259,1569,0.00091,0,0,15
+b5,trec-202218|NCT03676933,1,not_eligible,Female and male infants aged 3-12 months.,1,0,1619,2152,0.001238,0,0,19
+b5,trec-202214|NCT01145274,1,not_eligible,the patient show gout attack on taking allopurinol,1,0,1267,1804,0.001029,0,0,17
+b5,trec-202223|NCT00565669,1,needs_review,,1,0,1201,2119,0.00118,0,0,18
+b5,trec-202219|NCT00358761,1,not_eligible,A person who is at least 14 years old.,1,0,1137,1240,0.000734,0,0,7
+b5,trec-202248|NCT02280265,1,not_eligible,Subject has hemophilia A with FVIII≤2 %.,1,0,1166,1390,0.000812,0,0,13
+b5,trec-202230|NCT00265447,1,not_eligible,"age<50,inability to exercise and ambulate independently, physical limitation secondary to a condition that is not modifiable by exercise (e.g., active cancer), knee replacement (past or scheduled), total hip joint replacement less than 6 months ago, current participation in regular conditioning exercise, participation in another research study,",1,0,864,791,0.000482,0,0,3
+b5,trec-202246|NCT04574765,1,not_eligible,Asymptomatic as per daily screening.,1,0,872,1643,0.000909,0,0,12
+b5,trec-202230|NCT00000406,1,not_eligible,Males and females 60 to 100 years of age,1,0,712,870,0.000506,0,0,6
+b5,trec-202248|NCT04456387,1,not_eligible,"Severe hemophilia A. The activity of the coagulation factor VIII (FVIII:C) < 1%, and previously treated with FVIII concentrate (s) for a minimum of 150 exposure days (EDs) prior to study entry.",1,0,1642,1875,0.001102,0,0,22
+b5,trec-202214|NCT02344862,1,not_eligible,Gouty arthritis within two weeks before start of study treatment,1,0,957,1154,0.000673,0,0,11
+b5,trec-202241|NCT04010097,1,not_eligible,Patients free from GCA,1,0,934,1135,0.000661,0,0,10
+b5,trec-202222|NCT03816540,1,not_eligible,"Males and females between the ages of 50-90 with a molecular documentation of a fragile X premutation, diagnosed with FXTAS.",1,0,1199,1051,0.000645,0,0,10
+b5,trec-202230|NCT03562429,1,not_eligible,age between 50,1,0,829,1503,0.000834,0,0,9
+b5,trec-202234|NCT01476605,1,not_eligible,age 18-65 years,1,0,1336,2022,0.001145,0,0,15
+b5,trec-202248|NCT03947320,1,not_eligible,Aged <12 years ;,1,0,1603,2087,0.001204,0,0,19
+b5,trec-20222|NCT03077555,1,not_eligible,contraindicated to use combined hormonal contraception,1,0,743,1602,0.000875,0,0,7
+b5,trec-202234|NCT01746420,1,not_eligible,Subject is 21-80 years of age and considered to be skeletally mature,1,0,1279,2334,0.001295,0,0,21
+b5,trec-202244|NCT01453985,1,not_eligible,"any distinct hiatal hernia detectable by gastroscopy or barium radiography, dysphagia, esophageal strictures, poor physical status (American Society of Anesthesiologists (ASA) scores III and IV) and pregnancy.",1,0,812,1157,0.00066,0,0,2
+b5,trec-20221|NCT00351819,1,needs_review,,1,0,1118,2499,0.001361,0,0,22
+b5,trec-20228|NCT00153114,1,not_eligible,Male or female outpatients between the ages of 4 to 16 years.,1,0,1274,2117,0.001186,0,0,20
+b5,trec-20224|NCT04796129,1,not_eligible,Being diagnosed with hip osteoarthritis,1,0,772,1074,0.000614,0,0,6
+b5,trec-202246|NCT04426006,1,not_eligible,Report of known active SARS-CoV-2 infection within 10 days prior to the date of signing the consent. Known active SARS-CoV-2 infection is defined as a positive result on a diagnostic RT-PCR test.,1,0,962,1047,0.00062,0,0,9
+b5,trec-202225|NCT01959152,1,needs_review,,1,0,1153,1463,0.000847,0,0,12
+b5,trec-202248|NCT01589848,1,not_eligible,Must be referred women who sign the informed consent form.,1,0,866,1048,0.000611,0,0,10
+b5,trec-202235|NCT01932723,1,needs_review,,1,0,817,774,0.000469,0,0,6
+b5,trec-202248|NCT02502149,1,needs_review,,1,0,1197,1405,0.000822,0,0,10
+b5,trec-20221|NCT01893281,1,not_eligible,"Male participants with a diagnosis of hypogonadism and documented biochemical failure (total testosterone <300 ng/dL) when treated with the highest dose of a topical testosterone gel tolerated by the participant. Documentation of biochemical failure includes: the name and dose of the topical testosterone gel, a lab report showing a total testosterone level <300 ng/dL while on therapy, or a written chart report stating that there was a clear lack of efficacy, including the participant's serum total testosterone level at the time of failure",1,0,1634,2217,0.001272,0,0,17
+b5,trec-202246|NCT04621461,1,not_eligible,Age 60 years and older,1,0,1013,2013,0.001108,0,0,16
+b5,trec-202244|NCT00641602,1,not_eligible,Confirmed Erosive Esophagitis within 1 week prior to starting the study.,1,0,758,881,0.000516,0,0,5
+b5,trec-202248|NCT02279199,1,not_eligible,Acute bleed or injury in the last two weeks that prevents activity,1,0,677,859,0.000497,0,0,5
+b5,trec-202239|NCT02803190,1,needs_review,,1,0,890,1073,0.000625,0,0,8
+b5,trec-202244|NCT00236197,1,not_eligible,"If female, not of childbearing potential by reason of surgery or menopause, or of childbearing potential, but using an approved method of contraception since the last menstrual period. Females of childbearing potential must have a negative serum pregnancy test before starting the study.",1,0,989,1308,0.000753,0,0,8
+b5,trec-20224|NCT03637595,1,needs_review,,1,0,1033,1819,0.001013,0,0,14
+b5,trec-202248|NCT00914459,1,not_eligible,Male subjects less than 12 years of age with a documented history of severe hemophilia A (FVIII:C less than 1%).,1,0,1269,1740,0.000997,0,0,13
+b5,trec-202248|NCT02225483,1,not_eligible,documented circulating FVIII level of ≤1%,1,0,705,658,0.0004,0,0,6
+b5,trec-202248|NCT04567511,1,not_eligible,Diagnosis of mild congenital hemophilia A (baseline FVIII level of >5% to 30%) without a current FVIII inhibitor or a history of FVIII inhibitor,1,0,1839,2967,0.001667,0,0,22
+b5,trec-202210|NCT04716309,1,not_eligible,"distal radius fractures of AO- A2, A3 and C1 which should be operated on in accordance with Norwegian guidelines",1,0,841,1400,0.000784,0,0,15
+b5,trec-202244|NCT01241149,1,not_eligible,Presence of paraesophageal hernia (type II - type IV),1,0,1027,1682,0.000944,0,0,13
+b5,trec-202244|NCT02320968,1,not_eligible,"Clinically diagnosed with gastroesophageal reflux disease with extra-esophageal symptoms (i.e. chronic cough, choking, aspiration, chronic post nasal drip, globus, sore throat, throat clearing);",1,0,1121,1556,0.00089,0,0,16
+b5,trec-202215|NCT02760264,1,not_eligible,Subject is ≥ 4 years and < 7 years of age at time of enrollment in the study;,1,0,1965,1911,0.001152,0,0,21
+b5,trec-202220|NCT01429480,1,not_eligible,Patients undergoing elective primary unilateral open tension-free mesh inguinal hernia repair,1,0,782,1351,0.000754,0,0,12
+b5,trec-202237|NCT02663609,1,not_eligible,Diagnosed with ACTH independent endogenous Cushing's Syndrome,1,0,773,1038,0.000596,0,0,5
+b5,trec-20222|NCT00305227,1,not_eligible,current symptomatic uncomplicated cystitis,1,0,1494,2354,0.001326,0,0,24
+b5,trec-202248|NCT02306694,1,needs_review,,1,0,777,1033,0.000594,0,0,7
+b5,trec-202236|NCT04709146,0,not_eligible,"known inner ear dysfunction - Sudden sensorineural hearing loss; autoimmune disease (Cogan's syndrom, SLE, ect.), familial/genetic sensorineural hearing loss, excessive noise exposure.",1,0,744,1068,0.000608,0,0,3
+b5,trec-20228|NCT03980327,0,not_eligible,have a diagnosis of short bowel syndrome (<25% of their expected small bowel length based on age or > 6 weeks of parenteral nutrition after small bowel resection,1,0,790,715,0.000436,0,0,6
+b5,trec-202248|NCT01105546,1,not_eligible,Surgery within one month or planned major and/or orthopaedic surgery.,1,0,1155,2190,0.00121,0,0,16
+b5,trec-202224|NCT01917110,0,not_eligible,Be between 8 and 12 years of age inclusive at the baseline examination.,1,0,1587,1904,0.001111,0,0,24
+b5,trec-20221|NCT00001181,0,not_eligible,Patients are girls aged 1-8 years (on entry to the study) with gonadotropin-independent precocious puberty. All ethnic groups are included.,1,0,679,313,0.000224,0,0,2
+b5,trec-202225|NCT02667301,0,needs_review,,1,0,883,982,0.000579,0,0,4
+b5,trec-202212|NCT01687647,0,needs_review,,1,0,874,994,0.000584,0,0,6
+b5,trec-20222|NCT04758871,1,not_eligible,"Have undergone COS as part of an ART treatment and have had an unsuccessful fresh embryo transfer in that cycle, OR, have undergone freeze all strategy",1,0,1386,2674,0.001476,0,0,19
+b5,trec-202235|NCT02372123,0,not_eligible,"Nulliparous women: aged over 18 years, diagnosis of primary dysmenorrhea according to Primary Dysmenorrhea Consensus Guideline, having regular menstrual cycles, a history of menstrual pain starting in the first few years after menarche and menstrual pain rated higher than 40 mm on a visual analog scale considering the last six months",1,0,944,1203,0.000696,0,0,12
+b5,trec-202227|NCT04822909,0,not_eligible,"Chronic and recurrent ENL cases of leprosy regardless of age, sex and treatment status with MDT",1,0,843,1345,0.000757,0,0,10
+b5,trec-202216|NCT00262132,0,not_eligible,"New acute pulmonary sarcoidosis defined as a FVC or FEV1 less than 80 percent of predicted plus symptoms of worsening dyspnea, cough, chest pain, or wheezing in patients without a prior history of pulmonary sarcoidosis. All such patients will also require bronchoscopy with transbronchial biopsy that demonstrates noncaseating granulomas of unknown cause. Such patients are usually treated for acute pulmonary sarcoidosis. The transbronchial biopsy specimens must have negative stains for mycobacteria and fungi.",1,0,1223,1692,0.000968,0,0,15
+b5,trec-202217|NCT04693702,0,not_eligible,Patient had moderate to severe baseline vision impairment with CDVA of 20/63 or worse (decimal = 0.317 or less; logMAR greater than or equal to 0.50) in the treated eye(s),1,0,878,1590,0.000883,0,0,7
+b5,trec-20229|NCT03759756,0,not_eligible,Histologically verified early esophageal squamous cell cancer.,1,0,672,632,0.000383,0,0,3
+b5,trec-202228|NCT04584580,0,not_eligible,All adult (>18 years) patients from both sexes with COVID-19 pneumonia with positive nucleic acid test for severe acute respiratory syndrome Coronavirus (SARS-CoV-2) hospitalized either in the ward or intensive care unit,1,0,1277,2153,0.001204,0,0,13
+b5,trec-202219|NCT01202487,0,not_eligible,with a laceration that is less than 3 cm in length (the upper limit recommended for tissue adhesive repair by the manufacturer).,1,0,977,1861,0.001028,0,0,10
+b5,trec-202210|NCT00881595,0,not_eligible,Patients must have histologic and radiographic proof of localized high-risk soft tissue sarcoma (STS) required prior to registration.,1,0,1609,2136,0.001229,0,0,22
+b5,trec-202231|NCT01461473,0,not_eligible,"History of (within 3 months prior to enrollment), or current diagnosis of narcolepsy, idiopathic hypersomnia, restless legs syndrome, rapid eye movement (REM) behavior disorder, persistent situational insomnia, or sleep-related breathing disorders other than obstructive sleep apnea.",1,0,1764,1705,0.001029,0,0,17
+b5,trec-202221|NCT02103075,0,not_eligible,Clinical diagnosis of Spinocerebellar ataxia,1,0,671,1206,0.00067,0,0,5
+b5,trec-202240|NCT02264730,0,needs_review,,1,0,755,474,0.000313,0,0,2
+b5,trec-202234|NCT02266433,0,not_eligible,Patients age 18 years of age or older from all racial/ethnic types,1,0,943,1366,0.000777,0,0,6
+b5,trec-20225|NCT04768608,0,not_eligible,"CRPC patients:Serum testosterone reached castration level (<50ng/dl or<1.7nmol/L) and: prostate specific antigen (PSA) increased more than 50% at intervals of one week or three consecutive times, with PSA>2 ng/ml; or imaging scans revealed two or more new lesions or enlargement of soft tissue lesions that met the criteria for evaluating solid tumor response.",1,0,1827,2086,0.001226,0,0,21
+b5,trec-202213|NCT01585831,0,not_eligible,Participants must be in early puberty (Tanner stage II-III),1,0,860,1332,0.000752,0,0,8
+b5,trec-202245|NCT03982511,0,needs_review,,1,0,717,1569,0.000856,0,0,9
+b5,trec-202249|NCT00001871,0,needs_review,,1,0,753,656,0.000403,0,0,4
+b5,trec-202233|NCT00348218,0,not_eligible,The subject's age is between 7 to 9 years.,1,0,1314,2070,0.001166,0,0,17
+b5,trec-202247|NCT02322866,0,not_eligible,noninflammatory lesions (open and closed comedones),1,0,1372,2319,0.001297,0,0,23
+b5,trec-202237|NCT00001180,0,not_eligible,The normal volunteers are obtained through the NIH volunteer program or are NIH employees. Normal volunteers are in excellent health and are receiving no chronic medications.,1,0,717,461,0.000302,0,0,2
+b5,trec-202242|NCT00522353,0,needs_review,,1,0,798,1549,0.000854,0,0,12
+b5,trec-202244|NCT01899183,0,not_eligible,"patients aged > 18 years, affected by chronic cough (> 8 weeks)associated with GERD typical symptoms, negative for pulmonary diseases on chest HRCT scan, on methacholine challenge test and spirometry, undergoing anti-reflux surgery",1,0,816,1045,0.000604,0,0,2
+b5,trec-20223|NCT01522794,0,not_eligible,"Healthy as determined by medical history, physical examination, vital signs, 12 lead electrocardiogram, and clinical laboratory parameters",1,0,1229,1941,0.001093,0,0,15
+b5,trec-202229|NCT01089491,0,not_eligible,Scheduled for epiduroscopy assisted epidural neurolysis,1,0,779,545,0.00035,0,0,6
+b5,trec-20227|NCT04513171,0,not_eligible,"Diagnosis of GHD confirmed by two different GH stimulation tests, defined as a peak of GH level of <10.0 ng/ml, determined with a validated assay. Bone age (BA) at least 2 years less than the chronological age. Growth velocity less than 5.0 cm/year. Impaired HT defined as at least 2.0 standard deviations (SD) below of the mean height for chronological age and sex (HT SDS<-2.0).",1,0,1506,1794,0.001048,0,0,17
+b5,trec-202223|NCT01105221,0,needs_review,,1,0,1050,1495,0.000852,0,0,14
+b5,trec-20226|NCT03272997,0,not_eligible,Thoracic malignancies,1,0,700,781,0.000461,0,0,7
+b5,trec-202226|NCT04682340,0,not_eligible,"Control group: thyroid autoantibody negative, normal thyroid function",1,0,973,1971,0.001083,0,0,10
+b5,trec-202232|NCT02872532,0,not_eligible,(All inclusion criteria must be met.),1,0,1495,1600,0.00095,0,0,12
+b5,trec-202239|NCT01374412,0,likely_eligible,,1,0,641,728,0.000428,0,0,2
+b5,trec-202211|NCT00579410,0,needs_review,,1,0,784,1089,0.000623,0,0,9
+b5,trec-202250|NCT02579252,0,needs_review,,1,0,1503,2284,0.001292,0,0,24
+b5,trec-202214|NCT02083510,0,not_eligible,Acute new-onset pericarditis or recurrent pericarditis (≥2 following criteria),1,0,1265,2100,0.001177,0,0,22
+b5,trec-202220|NCT04839848,0,not_eligible,"All Lichtenstein and similar open mesh repairs that have been registered in the SHR from September 1, 2012, until December 31, 2018.",1,0,679,833,0.000484,0,0,5
+b5,trec-202243|NCT01078467,0,not_eligible,Healthy male volunteers age 18 to 40.,1,0,940,1200,0.000694,0,0,14
+b5,trec-202246|NCT00378846,0,needs_review,,1,0,724,1157,0.000651,0,0,9
+b5,trec-202218|NCT03443765,0,not_eligible,Healthy individuals (control group),1,0,785,1843,0.001,0,0,10
+b5,trec-202215|NCT04387864,0,not_eligible,muscle strength of >3/5 according to the manual muscle strength evaluation on the healthy lower extremity,1,0,745,1399,0.000774,0,0,9
+b5,trec-20222|NCT03385551,0,not_eligible,Postmenopausal women aged 45 years or older. Women will be considered postmenopausal with more than 12 months since last menstrual period,1,0,1419,2273,0.001278,0,0,16
+b5,trec-202241|NCT00870922,0,needs_review,,1,0,920,1478,0.000831,0,0,14
+b5,trec-202238|NCT04067622,0,not_eligible,Requiring ICU care,1,0,1113,1670,0.000946,0,0,15
+b5,trec-202248|NCT02953249,0,not_eligible,Individuals with type 1 diabetes mellitus for study group,1,0,611,802,0.000462,0,0,3
+b5,trec-202222|NCT04845776,0,not_eligible,"Previous diagnosis of ASD by a psychiatrist, psychologist, or developmental pediatrician",1,0,1516,1850,0.001077,0,0,17
+b5,trec-20224|NCT04303026,0,not_eligible,Continuous worsening of hip pain with an onset of minimum 3 months,1,0,1301,1915,0.001088,0,0,16
+b5,trec-20228|NCT01952080,0,not_eligible,"Current history of SBS as a result of major intestinal resection, (eg, due to necrotizing enterocolitis, midgut volvulus, intestinal atresia, or gastroschisis) for at least 12 months prior to screening",1,0,978,1364,0.00078,0,0,7
+b5,trec-20221|NCT00797433,0,not_eligible,Admission diagnosis of acute respiratory failure requiring endotracheal intubation and mechanical ventilation for > 24 hours,1,0,1004,1548,0.000874,0,0,10
+b5,trec-202224|NCT02466932,0,not_eligible,no history of any systemic or ocular diseases;,1,0,966,1497,0.000845,0,0,18
+b5,trec-202230|NCT04290442,0,not_eligible,Chronic pain: pain for more than 3 months.,1,0,945,1830,0.001009,0,0,12
+b5,trec-202235|NCT00204074,0,needs_review,,1,0,828,1236,0.000701,0,0,12
+b5,trec-202225|NCT04601909,0,not_eligible,Adult aged 66-85 years inclusive.,1,0,1562,1518,0.000915,0,0,17
+b5,trec-202210|NCT03168646,0,not_eligible,obvious ulnar abutment syndrome with ulnar side wrist pain,1,0,626,762,0.000444,0,0,4
+b5,trec-202210|NCT00628537,0,not_eligible,Diagnosis of hemiplegic stroke 6 months to 20 years prior to enrollment in this study;,1,0,1277,2006,0.001131,0,0,18
+b5,trec-20225|NCT00871611,0,needs_review,,1,0,642,454,0.000291,0,0,3
+b5,trec-202236|NCT03850353,0,not_eligible,Group 1: subjects diagnosed with OSAS based sleep study,1,0,943,1504,0.000846,0,0,11
+b5,trec-20229|NCT00451841,0,not_eligible,Dysphagia,1,0,829,1090,0.000628,0,0,10
+b5,trec-202233|NCT01760668,0,not_eligible,Turner syndrome (TS).,1,0,813,1138,0.00065,0,0,12
+b5,trec-202227|NCT00000938,0,not_eligible,"Have had one or more of the following symptoms and conditions that have persisted for at least 6 months (but less than 12 years) and are not attributable to another cause or condition: a) widespread musculoskeletal pain and fatigue that began coincident with or within 6 months following initial infection with B. burgdorferi. b) certain neurologic symptoms including memory impairment and nerve pain, beginning within 6 months following initial infection with B. burgdorferi.",1,0,1342,1991,0.00113,0,0,18
+b5,trec-202235|NCT03608215,0,not_eligible,years old PDM patients,1,0,849,1317,0.000743,0,0,12
+b5,trec-202219|NCT02586961,0,not_eligible,Infants aged 6 weeks to 12 months admitted in paediatric emergency,1,0,1227,1480,0.000863,0,0,17
+b5,trec-202210|NCT02067624,0,needs_review,,1,0,710,1067,0.000605,0,0,8
+b5,trec-202213|NCT01082913,0,likely_eligible,,1,0,562,112,0.000112,0,0,1
+b5,trec-202240|NCT02084342,0,not_eligible,idiopathic scoliosis patients undergoing posterior scoliosis correction surgery,1,0,1010,1439,0.000821,0,0,12
+b5,trec-202231|NCT00501215,0,needs_review,,1,0,1029,1432,0.000819,0,0,10
+b5,trec-202212|NCT04253405,0,not_eligible,Sequential adult patients 18 years of age or older admitted to the hospital with pulmonary fibrosis and acute onset of respiratory failure that meets criteria A and B bellow.,1,0,1250,1954,0.001102,0,0,18
+b5,trec-202225|NCT02554422,0,not_eligible,The targeted subject population consists of patients undergoing stapedotomy for otosclerosis and subjects with a normal ossicular chain who are subject to the placement of a cochlear implant to treat hearing loss.,1,0,795,972,0.000566,0,0,6
+b5,trec-202235|NCT03368898,0,needs_review,,1,0,1139,2125,0.001176,0,0,16
+b5,trec-202217|NCT00366405,0,needs_review,,1,0,1109,1903,0.001062,0,0,14
+b5,trec-202234|NCT03996928,0,not_eligible,Age between 18 and 65 years old,1,0,836,1018,0.000593,0,0,9
+b5,trec-202231|NCT02484846,0,needs_review,,1,0,1019,1604,0.000904,0,0,14
+b5,trec-202249|NCT01002781,0,not_eligible,"Patients must have been diagnosed with adult-onset Still's disease according to the criteria of Yamaguchi (at least 5 criteria in total, including at least 2 major criteria), although these criteria do not have to be present at the time of inclusion in the study.",1,0,1438,1963,0.001125,0,0,16
+b5,trec-202227|NCT00958139,0,not_eligible,Summer camp staff at Tomahawk Scout Reservation,1,0,724,1198,0.000671,0,0,7
+b5,trec-202231|NCT00755495,0,not_eligible,"Based on sleep history, the subject has had primary insomnia as defined by the Diagnostic and Statistical Manual of Mental Disorders, 4th Edition Revised (DSM-IV-TR™) for at least 3 months.",1,0,1838,2082,0.001225,0,0,23
+b5,trec-202227|NCT02389777,0,needs_review,,1,0,779,908,0.000532,0,0,8
+b5,trec-202217|NCT00001166,0,needs_review,,1,0,567,248,0.000181,0,0,1
+b5,trec-202225|NCT00377260,0,not_eligible,aged 6 to 23 months,1,0,1552,2258,0.001284,0,0,16
+b5,trec-20228|NCT04614935,0,not_eligible,Have been potty-trained for stool at some point,1,0,910,1681,0.000932,0,0,10
+b5,trec-20225|NCT04304560,0,not_eligible,Subjects with type-2 diabetes history >=5 years,1,0,1010,1458,0.00083,0,0,16
+b5,trec-202236|NCT01867515,0,not_eligible,individuals with hearing thresholds of 20 dB HL or better at all octave frequencies between 250 Hz and 4000 Hz,1,0,871,1229,0.000702,0,0,6
+b5,trec-20229|NCT01703780,0,not_eligible,healthy control,1,0,1075,1532,0.000874,0,0,11
+b5,trec-202236|NCT02379819,0,not_eligible,Moderately severe to profound mid to high frequency hearing loss in the contralateral ear,1,0,903,1155,0.000668,0,0,10
+b5,trec-202247|NCT02404285,0,needs_review,,1,0,1352,2033,0.001152,0,0,17
+b5,trec-202225|NCT01780025,0,not_eligible,mixed hearing loss,1,0,568,376,0.000245,0,0,1
+b5,trec-202235|NCT03281109,0,not_eligible,"premenopausal women, age 20-35 to years;",1,0,754,865,0.000508,0,0,8
+b5,trec-202217|NCT04747808,0,not_eligible,Diagnosed with primary open-angle glaucoma or ocular hypertension in both eyes,1,0,805,1366,0.000763,0,0,6
+b5,trec-202237|NCT04599374,0,needs_review,,1,0,801,956,0.000558,0,0,2
+b5,trec-202213|NCT03167008,0,not_eligible,infertile male patients without any detectable cause with normal clinical examination and abnormal semen parameters.,1,0,670,456,0.000295,0,0,3
+b5,trec-202233|NCT01829191,0,not_eligible,The subject must be between 8 and 12 years of age.,1,0,1571,2288,0.001301,0,0,21
+b5,trec-202231|NCT01680380,0,likely_eligible,,1,0,629,849,0.000487,0,0,3
+b5,trec-20228|NCT04361656,0,not_eligible,Has a negative urine pregnancy test (hCG) for female of reproductive age.,1,0,1216,2000,0.001122,0,0,14
+b5,trec-202249|NCT04643470,0,not_eligible,Clinical diagnosis of SLE according to the Systemic Lupus International Collaborating Clinics 2012 criteria.,1,0,835,711,0.000439,0,0,4
+b5,trec-202228|NCT00355108,0,not_eligible,"Repeated, spontaneous epistaxis in a known Rendu Osler patient who wants global caring, these must be daily epistaxis (> 28 a month) or a total amount of 60 minutes of bleeding a month (50 % Rendu-Osler patients bleed before 20 and 99 % at 50 when penetrance is complete).",1,0,1206,1595,0.000918,0,0,10
+b5,trec-202227|NCT00358761,0,not_eligible,"Acute onset (within 14 days of visit to NIH) of an annular, erythematous, expanding erythema migrans (EM)-like rash that attains a size of at least 5 cm in diameter, when no alternative explanation for the rash can be found, and thought by the study physician to have a high likelihood to be due to STARI (due to exposure history, tick identification).",1,0,1133,1411,0.000819,0,0,7
+b5,trec-202210|NCT00438672,0,not_eligible,onset of pain within the past 6 months,1,0,713,1099,0.000621,0,0,7
+b5,trec-202216|NCT00040248,0,not_eligible,A positive assay for anti-proteinase 3 or anti-myeloperoxidase autoantibodies (ANCA) and the presence of glomerulonephritis defined by red blood cell casts and proteinuria or renal biopsy showing necrotizing glomerulonephritis in the absence of immune deposits.,1,0,1628,2043,0.001184,0,0,16
+b5,trec-202210|NCT02219555,0,not_eligible,Does the patient have a clinical symptoms of Carpal Tunnel Syndrome (CTS)?,1,0,1172,1954,0.001094,0,0,19
+b4,trec-202239|NCT02566655,2,needs_review,,0,1,1238,640,0.008876,0,0,15
+b4,trec-202244|NCT04028466,2,needs_review,,0,1,1194,661,0.008998,0,0,16
+b4,trec-202222|NCT01894958,2,not_eligible,Results from cytogenetic testing are not acceptable but subject may be eligible if molecular genetic testing is redone.,0,1,1490,658,0.00956,0,0,16
+b4,trec-202211|NCT03313700,2,needs_review,,0,1,1220,735,0.00979,0,0,19
+b4,trec-202238|NCT02883738,2,needs_review,,0,1,670,261,0.00395,0,0,5
+b4,trec-202220|NCT03526731,2,likely_eligible,,0,1,662,603,0.007354,0,0,2
+b4,trec-202230|NCT01444365,2,needs_review,,0,1,872,306,0.004804,0,0,5
+b4,trec-202215|NCT00016653,2,needs_review,,0,1,1176,687,0.009222,0,0,16
+b4,trec-202234|NCT03935516,2,not_eligible,Both bone forearm fractures in which the fracture of the radius and/or ulna is located in the proximal one half of the bone,0,1,1044,580,0.007888,0,0,15
+b4,trec-202226|NCT00005664,2,needs_review,,0,1,981,281,0.004772,0,0,6
+b4,trec-202250|NCT02957227,2,not_eligible,cohort 2: Older adults who test normally on neuropsychologic testing and have no history of neurologic disorders.,0,1,726,166,0.003112,0,0,3
+b4,trec-202240|NCT04053699,2,not_eligible,Currently receiving frequent on-demand treatment with a VWF-containing product,0,1,1285,689,0.00946,0,0,16
+b4,trec-202248|NCT03520712,2,not_eligible,"Males ≥ 18 years of age with hemophilia A and residual FVIII levels ≤ 1 IU/dL as evidenced by medical history, at the time of signing the informed consent.",0,1,1460,457,0.00749,0,0,10
+b4,trec-20224|NCT02955225,2,needs_review,,0,1,1391,698,0.009762,0,0,16
+b4,trec-202243|NCT03293368,2,needs_review,,0,1,1074,360,0.005748,0,0,8
+b4,trec-202235|NCT01992718,2,needs_review,,0,1,847,335,0.005044,0,0,7
+b4,trec-202233|NCT03236571,2,needs_review,,0,1,761,267,0.004192,0,0,5
+b4,trec-202210|NCT01662947,2,likely_eligible,,0,1,557,93,0.002044,0,0,2
+b4,trec-202246|NCT04518410,2,not_eligible,shortness of breath or difficulty breathing at rest or with activity,0,1,1723,958,0.013026,0,0,24
+b4,trec-202249|NCT00005571,2,needs_review,,0,1,1187,508,0.007454,0,0,12
+b4,trec-202218|NCT01244230,2,needs_review,,0,1,712,283,0.004254,0,0,5
+b4,trec-20225|NCT01614717,2,needs_review,,0,1,1390,696,0.00974,0,0,15
+b4,trec-20229|NCT04480216,2,not_eligible,Candy cane syndrome;,0,1,1014,580,0.007828,0,0,14
+b4,trec-202223|NCT02641912,2,needs_review,,0,1,1746,867,0.012162,0,0,22
+b4,trec-202237|NCT03343470,2,needs_review,,0,1,810,379,0.00541,0,0,8
+b4,trec-202245|NCT00954382,2,needs_review,,0,1,531,118,0.002242,0,0,2
+b4,trec-20226|NCT04806373,2,needs_review,,0,1,805,383,0.00544,0,0,9
+b4,trec-202247|NCT00041977,2,needs_review,,0,1,1323,728,0.009926,0,0,18
+b4,trec-202221|NCT03020797,2,needs_review,,0,1,1190,739,0.00977,0,0,19
+b4,trec-202227|NCT02147249,2,needs_review,,0,1,605,171,0.00292,0,0,3
+b4,trec-202217|NCT00013377,2,likely_eligible,,0,1,543,67,0.001756,0,0,1
+b4,trec-202212|NCT04760548,2,needs_review,,0,1,712,120,0.002624,0,0,2
+b4,trec-20221|NCT00204269,2,not_eligible,hypergonadotropic hypogonadism,0,1,748,724,0.008736,0,0,7
+b4,trec-20223|NCT00440986,2,not_eligible,Not obese (BMI <30),0,1,692,706,0.008444,0,0,5
+b4,trec-202228|NCT00904709,2,needs_review,,0,1,748,363,0.005126,0,0,8
+b4,trec-202242|NCT03812913,2,not_eligible,girls with diagnosed isolated growth hormone deficiency,0,1,927,592,0.007774,0,0,14
+b4,trec-202231|NCT03173378,2,not_eligible,No narcolepsy,0,1,775,413,0.00568,0,0,9
+b4,trec-202241|NCT03658889,2,not_eligible,Unable to consent,0,1,774,279,0.004338,0,0,6
+b4,trec-20222|NCT02700789,2,not_eligible,Final diagnosis not known,0,1,841,279,0.004472,0,0,5
+b4,trec-202236|NCT00105742,2,likely_eligible,,0,1,608,129,0.002506,0,0,2
+b4,trec-202213|NCT01407432,2,needs_review,,0,1,1036,563,0.007702,0,0,14
+b4,trec-20227|NCT00001466,2,not_eligible,Phacomatoses;,0,1,693,321,0.004596,0,0,6
+b4,trec-202232|NCT02307994,2,needs_review,,0,1,1113,511,0.007336,0,0,11
+b4,trec-20228|NCT00630838,2,likely_eligible,,0,1,742,130,0.002784,0,0,2
+b4,trec-202216|NCT04388566,2,needs_review,,0,1,695,224,0.00363,0,0,4
+b4,trec-202225|NCT04320407,2,needs_review,,0,1,1063,505,0.007176,0,0,13
+b4,trec-202224|NCT00001153,2,needs_review,,0,1,692,220,0.003584,0,0,4
+b4,trec-202214|NCT03506919,2,likely_eligible,,0,1,663,126,0.002586,0,0,2
+b4,trec-202219|NCT00102570,2,not_eligible,Must be biological Parent,0,1,802,274,0.004344,0,0,6
+b4,trec-202244|NCT03436914,2,needs_review,,0,1,774,329,0.004838,0,0,7
+b4,trec-202229|NCT02806167,2,needs_review,,0,1,957,549,0.007404,0,0,14
+b4,trec-202239|NCT00232466,2,needs_review,,0,1,958,554,0.007456,0,0,13
+b4,trec-202250|NCT03657745,2,needs_review,,0,1,710,229,0.00371,0,0,4
+b4,trec-202215|NCT02078076,2,needs_review,,0,1,616,203,0.003262,0,0,4
+b4,trec-202211|NCT04393584,2,needs_review,,0,1,1466,943,0.012362,0,0,24
+b4,trec-20224|NCT02825238,2,not_eligible,"Control group: 1) age 35-70 years, 2) no known diagnosis by a physician of knee osteoarthritis, 3) pain free in the lower extremities at the time of enrollment into the study and for 1 week prior to enrollment.",0,1,1193,771,0.010096,0,0,4
+b4,trec-202211|NCT04295473,2,needs_review,,0,1,719,335,0.004788,0,0,7
+b4,trec-202211|NCT04327050,2,needs_review,,0,1,629,199,0.003248,0,0,4
+b4,trec-202235|NCT04690491,2,needs_review,,0,1,882,581,0.007574,0,0,12
+b4,trec-202235|NCT00155870,2,likely_eligible,,0,1,629,126,0.002518,0,0,2
+b4,trec-202223|NCT02503163,2,needs_review,,0,1,706,222,0.003632,0,0,4
+b4,trec-202250|NCT03472183,2,not_eligible,patients with Parkinson Disease according to the United Kingdom Parkinson's Disease Society Brain Bank (UKPDSBB) criteria,0,1,1320,725,0.00989,0,0,17
+b4,trec-20224|NCT02146105,2,needs_review,,0,1,1023,821,0.010256,0,0,20
+b4,trec-202223|NCT00542763,2,needs_review,,0,1,1124,573,0.007978,0,0,13
+b4,trec-202211|NCT02426034,2,not_eligible,Failure of prior therapy (during or after treatment) in patients who have received at least two prior chemotherapy regimens;,0,1,1548,696,0.010056,0,0,17
+b4,trec-202244|NCT04120025,2,likely_eligible,,0,1,592,62,0.001804,0,0,1
+b4,trec-202248|NCT00243659,2,needs_review,,0,1,689,177,0.003148,0,0,3
+b4,trec-202220|NCT02781870,2,needs_review,,0,1,763,480,0.006326,0,0,11
+b4,trec-202235|NCT04756739,2,needs_review,,0,1,986,488,0.006852,0,0,12
+b4,trec-202239|NCT00511693,2,needs_review,,0,1,886,237,0.004142,0,0,4
+b4,trec-20226|NCT00313066,2,likely_eligible,,0,1,617,296,0.004194,0,0,2
+b4,trec-202246|NCT04363593,2,not_eligible,No suggestive clinical picture associated with RT-PCR SARS-CoV-2 (-) or Evocative clinical picture with RT-PCR SARS-CoV-2 (-) and negative chest CT scan,0,1,985,390,0.00587,0,0,10
+b4,trec-20224|NCT04506411,2,needs_review,,0,1,1577,829,0.011444,0,0,19
+b4,trec-20224|NCT03164070,2,needs_review,,0,1,795,434,0.00593,0,0,9
+b4,trec-202247|NCT04508205,2,needs_review,,0,1,1447,842,0.011314,0,0,20
+b4,trec-20221|NCT02081300,2,needs_review,,0,1,1191,608,0.008462,0,0,14
+b4,trec-202221|NCT03081338,2,likely_eligible,,0,1,623,124,0.002486,0,0,2
+b4,trec-20224|NCT03083548,2,needs_review,,0,1,1360,597,0.00869,0,0,13
+b4,trec-202230|NCT01899508,2,needs_review,,0,1,681,201,0.003372,0,0,4
+b4,trec-202249|NCT01570023,2,needs_review,,0,1,997,528,0.007274,0,0,11
+b4,trec-202249|NCT00112385,2,needs_review,,0,1,2157,1017,0.014484,0,0,23
+b4,trec-20224|NCT00414557,2,needs_review,,0,1,926,566,0.007512,0,0,12
+b4,trec-202250|NCT04804618,2,needs_review,,0,1,833,279,0.004456,0,0,6
+b4,trec-202242|NCT01813630,2,needs_review,,0,1,769,336,0.004898,0,0,8
+b4,trec-202246|NCT04591613,2,not_eligible,"AND persistence of at least one symptom present in the first 3 weeks of a COVID-19, more than 8 weeks away from the first symptoms of COVID-19. OR late onset of at least one new symptom a minimum of 3 weeks and a maximum of 6 months after the first symptoms of a CoV-2 SARS infection.",0,1,981,486,0.006822,0,0,11
+b4,trec-202250|NCT04132193,2,likely_eligible,,0,1,631,118,0.002442,0,0,2
+b4,trec-20226|NCT00469196,2,needs_review,,0,1,701,261,0.004012,0,0,5
+b4,trec-202246|NCT03154515,2,not_eligible,Interval between onset of symptoms and enrollment to the study not more than 48 hours,0,1,999,506,0.007058,0,0,11
+b4,trec-202211|NCT04219332,2,needs_review,,0,1,1222,687,0.009314,0,0,19
+b4,trec-202247|NCT02761174,2,not_eligible,"Telangiectasias may be observed in connection with rosacea, but rosacea must not demonstrate clinical active inflammation or acne",0,1,1359,987,0.012588,0,0,24
+b4,trec-202220|NCT01622322,2,needs_review,,0,1,744,445,0.005938,0,0,9
+b4,trec-202215|NCT02516085,2,needs_review,,0,1,726,262,0.004072,0,0,6
+b4,trec-202240|NCT01391052,2,needs_review,,0,1,947,494,0.006834,0,0,13
+b4,trec-202215|NCT03963453,2,needs_review,,0,1,666,256,0.003892,0,0,6
+b4,trec-202233|NCT04709965,2,not_eligible,Biochemically or genetically confirmed diagnosis of inborn disorder of metabolism where no well described dysmorphic facial features are known to be associated with disorder,0,1,785,231,0.00388,0,0,5
+b4,trec-202211|NCT03117283,2,needs_review,,0,1,808,449,0.006106,0,0,9
+b4,trec-20224|NCT02010918,2,needs_review,,0,1,1224,653,0.008978,0,0,15
+b4,trec-202248|NCT03499522,2,needs_review,,0,1,778,259,0.004146,0,0,7
+b4,trec-202211|NCT02372747,2,needs_review,,0,1,729,373,0.005188,0,0,8
+b4,trec-202211|NCT01913223,2,not_eligible,"in the esophagus: squamous cell carcinoma (well differentiated G1) or high grade dysplasia or neoplasia on barrett esophagus with high grade dysplasia or adenocarcinoma confirmed by two different pathologists, with only superficial tissue (mucosal invasion (T1m) and no lymph nodes on EUS endoscopy radial and mini probe), larger than 15 mm of diameter, with an extension of less than 10 cm high and less than two thirds of the esophageal circumference",0,1,1231,590,0.008362,0,0,14
+b4,trec-202248|NCT04647227,1,not_eligible,Have an elective surgical procedure planned during the duration of their participation in the study*,0,1,1246,609,0.008582,0,0,15
+b4,trec-202230|NCT04732793,1,needs_review,,0,1,966,434,0.006272,0,0,9
+b4,trec-202241|NCT03026504,1,not_eligible,Subjects demonstrating symptoms of visual loss (transient or permanent blindness) or diplopia attributable to GCA.,0,1,2387,954,0.014314,0,0,23
+b4,trec-20223|NCT00224081,1,not_eligible,Chronic hemodialysis,0,1,740,344,0.00492,0,0,7
+b4,trec-202214|NCT00958438,1,not_eligible,Acute gout flare within 2 weeks of the screening visit or during screening;,0,1,949,468,0.006578,0,0,10
+b4,trec-202234|NCT03718637,1,likely_eligible,,0,1,685,129,0.00266,0,0,2
+b4,trec-202225|NCT02307916,1,not_eligible,Active otitis media or chronic otorrhea from the middle ear,0,1,1114,663,0.008858,0,0,14
+b4,trec-20221|NCT00512707,1,not_eligible,"Men, 40-70 years of age, in a stable relationship, with mild to moderate erectile dysfunction for at least 6 months; defined as an IIEF-EF domain score between 11 and 25 (mild to moderate ED)",0,1,1317,689,0.009524,0,0,16
+b4,trec-202215|NCT01982695,1,needs_review,,0,1,838,401,0.005686,0,0,9
+b4,trec-202245|NCT03544840,1,not_eligible,Between the age of 6 to 24 months. This captures the full range of the outcome measure being investigated.,0,1,669,262,0.003958,0,0,5
+b4,trec-202235|NCT01717794,1,not_eligible,Age ≤ 75 years,0,1,796,1162,0.013212,0,0,10
+b4,trec-202210|NCT02445118,1,not_eligible,"Between 35 and 75 years of age,",0,1,936,459,0.006462,0,0,11
+b4,trec-20229|NCT01249300,1,likely_eligible,,0,1,837,125,0.002924,0,0,2
+b4,trec-202223|NCT02705937,1,not_eligible,Patients seen in the psychiatry department requiring the prescription of psychotropic drugs (antidepressants anxiolytics) for over 6 weeks,0,1,1037,644,0.008514,0,0,16
+b4,trec-202216|NCT03528070,1,needs_review,,0,1,752,165,0.003154,0,0,2
+b4,trec-202250|NCT02814045,1,needs_review,,0,1,1422,673,0.009574,0,0,15
+b4,trec-20222|NCT02932761,1,not_eligible,Clearly diagnosed with CSD.,0,1,1256,897,0.011482,0,0,21
+b4,trec-202237|NCT02180217,1,not_eligible,Hypertensive patients with uncontrolled blood pressure.,0,1,1621,866,0.011902,0,0,20
+b4,trec-202246|NCT02283203,1,not_eligible,Fever onset less than 24 hours,0,1,1056,668,0.008792,0,0,18
+b4,trec-20228|NCT01566409,1,not_eligible,Children between 2 and 16 years and referral to our out patient clinic with either constipation or fecal incontinence.,0,1,1003,299,0.004996,0,0,6
+b4,trec-202220|NCT04541316,1,not_eligible,Patients who underwent inguinal hernia repair with the 3D dynamic responsive device named ProFlor,0,1,713,224,0.003666,0,0,4
+b4,trec-20224|NCT02800759,1,not_eligible,current medication use related to arthritis;,0,1,1033,616,0.008226,0,0,13
+b4,trec-202222|NCT03140813,1,not_eligible,≥ Age ≥18 years. Males and Females included in study.,0,1,2225,703,0.01148,0,0,17
+b4,trec-202243|NCT03944278,1,needs_review,,0,1,1625,843,0.01168,0,0,22
+b4,trec-20226|NCT00720954,1,not_eligible,Patients who went under pleural biopsy before,0,1,787,432,0.005894,0,0,10
+b4,trec-20227|NCT02311322,1,not_eligible,Tall stature (height greater than + 2 SDS) or,0,1,1319,568,0.008318,0,0,14
+b4,trec-202238|NCT02111369,1,not_eligible,Diagnosis of essential voice tremor,0,1,779,264,0.004198,0,0,6
+b4,trec-202239|NCT01825785,1,not_eligible,Healthy males and females between 45 to 80 years of age,0,1,960,395,0.00587,0,0,8
+b4,trec-202244|NCT04711655,1,not_eligible,Patients with sliding hiatal hernia> 2 cm.,0,1,1153,692,0.009226,0,0,18
+b4,trec-202221|NCT00390104,1,not_eligible,having a clinical and/or pathological diagnosis of a muscular dystrophy,0,1,816,370,0.005332,0,0,8
+b4,trec-202224|NCT03287648,1,needs_review,,0,1,773,421,0.005756,0,0,9
+b4,trec-202232|NCT03181243,1,needs_review,,0,1,817,321,0.004844,0,0,7
+b4,trec-202231|NCT04702152,1,not_eligible,Participants with a history of neurological disorders or of sleep disorders will be excluded.,0,1,622,161,0.002854,0,0,2
+b4,trec-202242|NCT00406926,1,not_eligible,Karyotype-proven Turner syndrome that included a documented abnormality of the short arm of an X chromosome.,0,1,1044,404,0.006128,0,0,9
+b4,trec-202240|NCT02932618,1,not_eligible,Age 0 to <18 years at the time of Screening.,0,1,2048,890,0.012996,0,0,23
+b4,trec-202233|NCT03059043,1,not_eligible,Evidence of connective tissue disease or other systemic diseases that may confound the results of the study;,0,1,947,499,0.006884,0,0,12
+b4,trec-202226|NCT02282150,1,not_eligible,Diagnosed with adrenal insufficiency due to hypopituitarism,0,1,952,544,0.007344,0,0,12
+b4,trec-202218|NCT03676933,1,not_eligible,Female and male infants aged 3-12 months.,0,1,1619,755,0.010788,0,0,19
+b4,trec-20225|NCT04533425,1,not_eligible,Adult patients 40 years of age or older who present to the Emergency Department with syncope or presyncope.,0,1,1152,283,0.005134,0,0,6
+b4,trec-202228|NCT00113568,1,not_eligible,History or presence of clinically significant disease or abnormalities that might confound the study,0,1,701,276,0.004162,0,0,5
+b4,trec-202229|NCT04728685,1,needs_review,,0,1,980,417,0.00613,0,0,8
+b4,trec-202213|NCT04704141,1,needs_review,,0,1,674,256,0.003908,0,0,5
+b4,trec-202217|NCT03759483,1,needs_review,,0,1,617,184,0.003074,0,0,4
+b4,trec-202211|NCT03250091,1,needs_review,,0,1,573,608,0.007226,0,0,2
+b4,trec-202247|NCT01125930,1,not_eligible,Clinical diagnosis of mild to moderate erythematotelangiectatic facial rosacea based on physician evaluation.,0,1,1059,681,0.008928,0,0,16
+b4,trec-202212|NCT01413698,1,not_eligible,Concurrent additional major illness.,0,1,882,417,0.005934,0,0,9
+b4,trec-202236|NCT01442623,1,not_eligible,"Fluctuating Symptoms (Meniere's disease, migrainous vertigo) or active BPPV.",0,1,960,495,0.00687,0,0,10
+b4,trec-20223|NCT01158794,1,not_eligible,"History of ≥ 12 lifetime erythrocyte transfusions who have not yet initiated treatment to unload iron (iron chelation or therapeutic phlebotomy), or",0,1,801,205,0.003652,0,0,4
+b4,trec-202249|NCT03981744,1,not_eligible,Has PM or DM which is considered active despite receiving at least 1 standard-of-care treatment by the investigator,0,1,2181,766,0.012022,0,0,18
+b4,trec-202219|NCT00358761,1,not_eligible,A person who is at least 14 years old.,0,1,1137,331,0.005584,0,0,7
+b4,trec-202230|NCT03174080,1,not_eligible,Patients over the age of 50 years old,0,1,853,411,0.005816,0,0,10
+b4,trec-202227|NCT03201042,1,not_eligible,"Documented new onset of Lyme disease symptoms without a typical EM rash or with no rash. If a rash is present, photographic evidence must be provided.",0,1,1457,940,0.012314,0,0,24
+b4,trec-202248|NCT02280265,1,not_eligible,Subject has hemophilia A with FVIII≤2 %.,0,1,1166,556,0.007892,0,0,13
+b4,trec-202248|NCT03947567,1,not_eligible,Male patients who are diagnosed with severe (laboratory tested FVIII:C <2%) hemophilia A;,0,1,1191,515,0.007532,0,0,12
+b4,trec-20222|NCT02275546,1,not_eligible,"healthy, non-pregnant, pre-menopausal female who is not using NuvaRing.",0,1,1689,742,0.010798,0,0,17
+b4,trec-202230|NCT00265447,1,not_eligible,"age<50,inability to exercise and ambulate independently, physical limitation secondary to a condition that is not modifiable by exercise (e.g., active cancer), knee replacement (past or scheduled), total hip joint replacement less than 6 months ago, current participation in regular conditioning exercise, participation in another research study,",0,1,864,160,0.003328,0,0,3
+b4,trec-202230|NCT02837900,1,needs_review,,0,1,1537,772,0.010794,0,0,19
+b4,trec-202223|NCT04843345,1,not_eligible,Group 1: Interstitial Lung Disease and Other Parenchymal Lung Diseases,0,1,1259,607,0.008588,0,0,15
+b4,trec-202223|NCT00565669,1,needs_review,,0,1,1201,699,0.009392,0,0,18
+b4,trec-202214|NCT01145274,1,not_eligible,the patient show gout attack on taking allopurinol,0,1,1267,664,0.009174,0,0,17
+b4,trec-202234|NCT01476605,1,not_eligible,age 18-65 years,0,1,1336,679,0.009462,0,0,15
+b4,trec-202230|NCT00000406,1,not_eligible,Males and females 60 to 100 years of age,0,1,712,307,0.004494,0,0,6
+b4,trec-202248|NCT04456387,1,not_eligible,"Severe hemophilia A. The activity of the coagulation factor VIII (FVIII:C) < 1%, and previously treated with FVIII concentrate (s) for a minimum of 150 exposure days (EDs) prior to study entry.",0,1,1642,900,0.012284,0,0,22
+b4,trec-202246|NCT04574765,1,not_eligible,Asymptomatic as per daily screening.,0,1,872,476,0.006504,0,0,12
+b4,trec-202214|NCT02344862,1,not_eligible,Gouty arthritis within two weeks before start of study treatment,0,1,957,472,0.006634,0,0,11
+b4,trec-202241|NCT04010097,1,not_eligible,Patients free from GCA,0,1,934,489,0.006758,0,0,10
+b4,trec-202248|NCT03947320,1,not_eligible,Aged <12 years ;,0,1,1603,755,0.010756,0,0,19
+b4,trec-202234|NCT01746420,1,not_eligible,Subject is 21-80 years of age and considered to be skeletally mature,0,1,1279,897,0.011528,0,0,21
+b4,trec-202222|NCT03816540,1,not_eligible,"Males and females between the ages of 50-90 with a molecular documentation of a fragile X premutation, diagnosed with FXTAS.",0,1,1199,432,0.006718,0,0,10
+b4,trec-20222|NCT03077555,1,needs_review,,0,1,743,355,0.005036,0,0,7
+b4,trec-202246|NCT04621461,1,not_eligible,Age 60 years and older,0,1,1013,625,0.008276,0,0,16
+b4,trec-20224|NCT03637595,1,needs_review,,0,1,1033,597,0.008036,0,0,14
+b4,trec-202244|NCT01453985,1,not_eligible,"any distinct hiatal hernia detectable by gastroscopy or barium radiography, dysphagia, esophageal strictures, poor physical status (American Society of Anesthesiologists (ASA) scores III and IV) and pregnancy.",0,1,812,138,0.003004,0,0,2
+b4,trec-202248|NCT04567511,1,not_eligible,Diagnosis of mild congenital hemophilia A (baseline FVIII level of >5% to 30%) without a current FVIII inhibitor or a history of FVIII inhibitor,0,1,1839,843,0.012108,0,0,22
+b4,trec-202230|NCT03562429,1,not_eligible,age between 50,0,1,829,1194,0.013598,0,0,9
+b4,trec-20224|NCT04796129,1,not_eligible,"Having any systemic disease like the diabetes mellitus, hypertension, coronary after disease",0,1,772,267,0.004214,0,0,6
+b4,trec-20221|NCT00351819,1,not_eligible,Non-cancer chronic pain,0,1,1118,833,0.010566,0,0,22
+b4,trec-202246|NCT04426006,1,not_eligible,Report of known active SARS-CoV-2 infection within 10 days prior to the date of signing the consent. Known active SARS-CoV-2 infection is defined as a positive result on a diagnostic RT-PCR test.,0,1,962,359,0.005514,0,0,9
+b4,trec-202235|NCT01932723,1,needs_review,,0,1,817,273,0.004364,0,0,6
+b4,trec-20228|NCT00153114,1,not_eligible,Male or female outpatients between the ages of 4 to 16 years.,0,1,1274,858,0.011128,0,0,20
+b4,trec-202248|NCT01589848,1,not_eligible,Must be referred women who sign the informed consent form.,0,1,866,412,0.005852,0,0,10
+b4,trec-202225|NCT01959152,1,not_eligible,"Up to a moderate sensorineural hearing loss in the low-to-mid frequencies (pure tone average ≤ 65 dB HL for 125, 250, 500, and 1000 Hz) and a severe-to-profound sensorineural hearing loss in the high frequencies (pure tone average ≥ 70 dB HL for 2,000, 4,000, and 8,000 Hz) in the ear to be implanted",0,1,1153,527,0.007576,0,0,12
+b4,trec-202248|NCT02502149,1,not_eligible,"Have severe hemophilia A, defined as <1 IU/dL (<1%) endogenous FVIII as determined by one-stage clotting assay from the central laboratory at Screening.",0,1,1197,443,0.006824,0,0,10
+b4,trec-202244|NCT00641602,1,needs_review,,0,1,758,263,0.004146,0,0,5
+b4,trec-202244|NCT00236197,1,not_eligible,"Evidence of any medical condition that may interfere with the conduct of the study, the interpretation of study results, or the health of the patient during the study.",0,1,989,413,0.006108,0,0,8
+b4,trec-20221|NCT01893281,1,not_eligible,"Male participants with a diagnosis of hypogonadism and documented biochemical failure (total testosterone <300 ng/dL) when treated with the highest dose of a topical testosterone gel tolerated by the participant. Documentation of biochemical failure includes: the name and dose of the topical testosterone gel, a lab report showing a total testosterone level <300 ng/dL while on therapy, or a written chart report stating that there was a clear lack of efficacy, including the participant's serum total testosterone level at the time of failure",0,1,1634,710,0.010368,0,0,17
+b4,trec-202248|NCT02279199,1,not_eligible,Acute bleed or injury in the last two weeks that prevents activity,0,1,677,247,0.003824,0,0,5
+b4,trec-202239|NCT02803190,1,needs_review,,0,1,890,380,0.00558,0,0,8
+b4,trec-202248|NCT02225483,1,needs_review,,0,1,705,276,0.00417,0,0,6
+b4,trec-202248|NCT00914459,1,not_eligible,Male subjects less than 12 years of age with a documented history of severe hemophilia A (FVIII:C less than 1%).,0,1,1269,550,0.008038,0,0,13
+b4,trec-202244|NCT02320968,1,not_eligible,Hiatal hernia > 4 cm,0,1,1121,649,0.008732,0,0,16
+b4,trec-202210|NCT04716309,1,not_eligible,"distal radius fractures of AO- A2, A3 and C1 which should be operated on in accordance with Norwegian guidelines",0,1,841,571,0.007392,0,0,15
+b4,trec-202215|NCT02760264,1,not_eligible,Subject is ≥ 4 years and < 7 years of age at time of enrollment in the study;,0,1,1965,840,0.01233,0,0,21
+b4,trec-202244|NCT01241149,1,needs_review,,0,1,1027,1318,0.015234,0,0,13
+b4,trec-202220|NCT01429480,1,not_eligible,Patients undergoing elective primary unilateral open tension-free mesh inguinal hernia repair,0,1,782,521,0.006774,0,0,12
+b4,trec-202248|NCT01105546,1,needs_review,,0,1,1155,649,0.0088,0,0,16
+b4,trec-202248|NCT02306694,1,needs_review,,0,1,777,317,0.004724,0,0,7
+b4,trec-20222|NCT00305227,1,not_eligible,current symptomatic uncomplicated cystitis,0,1,1494,989,0.012878,0,0,24
+b4,trec-202236|NCT04709146,0,needs_review,,0,1,744,215,0.003638,0,0,3
+b4,trec-202237|NCT02663609,1,not_eligible,Diagnosed with ACTH independent endogenous Cushing's Syndrome,0,1,773,561,0.007156,0,0,5
+b4,trec-20228|NCT03980327,0,not_eligible,have a diagnosis of short bowel syndrome (<25% of their expected small bowel length based on age or > 6 weeks of parenteral nutrition after small bowel resection,0,1,790,286,0.00444,0,0,6
+b4,trec-20222|NCT04758871,1,not_eligible,"Have undergone COS as part of an ART treatment and have had an unsuccessful fresh embryo transfer in that cycle, OR, have undergone freeze all strategy",0,1,1386,841,0.011182,0,0,19
+b4,trec-202224|NCT01917110,0,not_eligible,Be between 8 and 12 years of age inclusive at the baseline examination.,0,1,1587,906,0.012234,0,0,24
+b4,trec-202216|NCT00262132,0,needs_review,,0,1,1223,615,0.008596,0,0,15
+b4,trec-20221|NCT00001181,0,not_eligible,Patients are girls aged 1-8 years (on entry to the study) with gonadotropin-independent precocious puberty. All ethnic groups are included.,0,1,679,116,0.002518,0,0,2
+b4,trec-202225|NCT02667301,0,not_eligible,"All of the subjects had an examination of the tympanic membrane, middle ear, nasal cavity and nasopharynx.",0,1,883,267,0.004436,0,0,4
+b4,trec-202228|NCT04584580,0,not_eligible,All adult (>18 years) patients from both sexes with COVID-19 pneumonia with positive nucleic acid test for severe acute respiratory syndrome Coronavirus (SARS-CoV-2) hospitalized either in the ward or intensive care unit,0,1,1277,628,0.008834,0,0,13
+b4,trec-202212|NCT01687647,0,needs_review,,0,1,874,309,0.004838,0,0,6
+b4,trec-202227|NCT04822909,0,not_eligible,"Chronic and recurrent ENL cases of leprosy regardless of age, sex and treatment status with MDT",0,1,843,446,0.006146,0,0,10
+b4,trec-202235|NCT02372123,0,not_eligible,"Nulliparous women: aged over 18 years, diagnosis of primary dysmenorrhea according to Primary Dysmenorrhea Consensus Guideline, having regular menstrual cycles, a history of menstrual pain starting in the first few years after menarche and menstrual pain rated higher than 40 mm on a visual analog scale considering the last six months",0,1,944,510,0.006988,0,0,12
+b4,trec-202219|NCT01202487,0,not_eligible,with a laceration that is less than 3 cm in length (the upper limit recommended for tissue adhesive repair by the manufacturer).,0,1,977,413,0.006084,0,0,10
+b4,trec-202210|NCT00881595,0,not_eligible,Patients must have histologic and radiographic proof of localized high-risk soft tissue sarcoma (STS) required prior to registration.,0,1,1609,868,0.011898,0,0,22
+b4,trec-20229|NCT03759756,0,not_eligible,high risk patients for esophageal cancer aged 18 years or older;,0,1,672,194,0.003284,0,0,3
+b4,trec-202217|NCT04693702,0,not_eligible,Patient has diagnosed retinal disorder that causes central vision loss in one or both eyes,0,1,878,388,0.005636,0,0,7
+b4,trec-202231|NCT01461473,0,not_eligible,A diagnosis of obstructive sleep apnea based upon medical history and apnea- hypopnea index > = 10.0 or oxygen desaturation index (ODI; ≥4%) ≥ 10.0 on Diagnostic Polysomnogram.,0,1,1764,733,0.010858,0,0,17
+b4,trec-202245|NCT03982511,0,not_eligible,Significant child or parent developmental delay,0,1,717,401,0.005444,0,0,9
+b4,trec-202240|NCT02264730,0,needs_review,,0,1,755,113,0.00264,0,0,2
+b4,trec-20225|NCT04768608,0,not_eligible,"CRPC patients:Serum testosterone reached castration level (<50ng/dl or<1.7nmol/L) and: prostate specific antigen (PSA) increased more than 50% at intervals of one week or three consecutive times, with PSA>2 ng/ml; or imaging scans revealed two or more new lesions or enlargement of soft tissue lesions that met the criteria for evaluating solid tumor response.",0,1,1827,839,0.012044,0,0,21
+b4,trec-202233|NCT00348218,0,not_eligible,The subject's age is between 7 to 9 years.,0,1,1314,752,0.010148,0,0,17
+b4,trec-202221|NCT02103075,0,not_eligible,Clinical diagnosis of Spinocerebellar ataxia,0,1,671,260,0.003942,0,0,5
+b4,trec-202234|NCT02266433,0,not_eligible,Patients age 18 years of age or older from all racial/ethnic types,0,1,943,299,0.004876,0,0,6
+b4,trec-202213|NCT01585831,0,not_eligible,Participants must be in early puberty (Tanner stage II-III),0,1,860,365,0.00537,0,0,8
+b4,trec-202249|NCT00001871,0,needs_review,,0,1,753,221,0.003716,0,0,4
+b4,trec-202244|NCT01899183,0,not_eligible,"patients aged > 18 years, affected by chronic cough (> 8 weeks)associated with GERD typical symptoms, negative for pulmonary diseases on chest HRCT scan, on methacholine challenge test and spirometry, undergoing anti-reflux surgery",0,1,816,142,0.003052,0,0,2
+b4,trec-202237|NCT00001180,0,not_eligible,The normal volunteers are obtained through the NIH volunteer program or are NIH employees. Normal volunteers are in excellent health and are receiving no chronic medications.,0,1,717,144,0.002874,0,0,2
+b4,trec-202247|NCT02322866,0,not_eligible,noninflammatory lesions (open and closed comedones),0,1,1372,920,0.011944,0,0,23
+b4,trec-20223|NCT01522794,0,not_eligible,"Healthy as determined by medical history, physical examination, vital signs, 12 lead electrocardiogram, and clinical laboratory parameters",0,1,1229,659,0.009048,0,0,15
+b4,trec-20227|NCT04513171,0,not_eligible,"Diagnosis of GHD confirmed by two different GH stimulation tests, defined as a peak of GH level of <10.0 ng/ml, determined with a validated assay. Bone age (BA) at least 2 years less than the chronological age. Growth velocity less than 5.0 cm/year. Impaired HT defined as at least 2.0 standard deviations (SD) below of the mean height for chronological age and sex (HT SDS<-2.0).",0,1,1506,687,0.009882,0,0,17
+b4,trec-202242|NCT00522353,0,needs_review,,0,1,798,497,0.006566,0,0,12
+b4,trec-202229|NCT01089491,0,not_eligible,Scheduled for epiduroscopy assisted epidural neurolysis,0,1,779,280,0.004358,0,0,6
+b4,trec-202226|NCT04682340,0,not_eligible,"Control group: thyroid autoantibody negative, normal thyroid function",0,1,973,513,0.007076,0,0,10
+b4,trec-202232|NCT02872532,0,not_eligible,Be male 0-17 years of age.,0,1,1495,536,0.00835,0,0,12
+b4,trec-202223|NCT01105221,0,needs_review,,0,1,1050,580,0.0079,0,0,14
+b4,trec-20226|NCT03272997,0,not_eligible,Thoracic malignancies,0,1,700,342,0.00482,0,0,7
+b4,trec-202250|NCT02579252,0,needs_review,,0,1,1503,920,0.012206,0,0,24
+b4,trec-202239|NCT01374412,0,needs_review,,0,1,641,125,0.002532,0,0,2
+b4,trec-20222|NCT03385551,0,not_eligible,Postmenopausal women aged 45 years or older. Women will be considered postmenopausal with more than 12 months since last menstrual period,0,1,1419,746,0.010298,0,0,16
+b4,trec-202214|NCT02083510,0,not_eligible,Acute new-onset pericarditis or recurrent pericarditis (≥2 following criteria),0,1,1265,858,0.01111,0,0,22
+b4,trec-202243|NCT01078467,0,not_eligible,Healthy male volunteers age 18 to 40.,0,1,940,558,0.00746,0,0,14
+b4,trec-202220|NCT04839848,0,not_eligible,"All Lichtenstein and similar open mesh repairs that have been registered in the SHR from September 1, 2012, until December 31, 2018.",0,1,679,254,0.003898,0,0,5
+b4,trec-202215|NCT04387864,0,not_eligible,muscle strength of >3/5 according to the manual muscle strength evaluation on the healthy lower extremity,0,1,745,421,0.0057,0,0,9
+b4,trec-202211|NCT00579410,0,not_eligible,Patients with history of esophageal or gastric cancer.,0,1,784,1124,0.012808,0,0,9
+b4,trec-202222|NCT04845776,0,not_eligible,"A major single-gene disorder such as Fragile X, Down's Syndrome.",0,1,1516,653,0.009562,0,0,17
+b4,trec-202246|NCT00378846,0,needs_review,,0,1,724,445,0.005898,0,0,9
+b4,trec-202230|NCT04290442,0,not_eligible,Chronic pain: pain for more than 3 months.,0,1,945,539,0.00728,0,0,12
+b4,trec-20224|NCT04303026,0,needs_review,,0,1,1301,669,0.009292,0,0,16
+b4,trec-202241|NCT00870922,0,needs_review,,0,1,920,609,0.00793,0,0,14
+b4,trec-202218|NCT03443765,0,not_eligible,Patients with Pityriasis alba,0,1,785,1116,0.01273,0,0,10
+b4,trec-202248|NCT02953249,0,not_eligible,Individuals with type 1 diabetes mellitus for study group,0,1,611,402,0.005242,0,0,3
+b4,trec-202238|NCT04067622,0,not_eligible,Requiring ICU care,0,1,1113,561,0.007836,0,0,15
+b4,trec-202224|NCT02466932,0,not_eligible,no history of any systemic or ocular diseases;,0,1,966,684,0.008772,0,0,18
+b4,trec-20228|NCT01952080,0,not_eligible,"Current history of SBS as a result of major intestinal resection, (eg, due to necrotizing enterocolitis, midgut volvulus, intestinal atresia, or gastroschisis) for at least 12 months prior to screening",0,1,978,362,0.005576,0,0,7
+b4,trec-202225|NCT04601909,0,not_eligible,Adult aged 66-85 years inclusive.,0,1,1562,744,0.010564,0,0,17
+b4,trec-20221|NCT00797433,0,not_eligible,Admission diagnosis of acute respiratory failure requiring endotracheal intubation and mechanical ventilation for > 24 hours,0,1,1004,459,0.006598,0,0,10
+b4,trec-202236|NCT03850353,0,not_eligible,Group 1: subjects diagnosed with OSAS based sleep study,0,1,943,506,0.006946,0,0,11
+b4,trec-202235|NCT00204074,0,needs_review,,0,1,828,447,0.006126,0,0,12
+b4,trec-20229|NCT00451841,0,not_eligible,Dysphagia,0,1,829,416,0.005818,0,0,10
+b4,trec-202210|NCT03168646,0,not_eligible,obvious ulnar abutment syndrome with ulnar side wrist pain,0,1,626,214,0.003392,0,0,4
+b4,trec-202227|NCT00000938,0,not_eligible,"Have had one or more of the following symptoms and conditions that have persisted for at least 6 months (but less than 12 years) and are not attributable to another cause or condition: a) widespread musculoskeletal pain and fatigue that began coincident with or within 6 months following initial infection with B. burgdorferi. b) certain neurologic symptoms including memory impairment and nerve pain, beginning within 6 months following initial infection with B. burgdorferi.",0,1,1342,757,0.010254,0,0,18
+b4,trec-20225|NCT00871611,0,needs_review,,0,1,642,149,0.002774,0,0,3
+b4,trec-202233|NCT01760668,0,not_eligible,Turner syndrome (TS).,0,1,813,508,0.006706,0,0,12
+b4,trec-202210|NCT02067624,0,needs_review,,0,1,710,407,0.00549,0,0,8
+b4,trec-202210|NCT00628537,0,not_eligible,Diagnosis of hemiplegic stroke 6 months to 20 years prior to enrollment in this study;,0,1,1277,725,0.009804,0,0,18
+b4,trec-202231|NCT02484846,0,not_eligible,"Diagnosed as having severe sleep apnea syndrome, narcolepsy or chronic insomnia",0,1,1019,535,0.007388,0,0,14
+b4,trec-202234|NCT03996928,0,not_eligible,Age between 18 and 65 years old,0,1,836,411,0.005782,0,0,9
+b4,trec-202235|NCT03608215,0,not_eligible,"Organic pelvic disease, psychiatric disorder",0,1,849,526,0.006958,0,0,12
+b4,trec-202213|NCT01082913,0,likely_eligible,,0,1,562,74,0.001864,0,0,1
+b4,trec-202219|NCT02586961,0,not_eligible,Infants aged 6 weeks to 12 months admitted in paediatric emergency,0,1,1227,693,0.009384,0,0,17
+b4,trec-202249|NCT01002781,0,not_eligible,"Patients must have been diagnosed with adult-onset Still's disease according to the criteria of Yamaguchi (at least 5 criteria in total, including at least 2 major criteria), although these criteria do not have to be present at the time of inclusion in the study.",0,1,1438,700,0.009876,0,0,16
+b4,trec-202225|NCT02554422,0,not_eligible,The targeted subject population consists of patients undergoing stapedotomy for otosclerosis and subjects with a normal ossicular chain who are subject to the placement of a cochlear implant to treat hearing loss.,0,1,795,304,0.00463,0,0,6
+b4,trec-202231|NCT00501215,0,needs_review,,0,1,1029,426,0.006318,0,0,10
+b4,trec-202240|NCT02084342,0,not_eligible,idiopathic scoliosis patients undergoing posterior scoliosis correction surgery,0,1,1010,535,0.00737,0,0,12
+b4,trec-202212|NCT04253405,0,not_eligible,Sequential adult patients 18 years of age or older admitted to the hospital with pulmonary fibrosis and acute onset of respiratory failure that meets criteria A and B bellow.,0,1,1250,752,0.01002,0,0,18
+b4,trec-202227|NCT00958139,0,needs_review,,0,1,724,338,0.004828,0,0,7
+b4,trec-202217|NCT00366405,0,needs_review,,0,1,1109,607,0.008288,0,0,14
+b4,trec-202235|NCT03368898,0,needs_review,,0,1,1139,665,0.008928,0,0,16
+b4,trec-20229|NCT01703780,0,not_eligible,"Resistant hypertension,ascertained according to AHA criteria: blood pressure remaining above goal (< 140/90 mm Hg for the general population and < 130/80 mm Hg for patients with diabetes or renal disease) despite using optimal doses of 3 antihypertensive agents of different classes(including a diuretic) for half to one year.",0,1,1075,498,0.00713,0,0,11
+b4,trec-202225|NCT00377260,0,not_eligible,aged 6 to 23 months,0,1,1552,771,0.010814,0,0,16
+b4,trec-202217|NCT00001166,0,needs_review,,0,1,567,81,0.001944,0,0,1
+b4,trec-202231|NCT00755495,0,not_eligible,"Based on sleep history, the subject has had primary insomnia as defined by the Diagnostic and Statistical Manual of Mental Disorders, 4th Edition Revised (DSM-IV-TR™) for at least 3 months.",0,1,1838,923,0.012906,0,0,23
+b4,trec-20225|NCT04304560,0,not_eligible,Subjects with type-2 diabetes history >=5 years,0,1,1010,667,0.00869,0,0,16
+b4,trec-202227|NCT02389777,0,needs_review,,0,1,779,356,0.005118,0,0,8
+b4,trec-202236|NCT02379819,0,needs_review,,0,1,903,456,0.006366,0,0,10
+b4,trec-20228|NCT04614935,0,not_eligible,Have been potty-trained for stool at some point,0,1,910,449,0.00631,0,0,10
+b4,trec-202236|NCT01867515,0,not_eligible,individuals with hearing thresholds of 20 dB HL or better at all octave frequencies between 250 Hz and 4000 Hz,0,1,871,335,0.005092,0,0,6
+b4,trec-202233|NCT01829191,0,not_eligible,The subject must be between 8 and 12 years of age.,0,1,1571,870,0.011842,0,0,21
+b4,trec-202225|NCT01780025,0,not_eligible,mixed hearing loss,0,1,568,61,0.001746,0,0,1
+b4,trec-202235|NCT03281109,0,not_eligible,"premenopausal women, age 20-35 to years;",0,1,754,346,0.004968,0,0,8
+b4,trec-202237|NCT04599374,0,not_eligible,"secondary cause of obesity such as hypothalamic obesity, Cushing syndrome, and hypophysis dysfunction, etc.,2)pregnancy or location, 3) severe heart, liver and kidney dysfunction",0,1,801,128,0.002882,0,0,2
+b4,trec-202231|NCT01680380,0,needs_review,,0,1,629,170,0.002958,0,0,3
+b4,trec-202247|NCT02404285,0,not_eligible,"In the area to be treated, has no significant facial dermatological conditions other than acne (as determined by the investigator) that would interfere with any study treatment or procedure",0,1,1352,716,0.009864,0,0,17
+b4,trec-202217|NCT04747808,0,not_eligible,Diagnosed with primary open-angle glaucoma or ocular hypertension in both eyes,0,1,805,786,0.00947,0,0,6
+b4,trec-20228|NCT04361656,0,not_eligible,Has a negative urine pregnancy test (hCG) for female of reproductive age.,0,1,1216,623,0.008662,0,0,14
+b4,trec-202213|NCT03167008,0,not_eligible,infertile male patients without any detectable cause with normal clinical examination and abnormal semen parameters.,0,1,670,188,0.00322,0,0,3
+b4,trec-202210|NCT00438672,0,not_eligible,onset of pain within the past 6 months,0,1,713,338,0.004806,0,0,7
+b4,trec-202249|NCT04643470,0,not_eligible,Clinical diagnosis of SLE according to the Systemic Lupus International Collaborating Clinics 2012 criteria.,0,1,835,204,0.00371,0,0,4
+b4,trec-202216|NCT00040248,0,needs_review,,0,1,1628,687,0.010126,0,0,16
+b4,trec-202227|NCT00358761,0,not_eligible,"Acute onset (within 14 days of visit to NIH) of an annular, erythematous, expanding erythema migrans (EM)-like rash that attains a size of at least 5 cm in diameter, when no alternative explanation for the rash can be found, and thought by the study physician to have a high likelihood to be due to STARI (due to exposure history, tick identification).",0,1,1133,341,0.005676,0,0,7
+b4,trec-202210|NCT02219555,0,not_eligible,Does the patient have a clinical symptoms of Carpal Tunnel Syndrome (CTS)?,0,1,1172,798,0.010324,0,0,19
+b4,trec-202228|NCT00355108,0,not_eligible,"Repeated, spontaneous epistaxis in a known Rendu Osler patient who wants global caring, these must be daily epistaxis (> 28 a month) or a total amount of 60 minutes of bleeding a month (50 % Rendu-Osler patients bleed before 20 and 99 % at 50 when penetrance is complete).",0,1,1206,455,0.006962,0,0,10

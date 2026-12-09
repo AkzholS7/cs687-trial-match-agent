@@ -5,10 +5,11 @@ from .retrieval import hybrid_rank
 from .checker import rule_check, tier1 as rule_tier1, tier2 as rule_tier2, fmt_num
 from .knowledge import lab_short
 from . import llm
+from .criteria import clean as clean_criteria
 
 DEFAULTS = {'top_k': 8, 'alpha': 0.6, 'budget': 0.50, 'price_low': 0.0005, 'price_strong': 0.02, 'use_llm': False,
             'strategy': 'cascade', 'use_filter': True, 'strict_llm': False, 'use_rules': True, 'early_stop': True,
-            'verify_rejections': False}
+            'verify_rejections': False, 'clean_criteria': False}
 STRATEGIES = ('cascade', 'low_only', 'strong_only')  # agent; baseline B5 (cheap model on all); baseline B4 (strong model on all)
 
 
@@ -36,12 +37,12 @@ def _row(x, out, tier):
     return {'criterion': x['criterion'], 'exclusion': x['exclusion'], 'result': out['res'], 'evidence': out['ev'], 'tier': tier}
 
 
-def _llm_call(tier, patient, trial_id, items, cost, s, state, f):
+def _llm_call(tier, patient, trial_id, items, cost, s, state, f, mode='check'):
     """One batched model call for several criteria; falls back to the rule-based checker if the model fails."""
     if state.get('llm_down'):
         raise llm.LLMError(state['llm_down'])
     try:
-        res, info = llm.batch_check(tier, patient, trial_id, items, state['provider'])
+        res, info = llm.batch_check(tier, patient, trial_id, items, state['provider'], mode=mode)
     except llm.LLMError as e:
         if s['strict_llm']:
             raise
@@ -62,10 +63,10 @@ def _check_trial_llm(t, crits, f, patient, s, cost, state):
     order = sorted(range(len(crits)), key=lambda i: 0 if (strategy == 'cascade' and use_rules and crits[i]['rule']) else 1)
     rows, stopped, notes = {}, None, []
 
-    def run_tier(tier, idx, label):
+    def run_tier(tier, idx, label, mode='check'):
         items = [crits[i] for i in idx]
         try:
-            outs = _llm_call(tier, patient, t['id'], items, cost, s, state, f)
+            outs = _llm_call(tier, patient, t['id'], items, cost, s, state, f, mode)
         except llm.LLMError:
             if s['strict_llm']:
                 raise
@@ -91,15 +92,28 @@ def _check_trial_llm(t, crits, f, patient, s, cost, state):
         if (not stopped or not early) and rest:
             run_tier('low', rest, 'low-cost')             # 2) one low-cost call for the remaining criteria
             bad = [i for i in rest if fails(rows[i])]
+            verified = set()
             if bad and not stopped and s['verify_rejections']:
-                # agent v2: before ruling a trial out, the strong model re-checks the failing criteria
-                # (together with the unsure ones, in the same single call), so a low-cost false "no" cannot lose a patient
-                check = bad + [i for i in rest if rows[i]['result'] == 'unsure']
+                # agent v2 (True): before ruling a trial out, the strong model re-checks the failing criteria together
+                # with the unsure ones, in one call, so a low-cost false "no" cannot lose a patient.
+                # agent v3 ('fails'): the strong model re-checks only the failing criteria (a much shorter call);
+                # unsure criteria are then escalated as usual if the trial is still in.
+                # agent v4 ('grounded'): as v3, but the strong model must quote the note for every failure, and a
+                # failure whose quote is not found in the note is kept for review instead of ruling the trial out.
+                only_fails = s['verify_rejections'] in ('fails', 'grounded')
+                grounded_mode = s['verify_rejections'] == 'grounded'
+                check = bad + ([] if only_fails else [i for i in rest if rows[i]['result'] == 'unsure'])
                 e_in, e_out = llm.estimate_tokens(llm.build_prompt(patient, t['id'], [crits[i] for i in check]), len(check))
                 if cost['spent'] + llm.cost_of('strong', e_in, e_out, name) <= s['budget']:
-                    run_tier('strong', check, 'escalated')
+                    run_tier('strong', check, 'verified' if grounded_mode else 'escalated', 'verify' if grounded_mode else 'check')
+                    verified = set(check)
+                    if grounded_mode:
+                        for i in check:
+                            if fails(rows[i]) and not llm.grounded(rows[i]['evidence'], patient):
+                                rows[i]['result'] = 'unsure'
+                                rows[i]['evidence'] += ' (no quote from the note: kept for review)'
                     bad = [i for i in rest if fails(rows[i])]
-                    rest_done = True
+                    rest_done = not only_fails
                 else:
                     notes.append('budget reached, rejection not verified')
                     rest_done = False
@@ -108,7 +122,7 @@ def _check_trial_llm(t, crits, f, patient, s, cost, state):
             if bad and not stopped:
                 stopped = crits[bad[0]]['criterion']
             if not (stopped and early) and not rest_done:  # early stop: no escalation for a trial already ruled out
-                unsure = [i for i in rest if rows[i]['result'] == 'unsure']
+                unsure = [i for i in rest if rows[i]['result'] == 'unsure' and i not in verified]
                 if unsure:                                # 3) escalate only unsure criteria, within the budget
                     e_in, e_out = llm.estimate_tokens(llm.build_prompt(patient, t['id'], [crits[i] for i in unsure]), len(unsure))
                     if cost['spent'] + llm.cost_of('strong', e_in, e_out, name) <= s['budget']:
@@ -198,7 +212,10 @@ def run_agent(summary, trials, settings=None, answers=None):
     patient = summary + _answers_text(answers)
     for r in ranked:
         t = r['trial']
-        crits = [{'criterion': c, 'exclusion': False} for c in t['inclusion']] + [{'criterion': c, 'exclusion': True} for c in t['exclusion']]
+        inc, exc = t['inclusion'], t['exclusion']
+        if s['clean_criteria']:                          # agent v4: drop headers, merge alternatives
+            inc, exc = clean_criteria(inc), clean_criteria(exc, exclusion=True)
+        crits = [{'criterion': c, 'exclusion': False} for c in inc] + [{'criterion': c, 'exclusion': True} for c in exc]
         for x in crits:
             x['rule'] = rule_check(x['criterion'], f)
         if provider:

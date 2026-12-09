@@ -12,6 +12,9 @@ from agent import run_agent, DEFAULTS
 
 FRONTEND_DIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'frontend', 'dist')
 MAX_SUMMARY = 5000
+# The web app runs the final agent (v4): keyword weight 0.4 (best in the α sweep), alternatives merged, and a rejection
+# accepted only when the strong model quotes the patient note (best result on the TREC 2022 test).
+APP_DEFAULTS = {'alpha': 0.4, 'verify_rejections': 'grounded', 'clean_criteria': True}
 SETTING_LIMITS = {'top_k': (1, 20), 'alpha': (0.0, 1.0), 'budget': (0.0, 5.0), 'price_low': (0.0, 1.0), 'price_strong': (0.0, 1.0)}
 
 
@@ -94,7 +97,7 @@ def create_app(db_path=None):
         trials = db.get_trials(conn(), coll)
         if not trials:
             return bad(f'Unknown or empty collection: {coll}', 404)
-        settings = {}
+        settings = dict(APP_DEFAULTS)
         for k, v in (body.get('settings') or {}).items():
             if k == 'use_llm':
                 settings[k] = bool(v)
@@ -156,7 +159,7 @@ def create_app(db_path=None):
 
     @app.get('/api/settings/defaults')
     def defaults():
-        return jsonify(DEFAULTS)
+        return jsonify({**DEFAULTS, **APP_DEFAULTS})
 
     # ---------- React build ----------
     @app.get('/')

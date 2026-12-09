@@ -56,6 +56,7 @@ For each criterion, decide:
 - "unsure" if the note does not give enough information to decide.
 A condition that is not mentioned may be treated as absent ("no" for an exclusion) only when it would normally be
 documented in a note like this one; otherwise answer "unsure".
+A criterion written as alternatives (with "OR" or "at least one of") is met if any one alternative is met.
 
 Keep each evidence under 20 words.
 Reply with JSON only, in this exact form:
@@ -111,9 +112,46 @@ def estimate_tokens(text, n_items):
     return len(text) // 4 + 60, 40 * n_items + 20
 
 
-def build_prompt(patient, trial_id, items):
+VERIFY_PROMPT = """Patient note:
+{patient}
+
+A screening assistant judged that the patient FAILS the following eligibility criteria of trial {trial_id}.
+Check each one again carefully:
+{criteria}
+
+Rules:
+- Answer "no" for an inclusion criterion (or "yes" for an exclusion criterion) when the note shows it, either
+  directly or because the note describes the patient's actual condition, diagnosis, history, or plan in a way that
+  rules it out. Examples: the trial requires disease X but the note documents a different main disease; the trial
+  requires a planned procedure but the note documents a different one; the note documents an ischemic cause where
+  the criterion requires a nonischemic one. Main diagnoses, major procedures, and treatments would be recorded in a
+  note like this, so their absence alongside a clearly different documented picture counts as evidence.
+- Answer "unsure" only when the needed information is simply not recorded and would not normally be in such a
+  note (consent, willingness, unreported lab values, language, enrollment in other studies, exact dates).
+- A criterion written as alternatives (with "OR" or "at least one of") is met if any alternative is met.
+- For every failure ("no" on inclusion, "yes" on exclusion), the evidence MUST start with an exact, word-for-word
+  quote from the note (at most 20 words) showing the patient's actual condition or plan, then a short reason.
+
+Reply with JSON only, in this exact form:
+{{"results": [{{"id": 1, "result": "no", "evidence": "\\"exact quote from the note\\" - short reason"}}]}}"""
+
+
+def build_prompt(patient, trial_id, items, mode='check'):
     lines = [f"{i + 1}. [{'Exclusion' if it['exclusion'] else 'Inclusion'}] {it['criterion']}" for i, it in enumerate(items)]
-    return PROMPT.format(patient=patient.strip(), trial_id=trial_id, criteria='\n'.join(lines))
+    return (VERIFY_PROMPT if mode == 'verify' else PROMPT).format(patient=patient.strip(), trial_id=trial_id, criteria='\n'.join(lines))
+
+
+def _norm(text):
+    return re.sub(r'[^a-z0-9]+', ' ', (text or '').lower()).strip()
+
+
+def grounded(evidence, note, min_words=3):
+    """True if the evidence contains a quote of at least min_words consecutive words that appears in the note."""
+    ev = _norm(evidence.split(':', 1)[1] if ':' in evidence[:40] else evidence).split()
+    nt = f' {_norm(note)} '
+    if len(ev) < min_words:
+        return bool(ev) and f' {" ".join(ev)} ' in nt and len(ev) >= 1 and len(" ".join(ev)) >= 6
+    return any(f' {" ".join(ev[i:i + min_words])} ' in nt for i in range(len(ev) - min_words + 1))
 
 
 # ---------------- cache ----------------
@@ -221,7 +259,7 @@ def parse_results(text, n):
     return out
 
 
-def batch_check(tier, patient, trial_id, items, name=None, retries=4):
+def batch_check(tier, patient, trial_id, items, name=None, retries=4, mode='check'):
     """Check several criteria of one trial in one request.
 
     Returns (results, info) where results is a list of {'res', 'ev'} in the order of items and info holds
@@ -231,7 +269,7 @@ def batch_check(tier, patient, trial_id, items, name=None, retries=4):
     if not name:
         raise LLMError('No LLM provider configured')
     model = model_for(tier, name)
-    prompt = build_prompt(patient, trial_id, items)
+    prompt = build_prompt(patient, trial_id, items, mode)
     key = hashlib.sha256(f'{name}|{model}|{SYSTEM}|{prompt}'.encode('utf-8')).hexdigest()
     hit = _load_cache().get(key)
     if hit:

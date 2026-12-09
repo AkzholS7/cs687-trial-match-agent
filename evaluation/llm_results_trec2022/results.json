@@ -1,0 +1,167 @@
+{
+ "benchmark": "trec_2022",
+ "per_label": 100,
+ "seed": 2026,
+ "provider": "anthropic",
+ "models": {
+  "low": "claude-haiku-5-5",
+  "strong": "claude-sonnet-5-5"
+ },
+ "prices_per_million_tokens": {
+  "low": [
+   0.1,
+   0.5
+  ],
+  "strong": [
+   2.0,
+   10.0
+  ]
+ },
+ "results": {
+  "rules": {
+   "name": "Rules only (no LLM)",
+   "pairs": 300,
+   "eligible_kept": 0.95,
+   "ineligible_ruled_out": 0.195,
+   "excluded_ruled_out": 0.22,
+   "not_relevant_ruled_out": 0.17,
+   "balanced_accuracy": 0.573,
+   "eligible_confirmed": 0.0,
+   "needs_review_rate": 0.853,
+   "calls_low": 0,
+   "calls_strong": 0,
+   "tokens_in": 0,
+   "tokens_out": 0,
+   "cost_total": 0.0,
+   "cost_per_pair": 0.0,
+   "criteria_skipped": 140,
+   "rule_checks": 118,
+   "stats": {
+    "ci95": [
+     0.537,
+     0.607
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 24,
+     "only_b4_right": 117,
+     "p": 0.0
+    }
+   }
+  },
+  "agent_v3": {
+   "name": "Agent v3 (verify only the failing criteria)",
+   "pairs": 300,
+   "eligible_kept": 0.74,
+   "ineligible_ruled_out": 0.74,
+   "excluded_ruled_out": 0.75,
+   "not_relevant_ruled_out": 0.73,
+   "balanced_accuracy": 0.74,
+   "eligible_confirmed": 0.13,
+   "needs_review_rate": 0.357,
+   "calls_low": 266,
+   "calls_strong": 272,
+   "tokens_in": 457050,
+   "tokens_out": 418219,
+   "cost_total": 1.21888,
+   "cost_per_pair": 0.004063,
+   "criteria_skipped": 74,
+   "rule_checks": 118,
+   "stats": {
+    "ci95": [
+     0.688,
+     0.792
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 12,
+     "only_b4_right": 17,
+     "p": 0.4583
+    }
+   }
+  },
+  "agent_v4": {
+   "name": "Agent v4 (clean criteria + grounded rejections)",
+   "pairs": 300,
+   "eligible_kept": 0.75,
+   "ineligible_ruled_out": 0.76,
+   "excluded_ruled_out": 0.78,
+   "not_relevant_ruled_out": 0.74,
+   "balanced_accuracy": 0.755,
+   "eligible_confirmed": 0.14,
+   "needs_review_rate": 0.343,
+   "calls_low": 266,
+   "calls_strong": 266,
+   "tokens_in": 481573,
+   "tokens_out": 455950,
+   "cost_total": 1.64977,
+   "cost_per_pair": 0.005499,
+   "criteria_skipped": 69,
+   "rule_checks": 118,
+   "stats": {
+    "ci95": [
+     0.703,
+     0.805
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 16,
+     "only_b4_right": 16,
+     "p": 1.0
+    }
+   }
+  },
+  "b5": {
+   "name": "B5: low-cost model on all",
+   "pairs": 300,
+   "eligible_kept": 0.71,
+   "ineligible_ruled_out": 0.775,
+   "excluded_ruled_out": 0.8,
+   "not_relevant_ruled_out": 0.75,
+   "balanced_accuracy": 0.742,
+   "eligible_confirmed": 0.06,
+   "needs_review_rate": 0.35,
+   "calls_low": 300,
+   "calls_strong": 0,
+   "tokens_in": 305450,
+   "tokens_out": 423471,
+   "cost_total": 0.24229,
+   "cost_per_pair": 0.000808,
+   "criteria_skipped": 0,
+   "rule_checks": 0,
+   "stats": {
+    "ci95": [
+     0.69,
+     0.795
+    ],
+    "mcnemar_vs_b4": {
+     "only_this_right": 18,
+     "only_b4_right": 19,
+     "p": 1.0
+    }
+   }
+  },
+  "b4": {
+   "name": "B4: strong model on all",
+   "pairs": 300,
+   "eligible_kept": 0.76,
+   "ineligible_ruled_out": 0.755,
+   "excluded_ruled_out": 0.76,
+   "not_relevant_ruled_out": 0.75,
+   "balanced_accuracy": 0.758,
+   "eligible_confirmed": 0.11,
+   "needs_review_rate": 0.37,
+   "calls_low": 0,
+   "calls_strong": 300,
+   "tokens_in": 305450,
+   "tokens_out": 148696,
+   "cost_total": 2.09786,
+   "cost_per_pair": 0.006993,
+   "criteria_skipped": 0,
+   "rule_checks": 0,
+   "stats": {
+    "ci95": [
+     0.705,
+     0.807
+    ]
+   }
+  }
+ }
+}

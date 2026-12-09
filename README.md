@@ -62,30 +62,46 @@ python load_benchmark.py TrialGPT/dataset     # adds the SIGIR collection: 3,621
 Restart `python app.py`, then choose "Benchmark: SIGIR" on the Match page.
 
 ### Use real language models (LLM mode)
-The agent can call real models for its two tiers. It sends **one batched call per trial per tier**, which keeps calls and cost low.
+The agent calls real models for its two tiers and sends **one batched call per trial per tier**, which keeps calls and cost low.
 
-| Provider | Cost | Tier 1 (low-cost) | Tier 2 (strong) | Key |
-|---|---|---|---|---|
-| GitHub Models (default) | free, rate-limited | `openai/gpt-4o-mini` | `openai/gpt-4o` | Codespaces secret `MODELS_TOKEN` (token with Models: read) |
-| Claude (Anthropic API) | paid | `claude-haiku-5-5` | `claude-sonnet-5-5` | `ANTHROPIC_API_KEY` |
+| Provider | Tier 1 (low-cost) | Tier 2 (strong) | Key |
+|---|---|---|---|
+| Claude (Anthropic API, used for all results) | `claude-haiku-5-5` | `claude-sonnet-5-5` | Codespaces secret `ANTHROPIC_API_KEY` |
+| OpenAI-style endpoint (optional) | `openai/gpt-4o-mini` | `openai/gpt-4o` | `MODELS_TOKEN` |
 
-In the app, choose **Checker → LLM** on the Match page. If no key is found, or a call fails, the agent falls back to the rule-based checker and says so in the trace.
+Save the key as a Codespaces secret (github.com/settings/codespaces) and restart the Codespace. Never commit keys. In the app, choose **Checker → LLM** on the Match page. If no key is found, or a call fails, the agent falls back to the rule-based checker and says so in the trace.
 
-Create a fine-grained personal access token with the **Models: read** permission and save it as a Codespaces secret named `MODELS_TOKEN` (github.com/settings/codespaces), then restart the Codespace. Never commit keys.
+The web app runs the **final agent (v4)** by default: keyword weight α = 0.4, alternative criteria ("… OR", "Group 1: …") merged into one, and a trial is ruled out only when the strong model quotes the patient note to show the failure (`backend/agent/criteria.py`, `llm.grounded`). A rejection without a quote found in the note is kept for clinician review.
 
 ### Evaluate with real LLMs
 ```bash
 cd backend && git clone https://github.com/ncbi-nlp/TrialGPT && cd ..
-python evaluation/run_llm_eval.py backend/TrialGPT/dataset --check      # test the token with one tiny call
-python evaluation/run_llm_eval.py backend/TrialGPT/dataset              # 30 TREC 2021 pairs, 4 setups
-python evaluation/run_llm_eval.py backend/TrialGPT/dataset --ablation   # RQ3: agent with one tool switched off at a time
+python evaluation/run_llm_eval.py backend/TrialGPT/dataset --check        # test both model tiers with one tiny call
+python evaluation/run_llm_eval.py backend/TrialGPT/dataset --ablation     # development pairs: switch off one tool at a time
+python evaluation/run_llm_eval.py backend/TrialGPT/dataset --holdout --seed 2026 --per-label 50 \
+       --configs rules,agent,agent_v3,b5,b4 --workers 4                    # held-out test, TREC 2021 (150 pairs)
+python evaluation/run_llm_eval.py backend/TrialGPT/dataset --benchmark trec_2022 --seed 2026 --per-label 100 \
+       --configs rules,agent_v3,agent_v4,b5,b4 --workers 4                 # unseen benchmark, TREC 2022 (300 pairs)
 ```
-It compares the rule-based checker, the **agent** (rules → low-cost model → escalation, early stopping), **B5** (low-cost model on all criteria), and **B4** (strong model on all criteria) on a balanced sample of expert-labeled pairs (10 eligible, 10 excluded, 10 not relevant). It reports eligible trials kept, ineligible trials ruled out, balanced accuracy, model calls, tokens, and estimated cost. Results go to `evaluation/llm_results/` (`results.json`, `pairs.csv`). If a daily rate limit is reached, run the same command again later: progress and model answers are saved, so nothing is repeated.
+Setups: **rules only**; **agent** (filter → rules → low-cost model → escalation, early stopping); **agent v3** (strong model re-checks failing criteria); **agent v4** (v3 + merged alternatives + quote-checked rejections); **B5** (low-cost model on every criterion); **B4** (strong model on every criterion). The script reports eligible pairs kept, ineligible pairs ruled out, balanced accuracy with a 95% bootstrap CI, an exact McNemar test against B4, model calls, tokens, and real cost. Progress and model answers are saved, so a stopped run continues where it left off.
+
+### Results (real models, expert labels)
+
+| Setup | TREC 2021 held-out (150) | Cost | TREC 2022 unseen (300) | Cost |
+|---|---|---|---|---|
+| Rules only | 0.535 | $0 | 0.573 | $0 |
+| Agent (first version) | 0.590 (worse than B4, p = 0.03) | $0.30 | — | — |
+| Agent v3 | 0.640 | $0.62 | 0.740 | $1.22 |
+| **Agent v4 (app default)** | — | — | **0.755** (= B4, p = 1.0) | **$1.65** |
+| B5: low-cost model on all | 0.655 | $0.13 | 0.742 | $0.24 |
+| B4: strong model on all | 0.685 | $1.10 | 0.758 | $2.10 |
+
+Balanced accuracy = mean of eligible pairs kept and ineligible pairs ruled out. On the unseen TREC 2022 benchmark the final agent matched the strong model at 21% lower cost, and the low-cost model alone came within 0.02 at 12% of the cost. TREC 2022 used a revised prompt for all setups, so the two columns are not directly comparable.
 
 ## Tests
 ```bash
 cd backend
-python -m pytest               # 45 tests: agent tools, orchestrator, LLM path (fake model), API, database
+python -m pytest               # 57 tests: agent tools, orchestrator, LLM path (fake model), agent v4, API, database
 ```
 
 ## REST API

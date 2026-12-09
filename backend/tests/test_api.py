@@ -82,3 +82,10 @@ def test_delete_run_cascades(client):
 def test_benchmark_results(client):
     data = client.get('/api/benchmark').get_json()
     assert data['sigir_full']['0.4']['ndcg'] == 0.1491
+
+
+def test_app_runs_final_agent_by_default(client):
+    d = client.get('/api/settings/defaults').get_json()
+    assert d['alpha'] == 0.4 and d['verify_rejections'] == 'grounded' and d['clean_criteria'] is True
+    res = client.post('/api/match', json={'summary': example(client), 'save': False}).get_json()
+    assert res['settings']['verify_rejections'] == 'grounded' and res['settings']['alpha'] == 0.4

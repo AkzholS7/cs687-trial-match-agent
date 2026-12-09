@@ -1,0 +1,61 @@
+config,pair_id,label,status,stopped_by,calls_low,calls_strong,tokens_in,tokens_out,cost,skipped,rule,criteria
+agent_v3,trec-202137|NCT02490982,2,needs_review,,1,1,1678,851,0.00346,0,0,2
+agent_v3,trec-202114|NCT04142957,2,not_eligible,"Cognitive, visual, or hearing impairment which would affect communication in a group-setting or ability to see and use a smart phone.",1,1,2051,974,0.003552,0,0,5
+agent_v3,trec-202136|NCT02102061,2,needs_review,,1,1,1466,1099,0.004306,0,2,7
+agent_v3,trec-202159|NCT03990402,2,not_eligible,age more than 14 years,0,0,0,0,0.0,1,3,4
+agent_v3,trec-202133|NCT01490190,2,likely_eligible,,1,0,566,290,0.000202,0,0,1
+agent_v3,trec-202117|NCT00639054,2,not_eligible,patients newly diagnosed with multiple myeloma and at the same time eligible for high dose chemotherapy and autologous stem cell transplantation,1,1,1388,628,0.00232,0,1,4
+agent_v3,trec-20219|NCT00510783,2,needs_review,,1,1,2095,2610,0.005778,0,0,11
+agent_v3,trec-202157|NCT04381169,2,needs_review,,1,1,2326,2088,0.006503,0,2,14
+agent_v3,trec-202119|NCT04559945,2,not_eligible,"Chronic and/or permanent atrial fibrillation with 2° or 3° AV or bifascicular bundle branch block (BBB block), including slow ventricular rates (with or without medication) associated with atrial fibrillation; or",1,1,2265,2381,0.003581,0,1,19
+agent_v3,trec-202126|NCT02156947,2,needs_review,,1,1,1877,1633,0.009805,0,0,4
+agent_v3,trec-202127|NCT01360268,1,not_eligible,Have not been previously treated with pegylated-interferon and ribavirin for HCV,1,1,1851,1962,0.005293,0,1,12
+agent_v3,trec-202168|NCT01193348,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v3,trec-202114|NCT02809859,1,not_eligible,Has obesity hypoventilation syndrome or congestive heart failure,1,1,2183,1469,0.004424,0,0,10
+agent_v3,trec-20212|NCT01845285,1,needs_review,,1,1,2262,1098,0.005442,0,2,7
+agent_v3,trec-202119|NCT01940081,1,not_eligible,Nonischemic cardiomyopathy,1,1,1686,1664,0.00459,0,3,11
+agent_v3,trec-20215|NCT01236508,1,not_eligible,"A TIA must involve a focal speech/language, motor or visual deficit (transient monocular blindness, amaurosis fugax) referable to the distribution of a carotid artery and lasting less than 24 hours.",1,1,2573,2414,0.003957,0,1,17
+agent_v3,trec-20211|NCT02800486,1,needs_review,,1,1,2913,3123,0.009584,0,1,19
+agent_v3,trec-202138|NCT04158661,1,needs_review,,1,1,1451,694,0.002329,0,1,5
+agent_v3,trec-202128|NCT03834350,1,needs_review,,1,1,1638,1342,0.004527,0,0,7
+agent_v3,trec-202164|NCT03123653,1,not_eligible,HBeAg negative Chronic HBV infection who are having HBV DNA-undetectable. ALT <40 IU/ml No Advanced fibrosis[LSM <14 KPa] TDF/ETV >1 year Clinical Relapse after stopping NA will be defined as HBV DNA>2000IU/ml and ALT > 80IU,1,1,1792,1750,0.004144,0,0,2
+agent_v3,trec-202112|NCT03706833,0,not_eligible,Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team (CLASP IID cohort only).,1,1,2123,2127,0.004527,0,1,21
+agent_v3,trec-202118|NCT00976313,0,not_eligible,Thoracic surgery including thoracotomy and sternotomy,1,1,1418,923,0.003056,0,0,7
+agent_v3,trec-202153|NCT02868827,0,not_eligible,Having 25 -Hydroxyvitamin D level of 12 ng/ml or lower.,1,1,1465,1730,0.003086,0,0,11
+agent_v3,trec-202155|NCT01731145,0,needs_review,,1,1,1475,899,0.002888,0,1,6
+agent_v3,trec-20214|NCT03281551,0,needs_review,,1,2,3535,2881,0.012048,0,1,18
+agent_v3,trec-202172|NCT02357225,0,not_eligible,"Diagnosis of Pompe disease (protein assay, genotyping, and positive clinical signs)",1,1,1561,1179,0.002756,0,1,7
+agent_v3,trec-202144|NCT04796051,0,not_eligible,Adults aged 18 years and over willing to attend the study.,1,1,1838,1769,0.005246,0,1,11
+agent_v3,trec-202140|NCT00176579,0,not_eligible,No Paget's disease,1,1,1702,2155,0.00505,0,0,12
+agent_v3,trec-20217|NCT03158857,0,not_eligible,Previous HCV therapy.,1,1,2225,1783,0.003894,0,1,16
+agent_v3,trec-20213|NCT03110783,0,not_eligible,Intraoperative,1,1,2455,2022,0.003922,0,2,21
+agent_v4,trec-20219|NCT00510783,2,needs_review,,1,1,2095,2610,0.005778,0,0,11
+agent_v4,trec-202133|NCT01490190,2,likely_eligible,,1,0,566,290,0.000202,0,0,1
+agent_v4,trec-202157|NCT04381169,2,needs_review,,1,1,2326,2088,0.006503,0,2,14
+agent_v4,trec-202159|NCT03990402,2,not_eligible,age more than 14 years,0,0,0,0,0.0,1,3,4
+agent_v4,trec-202119|NCT04559945,2,needs_review,,1,1,2785,2161,0.007428,0,1,9
+agent_v4,trec-202117|NCT00639054,2,not_eligible,patients newly diagnosed with multiple myeloma and at the same time eligible for high dose chemotherapy and autologous stem cell transplantation,1,1,1596,662,0.003077,0,1,4
+agent_v4,trec-202126|NCT02156947,2,needs_review,,1,1,1877,1633,0.009805,0,0,4
+agent_v4,trec-202137|NCT02490982,2,needs_review,,1,1,1678,877,0.003473,0,0,2
+agent_v4,trec-20211|NCT02800486,1,needs_review,,1,1,2913,3123,0.009584,0,1,19
+agent_v4,trec-202114|NCT04142957,2,not_eligible,"Cognitive, visual, or hearing impairment which would affect communication in a group-setting or ability to see and use a smart phone.",1,1,2259,1499,0.009218,0,0,5
+agent_v4,trec-202127|NCT01360268,1,not_eligible,Have not been previously treated with pegylated-interferon and ribavirin for HCV,1,1,2059,2225,0.008339,0,1,12
+agent_v4,trec-202168|NCT01193348,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent_v4,trec-202136|NCT02102061,2,needs_review,,1,1,1674,1513,0.008862,0,2,7
+agent_v4,trec-20212|NCT01845285,1,needs_review,,1,1,2262,1098,0.005442,0,2,7
+agent_v4,trec-202138|NCT04158661,1,needs_review,,1,1,1451,694,0.002329,0,1,5
+agent_v4,trec-202128|NCT03834350,1,needs_review,,1,1,1638,1342,0.004527,0,0,7
+agent_v4,trec-202164|NCT03123653,1,not_eligible,HBeAg negative Chronic HBV infection who are having HBV DNA-undetectable. ALT <40 IU/ml No Advanced fibrosis[LSM <14 KPa] TDF/ETV >1 year Clinical Relapse after stopping NA will be defined as HBV DNA>2000IU/ml and ALT > 80IU,1,1,1792,1750,0.004144,0,0,2
+agent_v4,trec-202119|NCT01940081,1,not_eligible,Nonischemic cardiomyopathy,1,1,1894,1806,0.006426,0,3,11
+agent_v4,trec-202112|NCT03706833,0,not_eligible,Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team (CLASP IID cohort only).,1,1,2331,2555,0.009223,0,1,21
+agent_v4,trec-202114|NCT02809859,1,not_eligible,Has obesity hypoventilation syndrome or congestive heart failure,1,1,2391,2282,0.01297,0,0,10
+agent_v4,trec-20215|NCT01236508,1,not_eligible,"A TIA must involve a focal speech/language, motor or visual deficit (transient monocular blindness, amaurosis fugax) referable to the distribution of a carotid artery and lasting less than 24 hours.",1,1,2781,3020,0.010433,0,1,17
+agent_v4,trec-202155|NCT01731145,0,needs_review,,1,1,1475,899,0.002888,0,1,6
+agent_v4,trec-202172|NCT02357225,0,not_eligible,"Diagnosis of Pompe disease (protein assay, genotyping, and positive clinical signs)",1,1,1769,1200,0.003382,0,1,7
+agent_v4,trec-202118|NCT00976313,0,not_eligible,Thoracic surgery including thoracotomy and sternotomy,1,1,1626,993,0.004172,0,0,7
+agent_v4,trec-202153|NCT02868827,0,not_eligible,Having 25 -Hydroxyvitamin D level of 12 ng/ml or lower.,1,1,1673,2029,0.006492,0,0,11
+agent_v4,trec-20214|NCT03281551,0,not_eligible,Getting through 2 treatments of standard chemotherapy with CR not yet obtained,1,1,2578,3077,0.012094,0,1,18
+agent_v4,trec-202144|NCT04796051,0,not_eligible,Adults aged 18 years and over willing to attend the study.,1,1,2046,1918,0.007152,0,1,11
+agent_v4,trec-20213|NCT03110783,0,not_eligible,Intraoperative,1,1,2663,2077,0.004888,0,2,21
+agent_v4,trec-202140|NCT00176579,0,not_eligible,Biopsy-confirmed early stage prostate cancer,1,1,1910,2445,0.008366,0,0,12
+agent_v4,trec-20217|NCT03158857,0,not_eligible,Previous HCV therapy.,1,1,2433,1848,0.00496,0,1,16
