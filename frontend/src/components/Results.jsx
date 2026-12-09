@@ -9,9 +9,18 @@ export function Stats({ result }) {
     c.calls_low + c.calls_strong > 0
       ? [`${c.calls_low} + ${c.calls_strong}`, `low-cost + strong model calls · ${c.tokens_in + c.tokens_out} tokens`]
       : [`${c.low_cost} + ${c.escalated}`, 'low-cost + escalated checks'],
-    [`$${c.spent.toFixed(4)}`, `est. cost vs $${c.fixed.toFixed(4)} with a strong model on all`],
-    [`${Math.round(c.saving * 100)}%`, 'estimated cost saved', 'save'],
   ];
+  const llm = c.calls_low + c.calls_strong > 0;
+  const checked = Math.max(1, result.trials.length);
+  if (llm) {
+    // LLM mode: show the measured cost. A per-patient "saved" figure against a strong model would rest on a token
+    // guess and swings widely from patient to patient; the measured comparison is the held-out evaluation.
+    items.push([`$${c.spent.toFixed(4)}`, 'real cost of this run (Claude, measured tokens)']);
+    items.push([`$${(c.spent / checked).toFixed(4)}`, 'real cost per trial checked', 'save']);
+  } else {
+    items.push([`$${c.spent.toFixed(4)}`, `est. cost vs $${c.fixed.toFixed(4)} with a strong model on all`]);
+    items.push([`${Math.round(c.saving * 100)}%`, 'estimated cost saved', 'save']);
+  }
   return (
     <>
       <div className="stats">
