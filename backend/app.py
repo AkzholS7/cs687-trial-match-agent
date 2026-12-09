@@ -10,6 +10,8 @@ from flask import Flask, g, jsonify, request, send_from_directory, abort
 import db
 from agent import run_agent, DEFAULTS
 
+# Cache model answers for the web app, so repeated demo runs are fast and free (override with LLM_CACHE).
+os.environ.setdefault('LLM_CACHE', os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'evaluation', 'demo_cache.jsonl'))
 FRONTEND_DIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'frontend', 'dist')
 MAX_SUMMARY = 5000
 # The web app runs the final agent (v4): keyword weight 0.4 (best in the α sweep), alternatives merged, and a rejection
