@@ -131,7 +131,7 @@ python -m pytest               # 57 tests: agent tools, orchestrator, LLM path (
 
 ## Acknowledgment
 
-I built this project with help from an AI assistant (Claude, Anthropic) for code generation and review. I reviewed, ran, and tested the code, and I can explain every part of it.
+This project, its research questions, design decisions, and all experiments are my own work. I used an AI assistant (Claude, Anthropic) to help write and review code, evaluation scripts, and report drafts. I reviewed, modified, ran, and tested all code, made the design changes based on the results, verified every reported number, and can explain every part of the system.
 
 ## References
 
