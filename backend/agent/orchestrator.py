@@ -6,8 +6,9 @@ from .checker import rule_check, tier1 as rule_tier1, tier2 as rule_tier2, fmt_n
 from .knowledge import lab_short
 from . import llm
 
-DEFAULTS = {'top_k': 8, 'alpha': 0.4, 'budget': 0.50, 'price_low': 0.0005, 'price_strong': 0.02, 'use_llm': False,
-            'strategy': 'cascade', 'use_filter': True, 'strict_llm': False, 'use_rules': True, 'early_stop': True}
+DEFAULTS = {'top_k': 8, 'alpha': 0.6, 'budget': 0.50, 'price_low': 0.0005, 'price_strong': 0.02, 'use_llm': False,
+            'strategy': 'cascade', 'use_filter': True, 'strict_llm': False, 'use_rules': True, 'early_stop': True,
+            'verify_rejections': False}
 STRATEGIES = ('cascade', 'low_only', 'strong_only')  # agent; baseline B5 (cheap model on all); baseline B4 (strong model on all)
 
 
@@ -90,9 +91,23 @@ def _check_trial_llm(t, crits, f, patient, s, cost, state):
         if (not stopped or not early) and rest:
             run_tier('low', rest, 'low-cost')             # 2) one low-cost call for the remaining criteria
             bad = [i for i in rest if fails(rows[i])]
+            if bad and not stopped and s['verify_rejections']:
+                # agent v2: before ruling a trial out, the strong model re-checks the failing criteria
+                # (together with the unsure ones, in the same single call), so a low-cost false "no" cannot lose a patient
+                check = bad + [i for i in rest if rows[i]['result'] == 'unsure']
+                e_in, e_out = llm.estimate_tokens(llm.build_prompt(patient, t['id'], [crits[i] for i in check]), len(check))
+                if cost['spent'] + llm.cost_of('strong', e_in, e_out, name) <= s['budget']:
+                    run_tier('strong', check, 'escalated')
+                    bad = [i for i in rest if fails(rows[i])]
+                    rest_done = True
+                else:
+                    notes.append('budget reached, rejection not verified')
+                    rest_done = False
+            else:
+                rest_done = False
             if bad and not stopped:
                 stopped = crits[bad[0]]['criterion']
-            if not (stopped and early):                   # early stop: no escalation for a trial already ruled out
+            if not (stopped and early) and not rest_done:  # early stop: no escalation for a trial already ruled out
                 unsure = [i for i in rest if rows[i]['result'] == 'unsure']
                 if unsure:                                # 3) escalate only unsure criteria, within the budget
                     e_in, e_out = llm.estimate_tokens(llm.build_prompt(patient, t['id'], [crits[i] for i in unsure]), len(unsure))

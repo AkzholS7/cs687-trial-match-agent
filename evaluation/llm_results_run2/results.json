@@ -1,0 +1,117 @@
+{
+ "benchmark": "trec_2021",
+ "per_label": 10,
+ "seed": 687,
+ "provider": "anthropic",
+ "models": {
+  "low": "claude-haiku-5-5",
+  "strong": "claude-sonnet-5-5"
+ },
+ "prices_per_million_tokens": {
+  "low": [
+   0.1,
+   0.5
+  ],
+  "strong": [
+   2.0,
+   10.0
+  ]
+ },
+ "results": {
+  "agent": {
+   "name": "Agent (cascade)",
+   "pairs": 30,
+   "eligible_kept": 0.4,
+   "ineligible_ruled_out": 0.8,
+   "excluded_ruled_out": 0.7,
+   "not_relevant_ruled_out": 0.9,
+   "balanced_accuracy": 0.6,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.233,
+   "calls_low": 28,
+   "calls_strong": 10,
+   "tokens_in": 38168,
+   "tokens_out": 42980,
+   "cost_total": 0.06369,
+   "cost_per_pair": 0.002123,
+   "criteria_skipped": 1,
+   "rule_checks": 26
+  },
+  "no_filter": {
+   "name": "Agent without filter",
+   "pairs": 30,
+   "eligible_kept": 0.4,
+   "ineligible_ruled_out": 0.8,
+   "excluded_ruled_out": 0.7,
+   "not_relevant_ruled_out": 0.9,
+   "balanced_accuracy": 0.6,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.233,
+   "calls_low": 28,
+   "calls_strong": 10,
+   "tokens_in": 38168,
+   "tokens_out": 42980,
+   "cost_total": 0.06369,
+   "cost_per_pair": 0.002123,
+   "criteria_skipped": 19,
+   "rule_checks": 27
+  },
+  "no_rules": {
+   "name": "Agent without free rules",
+   "pairs": 30,
+   "eligible_kept": 0.4,
+   "ineligible_ruled_out": 0.75,
+   "excluded_ruled_out": 0.7,
+   "not_relevant_ruled_out": 0.8,
+   "balanced_accuracy": 0.575,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.267,
+   "calls_low": 29,
+   "calls_strong": 10,
+   "tokens_in": 40195,
+   "tokens_out": 45629,
+   "cost_total": 0.07015,
+   "cost_per_pair": 0.002338,
+   "criteria_skipped": 0,
+   "rule_checks": 0
+  },
+  "no_early_stop": {
+   "name": "Agent without early stopping",
+   "pairs": 30,
+   "eligible_kept": 0.4,
+   "ineligible_ruled_out": 0.8,
+   "excluded_ruled_out": 0.7,
+   "not_relevant_ruled_out": 0.9,
+   "balanced_accuracy": 0.6,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.233,
+   "calls_low": 29,
+   "calls_strong": 26,
+   "tokens_in": 52546,
+   "tokens_out": 47171,
+   "cost_total": 0.13243,
+   "cost_per_pair": 0.004414,
+   "criteria_skipped": 0,
+   "rule_checks": 26
+  },
+  "no_escalation": {
+   "name": "Agent without escalation",
+   "pairs": 30,
+   "eligible_kept": 0.5,
+   "ineligible_ruled_out": 0.7,
+   "excluded_ruled_out": 0.6,
+   "not_relevant_ruled_out": 0.8,
+   "balanced_accuracy": 0.6,
+   "eligible_confirmed": 0.1,
+   "needs_review_rate": 0.333,
+   "calls_low": 28,
+   "calls_strong": 0,
+   "tokens_in": 29203,
+   "tokens_out": 40733,
+   "cost_total": 0.02329,
+   "cost_per_pair": 0.000776,
+   "criteria_skipped": 1,
+   "rule_checks": 26
+  }
+ }
+}

@@ -1,0 +1,151 @@
+config,pair_id,label,status,stopped_by,calls_low,calls_strong,tokens_in,tokens_out,cost,skipped,rule,criteria
+agent,trec-20219|NCT00510783,2,needs_review,,1,1,2025,2381,0.005524,0,0,11
+agent,trec-202137|NCT02490982,2,needs_review,,1,1,1608,808,0.00327,0,0,2
+agent,trec-202114|NCT04142957,2,not_eligible,"Cognitive, visual, or hearing impairment which would affect communication in a group-setting or ability to see and use a smart phone.",1,0,1101,713,0.000467,0,0,5
+agent,trec-202136|NCT02102061,2,not_eligible,not engaged in other interventions to control weight,1,0,726,1192,0.000669,0,2,7
+agent,trec-202133|NCT01490190,2,likely_eligible,,1,0,531,302,0.000204,0,0,1
+agent,trec-202157|NCT04381169,2,needs_review,,1,1,2179,1843,0.00565,0,2,14
+agent,trec-202159|NCT03990402,2,not_eligible,age more than 14 years,0,0,0,0,0.0,1,3,4
+agent,trec-202119|NCT04559945,2,not_eligible,"Chronic and/or permanent atrial fibrillation with 2° or 3° AV or bifascicular bundle branch block (BBB block), including slow ventricular rates (with or without medication) associated with atrial fibrillation; or",1,0,1476,2384,0.00134,0,1,19
+agent,trec-202117|NCT00639054,2,not_eligible,patients newly diagnosed with multiple myeloma and at the same time eligible for high dose chemotherapy and autologous stem cell transplantation,1,0,710,609,0.000376,0,1,4
+agent,trec-202126|NCT02156947,2,not_eligible,"Acute cholelithiasis patients, who were accepted to laparoscopic cholecystectomy in first 72-96 hours (from the onset of symptoms), Acute cholecystitis diagnosis was made according to; acute right upper quadrant abdominal pain with positive Murphy's sign, fever, leukocytosis and sonographically; distended GB, presence of gallstones or sludge, GB wall thickness of 3-mm or more, sonographic Murphy's sign.",1,1,1807,952,0.003625,0,0,4
+agent,trec-202127|NCT01360268,1,not_eligible,Have not been previously treated with pegylated-interferon and ribavirin for HCV,1,0,1079,1780,0.000998,0,1,12
+agent,trec-20211|NCT02800486,1,not_eligible,Patients with significant intercurrent medical or psychiatric conditions that would place them at increased risk or affect their ability to receive or comply with treatment or post-treatment clinical monitoring,1,0,1559,2526,0.001419,0,1,19
+agent,trec-202114|NCT02809859,1,not_eligible,Diagnosed with Obstructive Sleep Apnea (OSA) and prescribed Positive Airway Pressure (either Continuous positive airway pressure (CPAP) or AutoCPAP),1,0,1201,1550,0.000895,0,0,10
+agent,trec-20215|NCT01236508,1,not_eligible,"A TIA must involve a focal speech/language, motor or visual deficit (transient monocular blindness, amaurosis fugax) referable to the distribution of a carotid artery and lasting less than 24 hours.",1,0,1576,2507,0.001411,0,1,17
+agent,trec-202168|NCT01193348,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+agent,trec-202119|NCT01940081,1,not_eligible,Nonischemic cardiomyopathy,1,0,852,1166,0.000668,0,3,11
+agent,trec-20212|NCT01845285,1,needs_review,,1,1,2192,1067,0.005353,0,2,7
+agent,trec-202138|NCT04158661,1,needs_review,,1,1,1381,630,0.002214,0,1,5
+agent,trec-202128|NCT03834350,1,needs_review,,1,1,1547,1405,0.003749,0,0,7
+agent,trec-202164|NCT03123653,1,not_eligible,HBeAg negative Chronic HBV infection who are having HBV DNA-undetectable. ALT <40 IU/ml No Advanced fibrosis[LSM <14 KPa] TDF/ETV >1 year Clinical Relapse after stopping NA will be defined as HBV DNA>2000IU/ml and ALT > 80IU,1,1,1722,1979,0.004261,0,0,2
+agent,trec-202112|NCT03706833,0,not_eligible,Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team (CLASP IID cohort only).,1,0,1372,2210,0.001242,0,1,21
+agent,trec-20214|NCT03281551,0,not_eligible,Getting through 2 treatments of standard chemotherapy with CR not yet obtained,1,0,1413,2122,0.001202,0,1,18
+agent,trec-202153|NCT02868827,0,not_eligible,Having 25 -Hydroxyvitamin D level of 12 ng/ml or lower.,1,0,843,1589,0.000879,0,0,11
+agent,trec-202118|NCT00976313,0,not_eligible,Thoracic surgery including thoracotomy and sternotomy,1,0,732,1232,0.000689,0,0,7
+agent,trec-202155|NCT01731145,0,needs_review,,1,1,1443,974,0.00366,0,1,6
+agent,trec-202172|NCT02357225,0,not_eligible,"Diagnosis of Pompe disease (protein assay, genotyping, and positive clinical signs)",1,0,843,1140,0.000654,0,1,7
+agent,trec-202144|NCT04796051,0,not_eligible,Adults aged 18 years and over willing to attend the study.,1,0,994,1551,0.000875,0,1,11
+agent,trec-202140|NCT00176579,0,not_eligible,Biopsy-confirmed early stage prostate cancer,1,0,906,1784,0.000983,0,0,12
+agent,trec-20213|NCT03110783,0,not_eligible,Intraoperative,1,1,3023,2703,0.010339,0,2,21
+agent,trec-20217|NCT03158857,0,not_eligible,Previous HCV therapy.,1,0,1327,1881,0.001073,0,1,16
+no_filter,trec-20219|NCT00510783,2,needs_review,,1,1,2025,2381,0.005524,0,0,11
+no_filter,trec-202137|NCT02490982,2,needs_review,,1,1,1608,808,0.00327,0,0,2
+no_filter,trec-202114|NCT04142957,2,not_eligible,"Cognitive, visual, or hearing impairment which would affect communication in a group-setting or ability to see and use a smart phone.",1,0,1101,713,0.000467,0,0,5
+no_filter,trec-202136|NCT02102061,2,not_eligible,not engaged in other interventions to control weight,1,0,726,1192,0.000669,0,2,7
+no_filter,trec-202133|NCT01490190,2,likely_eligible,,1,0,531,302,0.000204,0,0,1
+no_filter,trec-202157|NCT04381169,2,needs_review,,1,1,2179,1843,0.00565,0,2,14
+no_filter,trec-202159|NCT03990402,2,not_eligible,age more than 14 years,0,0,0,0,0.0,1,3,4
+no_filter,trec-202119|NCT04559945,2,not_eligible,"Chronic and/or permanent atrial fibrillation with 2° or 3° AV or bifascicular bundle branch block (BBB block), including slow ventricular rates (with or without medication) associated with atrial fibrillation; or",1,0,1476,2384,0.00134,0,1,19
+no_filter,trec-202117|NCT00639054,2,not_eligible,patients newly diagnosed with multiple myeloma and at the same time eligible for high dose chemotherapy and autologous stem cell transplantation,1,0,710,609,0.000376,0,1,4
+no_filter,trec-202126|NCT02156947,2,not_eligible,"Acute cholelithiasis patients, who were accepted to laparoscopic cholecystectomy in first 72-96 hours (from the onset of symptoms), Acute cholecystitis diagnosis was made according to; acute right upper quadrant abdominal pain with positive Murphy's sign, fever, leukocytosis and sonographically; distended GB, presence of gallstones or sludge, GB wall thickness of 3-mm or more, sonographic Murphy's sign.",1,1,1807,952,0.003625,0,0,4
+no_filter,trec-202127|NCT01360268,1,not_eligible,Have not been previously treated with pegylated-interferon and ribavirin for HCV,1,0,1079,1780,0.000998,0,1,12
+no_filter,trec-20211|NCT02800486,1,not_eligible,Patients with significant intercurrent medical or psychiatric conditions that would place them at increased risk or affect their ability to receive or comply with treatment or post-treatment clinical monitoring,1,0,1559,2526,0.001419,0,1,19
+no_filter,trec-202114|NCT02809859,1,not_eligible,Diagnosed with Obstructive Sleep Apnea (OSA) and prescribed Positive Airway Pressure (either Continuous positive airway pressure (CPAP) or AutoCPAP),1,0,1201,1550,0.000895,0,0,10
+no_filter,trec-20215|NCT01236508,1,not_eligible,"A TIA must involve a focal speech/language, motor or visual deficit (transient monocular blindness, amaurosis fugax) referable to the distribution of a carotid artery and lasting less than 24 hours.",1,0,1576,2507,0.001411,0,1,17
+no_filter,trec-202168|NCT01193348,1,not_eligible,Serum Creatinine level ≥97 percentile for age at screening (patients requiring dialysis for acute renal failure are also eligible).,0,0,0,0,0.0,18,1,19
+no_filter,trec-202119|NCT01940081,1,not_eligible,Nonischemic cardiomyopathy,1,0,852,1166,0.000668,0,3,11
+no_filter,trec-20212|NCT01845285,1,needs_review,,1,1,2192,1067,0.005353,0,2,7
+no_filter,trec-202138|NCT04158661,1,needs_review,,1,1,1381,630,0.002214,0,1,5
+no_filter,trec-202128|NCT03834350,1,needs_review,,1,1,1547,1405,0.003749,0,0,7
+no_filter,trec-202164|NCT03123653,1,not_eligible,HBeAg negative Chronic HBV infection who are having HBV DNA-undetectable. ALT <40 IU/ml No Advanced fibrosis[LSM <14 KPa] TDF/ETV >1 year Clinical Relapse after stopping NA will be defined as HBV DNA>2000IU/ml and ALT > 80IU,1,1,1722,1979,0.004261,0,0,2
+no_filter,trec-202112|NCT03706833,0,not_eligible,Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team (CLASP IID cohort only).,1,0,1372,2210,0.001242,0,1,21
+no_filter,trec-20214|NCT03281551,0,not_eligible,Getting through 2 treatments of standard chemotherapy with CR not yet obtained,1,0,1413,2122,0.001202,0,1,18
+no_filter,trec-202153|NCT02868827,0,not_eligible,Having 25 -Hydroxyvitamin D level of 12 ng/ml or lower.,1,0,843,1589,0.000879,0,0,11
+no_filter,trec-202118|NCT00976313,0,not_eligible,Thoracic surgery including thoracotomy and sternotomy,1,0,732,1232,0.000689,0,0,7
+no_filter,trec-202155|NCT01731145,0,needs_review,,1,1,1443,974,0.00366,0,1,6
+no_filter,trec-202172|NCT02357225,0,not_eligible,"Diagnosis of Pompe disease (protein assay, genotyping, and positive clinical signs)",1,0,843,1140,0.000654,0,1,7
+no_filter,trec-202144|NCT04796051,0,not_eligible,Adults aged 18 years and over willing to attend the study.,1,0,994,1551,0.000875,0,1,11
+no_filter,trec-202140|NCT00176579,0,not_eligible,Biopsy-confirmed early stage prostate cancer,1,0,906,1784,0.000983,0,0,12
+no_filter,trec-20213|NCT03110783,0,not_eligible,Intraoperative,1,1,3023,2703,0.010339,0,2,21
+no_filter,trec-20217|NCT03158857,0,not_eligible,Previous HCV therapy.,1,0,1327,1881,0.001073,0,1,16
+no_rules,trec-20219|NCT00510783,2,needs_review,,1,1,2025,2381,0.005524,0,0,11
+no_rules,trec-202137|NCT02490982,2,needs_review,,1,1,1608,808,0.00327,0,0,2
+no_rules,trec-202114|NCT04142957,2,not_eligible,"Cognitive, visual, or hearing impairment which would affect communication in a group-setting or ability to see and use a smart phone.",1,0,1101,713,0.000467,0,0,5
+no_rules,trec-202136|NCT02102061,2,not_eligible,not engaged in other interventions to control weight,1,0,775,1155,0.000655,0,0,7
+no_rules,trec-202133|NCT01490190,2,likely_eligible,,1,0,531,302,0.000204,0,0,1
+no_rules,trec-202157|NCT04381169,2,needs_review,,1,1,2437,2355,0.007013,0,0,14
+no_rules,trec-202159|NCT03990402,2,not_eligible,a maximum of 14 years,1,0,616,295,0.000209,0,0,4
+no_rules,trec-202119|NCT04559945,2,not_eligible,"Chronic and/or permanent atrial fibrillation with 2° or 3° AV or bifascicular bundle branch block (BBB block), including slow ventricular rates (with or without medication) associated with atrial fibrillation; or",1,0,1500,2458,0.001379,0,0,19
+no_rules,trec-202117|NCT00639054,2,not_eligible,patients newly diagnosed with multiple myeloma and at the same time eligible for high dose chemotherapy and autologous stem cell transplantation,1,0,747,1060,0.000605,0,0,4
+no_rules,trec-202126|NCT02156947,2,not_eligible,"Acute cholelithiasis patients, who were accepted to laparoscopic cholecystectomy in first 72-96 hours (from the onset of symptoms), Acute cholecystitis diagnosis was made according to; acute right upper quadrant abdominal pain with positive Murphy's sign, fever, leukocytosis and sonographically; distended GB, presence of gallstones or sludge, GB wall thickness of 3-mm or more, sonographic Murphy's sign.",1,1,1807,952,0.003625,0,0,4
+no_rules,trec-202127|NCT01360268,1,not_eligible,Have not been previously treated with pegylated-interferon and ribavirin for HCV,1,0,1111,2162,0.001192,0,0,12
+no_rules,trec-20211|NCT02800486,1,needs_review,,1,1,2944,2843,0.01,0,0,19
+no_rules,trec-202114|NCT02809859,1,not_eligible,Diagnosed with Obstructive Sleep Apnea (OSA) and prescribed Positive Airway Pressure (either Continuous positive airway pressure (CPAP) or AutoCPAP),1,0,1201,1550,0.000895,0,0,10
+no_rules,trec-20215|NCT01236508,1,not_eligible,"A TIA must involve a focal speech/language, motor or visual deficit (transient monocular blindness, amaurosis fugax) referable to the distribution of a carotid artery and lasting less than 24 hours.",1,0,1601,2274,0.001297,0,0,17
+no_rules,trec-202168|NCT01193348,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+no_rules,trec-202119|NCT01940081,1,not_eligible,Nonischemic cardiomyopathy,1,0,1116,1443,0.000833,0,0,11
+no_rules,trec-20212|NCT01845285,1,not_eligible,Candidates for this study must meet all of the Indications criteria and none of the Contraindications.,1,0,1171,888,0.000561,0,0,7
+no_rules,trec-202138|NCT04158661,1,needs_review,,1,1,1399,883,0.002343,0,0,5
+no_rules,trec-202128|NCT03834350,1,needs_review,,1,1,1547,1405,0.003749,0,0,7
+no_rules,trec-202164|NCT03123653,1,not_eligible,HBeAg negative Chronic HBV infection who are having HBV DNA-undetectable. ALT <40 IU/ml No Advanced fibrosis[LSM <14 KPa] TDF/ETV >1 year Clinical Relapse after stopping NA will be defined as HBV DNA>2000IU/ml and ALT > 80IU,1,1,1722,1979,0.004261,0,0,2
+no_rules,trec-202112|NCT03706833,0,not_eligible,Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team (CLASP IID cohort only).,1,0,1415,2218,0.001251,0,0,21
+no_rules,trec-20214|NCT03281551,0,not_eligible,Getting through 2 treatments of standard chemotherapy with CR not yet obtained,1,0,1491,2527,0.001413,0,0,18
+no_rules,trec-202153|NCT02868827,0,not_eligible,Having 25 -Hydroxyvitamin D level of 12 ng/ml or lower.,1,0,843,1589,0.000879,0,0,11
+no_rules,trec-202118|NCT00976313,0,not_eligible,Thoracic surgery including thoracotomy and sternotomy,1,0,732,1232,0.000689,0,0,7
+no_rules,trec-202155|NCT01731145,0,needs_review,,1,1,1462,987,0.003668,0,0,6
+no_rules,trec-202172|NCT02357225,0,not_eligible,"Diagnosis of Pompe disease (protein assay, genotyping, and positive clinical signs)",1,0,869,1239,0.000706,0,0,7
+no_rules,trec-202144|NCT04796051,0,not_eligible,Adults aged 18 years and over willing to attend the study.,1,0,1029,1479,0.000842,0,0,11
+no_rules,trec-202140|NCT00176579,0,not_eligible,Biopsy-confirmed early stage prostate cancer,1,0,906,1784,0.000983,0,0,12
+no_rules,trec-20213|NCT03110783,0,needs_review,,1,1,3141,2568,0.01045,0,0,21
+no_rules,trec-20217|NCT03158857,0,not_eligible,HIV well-controlled on current therapy (co-infected patients only),1,0,1348,2100,0.001185,0,0,16
+no_early_stop,trec-20219|NCT00510783,2,needs_review,,1,1,2025,2381,0.005524,0,0,11
+no_early_stop,trec-202137|NCT02490982,2,needs_review,,1,1,1608,808,0.00327,0,0,2
+no_early_stop,trec-202114|NCT04142957,2,not_eligible,"Cognitive, visual, or hearing impairment which would affect communication in a group-setting or ability to see and use a smart phone.",1,1,2151,923,0.004667,0,0,5
+no_early_stop,trec-202136|NCT02102061,2,not_eligible,not engaged in other interventions to control weight,1,1,1392,1289,0.002971,0,2,7
+no_early_stop,trec-202133|NCT01490190,2,likely_eligible,,1,0,531,302,0.000204,0,0,1
+no_early_stop,trec-202157|NCT04381169,2,needs_review,,1,1,2179,1843,0.00565,0,2,14
+no_early_stop,trec-202159|NCT03990402,2,not_eligible,age more than 14 years,1,0,557,91,0.000101,0,3,4
+no_early_stop,trec-202119|NCT04559945,2,not_eligible,"Chronic and/or permanent atrial fibrillation with 2° or 3° AV or bifascicular bundle branch block (BBB block), including slow ventricular rates (with or without medication) associated with atrial fibrillation; or",1,1,2403,2718,0.006534,0,1,19
+no_early_stop,trec-202117|NCT00639054,2,not_eligible,patients newly diagnosed with multiple myeloma and at the same time eligible for high dose chemotherapy and autologous stem cell transplantation,1,0,710,609,0.000376,0,1,4
+no_early_stop,trec-202126|NCT02156947,2,not_eligible,"Acute cholelithiasis patients, who were accepted to laparoscopic cholecystectomy in first 72-96 hours (from the onset of symptoms), Acute cholecystitis diagnosis was made according to; acute right upper quadrant abdominal pain with positive Murphy's sign, fever, leukocytosis and sonographically; distended GB, presence of gallstones or sludge, GB wall thickness of 3-mm or more, sonographic Murphy's sign.",1,1,1807,952,0.003625,0,0,4
+no_early_stop,trec-202127|NCT01360268,1,not_eligible,Have not been previously treated with pegylated-interferon and ribavirin for HCV,1,1,1881,1973,0.004532,0,1,12
+no_early_stop,trec-20211|NCT02800486,1,not_eligible,Patients with significant intercurrent medical or psychiatric conditions that would place them at increased risk or affect their ability to receive or comply with treatment or post-treatment clinical monitoring,1,1,2747,2953,0.008065,0,1,19
+no_early_stop,trec-202114|NCT02809859,1,not_eligible,Diagnosed with Obstructive Sleep Apnea (OSA) and prescribed Positive Airway Pressure (either Continuous positive airway pressure (CPAP) or AutoCPAP),1,1,2126,1727,0.004515,0,0,10
+no_early_stop,trec-20215|NCT01236508,1,not_eligible,"A TIA must involve a focal speech/language, motor or visual deficit (transient monocular blindness, amaurosis fugax) referable to the distribution of a carotid artery and lasting less than 24 hours.",1,1,2686,2824,0.006801,0,1,17
+no_early_stop,trec-202168|NCT01193348,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+no_early_stop,trec-202119|NCT01940081,1,not_eligible,Nonischemic cardiomyopathy,1,1,1536,1289,0.003266,0,3,11
+no_early_stop,trec-20212|NCT01845285,1,needs_review,,1,1,2192,1067,0.005353,0,2,7
+no_early_stop,trec-202138|NCT04158661,1,needs_review,,1,1,1381,630,0.002214,0,1,5
+no_early_stop,trec-202128|NCT03834350,1,needs_review,,1,1,1547,1405,0.003749,0,0,7
+no_early_stop,trec-202164|NCT03123653,1,not_eligible,HBeAg negative Chronic HBV infection who are having HBV DNA-undetectable. ALT <40 IU/ml No Advanced fibrosis[LSM <14 KPa] TDF/ETV >1 year Clinical Relapse after stopping NA will be defined as HBV DNA>2000IU/ml and ALT > 80IU,1,1,1722,1979,0.004261,0,0,2
+no_early_stop,trec-202112|NCT03706833,0,not_eligible,Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team (CLASP IID cohort only).,1,1,2213,2529,0.006114,0,1,21
+no_early_stop,trec-20214|NCT03281551,0,not_eligible,Getting through 2 treatments of standard chemotherapy with CR not yet obtained,1,1,2507,2520,0.00737,0,1,18
+no_early_stop,trec-202153|NCT02868827,0,not_eligible,Having 25 -Hydroxyvitamin D level of 12 ng/ml or lower.,1,1,1458,1836,0.004579,0,0,11
+no_early_stop,trec-202118|NCT00976313,0,not_eligible,Thoracic surgery including thoracotomy and sternotomy,1,1,1395,1406,0.003755,0,0,7
+no_early_stop,trec-202155|NCT01731145,0,needs_review,,1,1,1443,974,0.00366,0,1,6
+no_early_stop,trec-202172|NCT02357225,0,not_eligible,"Diagnosis of Pompe disease (protein assay, genotyping, and positive clinical signs)",1,1,1586,1333,0.00407,0,1,7
+no_early_stop,trec-202144|NCT04796051,0,not_eligible,Adults aged 18 years and over willing to attend the study.,1,1,1681,1708,0.003819,0,1,11
+no_early_stop,trec-202140|NCT00176579,0,not_eligible,Biopsy-confirmed early stage prostate cancer,1,1,1623,2031,0.004887,0,0,12
+no_early_stop,trec-20213|NCT03110783,0,not_eligible,Intraoperative,1,1,3023,2703,0.010339,0,2,21
+no_early_stop,trec-20217|NCT03158857,0,not_eligible,Previous HCV therapy.,1,1,2436,2368,0.008161,0,1,16
+no_escalation,trec-20219|NCT00510783,2,needs_review,,1,0,1131,2125,0.001176,0,0,11
+no_escalation,trec-202137|NCT02490982,2,needs_review,,1,0,804,684,0.000422,0,0,2
+no_escalation,trec-202114|NCT04142957,2,not_eligible,"Cognitive, visual, or hearing impairment which would affect communication in a group-setting or ability to see and use a smart phone.",1,0,1101,713,0.000467,0,0,5
+no_escalation,trec-202136|NCT02102061,2,not_eligible,not engaged in other interventions to control weight,1,0,726,1192,0.000669,0,2,7
+no_escalation,trec-202133|NCT01490190,2,likely_eligible,,1,0,531,302,0.000204,0,0,1
+no_escalation,trec-202157|NCT04381169,2,needs_review,,1,0,1245,1555,0.000902,0,2,14
+no_escalation,trec-202159|NCT03990402,2,not_eligible,age more than 14 years,0,0,0,0,0.0,1,3,4
+no_escalation,trec-202119|NCT04559945,2,not_eligible,"Chronic and/or permanent atrial fibrillation with 2° or 3° AV or bifascicular bundle branch block (BBB block), including slow ventricular rates (with or without medication) associated with atrial fibrillation; or",1,0,1476,2384,0.00134,0,1,19
+no_escalation,trec-202117|NCT00639054,2,not_eligible,patients newly diagnosed with multiple myeloma and at the same time eligible for high dose chemotherapy and autologous stem cell transplantation,1,0,710,609,0.000376,0,1,4
+no_escalation,trec-202126|NCT02156947,2,needs_review,,1,0,935,814,0.0005,0,0,4
+no_escalation,trec-202127|NCT01360268,1,not_eligible,Have not been previously treated with pegylated-interferon and ribavirin for HCV,1,0,1079,1780,0.000998,0,1,12
+no_escalation,trec-20211|NCT02800486,1,not_eligible,Patients with significant intercurrent medical or psychiatric conditions that would place them at increased risk or affect their ability to receive or comply with treatment or post-treatment clinical monitoring,1,0,1559,2526,0.001419,0,1,19
+no_escalation,trec-202114|NCT02809859,1,not_eligible,Diagnosed with Obstructive Sleep Apnea (OSA) and prescribed Positive Airway Pressure (either Continuous positive airway pressure (CPAP) or AutoCPAP),1,0,1201,1550,0.000895,0,0,10
+no_escalation,trec-20215|NCT01236508,1,not_eligible,"A TIA must involve a focal speech/language, motor or visual deficit (transient monocular blindness, amaurosis fugax) referable to the distribution of a carotid artery and lasting less than 24 hours.",1,0,1576,2507,0.001411,0,1,17
+no_escalation,trec-202168|NCT01193348,1,not_eligible,"filter (age, sex, or status)",0,0,0,0,0.0,0,0,0
+no_escalation,trec-202119|NCT01940081,1,not_eligible,Nonischemic cardiomyopathy,1,0,852,1166,0.000668,0,3,11
+no_escalation,trec-20212|NCT01845285,1,needs_review,,1,0,1096,802,0.000511,0,2,7
+no_escalation,trec-202138|NCT04158661,1,needs_review,,1,0,724,576,0.00036,0,1,5
+no_escalation,trec-202128|NCT03834350,1,needs_review,,1,0,820,1246,0.000705,0,0,7
+no_escalation,trec-202164|NCT03123653,1,needs_review,,1,0,861,1825,0.000999,0,0,2
+no_escalation,trec-202112|NCT03706833,0,not_eligible,Patient is determined to be at prohibitive risk for mitral valve surgery by the heart team (CLASP IID cohort only).,1,0,1372,2210,0.001242,0,1,21
+no_escalation,trec-20214|NCT03281551,0,not_eligible,Getting through 2 treatments of standard chemotherapy with CR not yet obtained,1,0,1413,2122,0.001202,0,1,18
+no_escalation,trec-202153|NCT02868827,0,not_eligible,Having 25 -Hydroxyvitamin D level of 12 ng/ml or lower.,1,0,843,1589,0.000879,0,0,11
+no_escalation,trec-202118|NCT00976313,0,not_eligible,Thoracic surgery including thoracotomy and sternotomy,1,0,732,1232,0.000689,0,0,7
+no_escalation,trec-202155|NCT01731145,0,needs_review,,1,0,754,793,0.000472,0,1,6
+no_escalation,trec-202172|NCT02357225,0,not_eligible,"Diagnosis of Pompe disease (protein assay, genotyping, and positive clinical signs)",1,0,843,1140,0.000654,0,1,7
+no_escalation,trec-202144|NCT04796051,0,not_eligible,Adults aged 18 years and over willing to attend the study.,1,0,994,1551,0.000875,0,1,11
+no_escalation,trec-202140|NCT00176579,0,not_eligible,Biopsy-confirmed early stage prostate cancer,1,0,906,1784,0.000983,0,0,12
+no_escalation,trec-20213|NCT03110783,0,needs_review,,1,0,1592,2075,0.001197,0,2,21
+no_escalation,trec-20217|NCT03158857,0,not_eligible,Previous HCV therapy.,1,0,1327,1881,0.001073,0,1,16

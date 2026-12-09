@@ -127,7 +127,7 @@ def test_cache_avoids_repeat_calls(fake, monkeypatch):
 
 
 def test_no_key_falls_back_to_rules(monkeypatch):
-    for k in ('GITHUB_TOKEN', 'GITHUB_MODELS_TOKEN', 'ANTHROPIC_API_KEY', 'LLM_PROVIDER'):
+    for k in ('MODELS_TOKEN', 'GITHUB_TOKEN', 'GITHUB_MODELS_TOKEN', 'ANTHROPIC_API_KEY', 'LLM_PROVIDER'):
         monkeypatch.delenv(k, raising=False)
     r = run_agent(PATIENT, [TRIAL], settings())
     assert r['mode'] == 'rule-based (no LLM key found)'
@@ -162,3 +162,56 @@ def test_ablation_without_early_stop_keeps_checking(fake):
     assert [c[0] for c in m.calls] == ['low', 'strong']                         # no stop after the rule or the low-cost failure
     assert r['trials'][0]['status'] == 'not_eligible' and r['cost']['skipped'] == 0
     assert r['trials'][0]['stopped_by'] == 'Age 60 to 80 years'
+
+
+def test_non_json_reply_gives_clear_error(monkeypatch):
+    class Resp:
+        status = 200
+        def read(self): return b'<html>Sign in</html>'
+        def __enter__(self): return self
+        def __exit__(self, *a): return False
+    monkeypatch.setattr(llm.urllib.request, 'urlopen', lambda req, timeout=0: Resp())
+    with pytest.raises(llm.LLMError, match='not JSON'):
+        llm._post('https://example.test', {}, {})
+
+
+def test_models_token_secret_is_used(monkeypatch):
+    for k in ('MODELS_TOKEN', 'GITHUB_TOKEN', 'GITHUB_MODELS_TOKEN', 'ANTHROPIC_API_KEY', 'LLM_PROVIDER'):
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setenv('MODELS_TOKEN', 'secret-value')
+    assert llm.provider_name() == 'github' and llm._token(llm.PROVIDERS['github']) == 'secret-value'
+
+
+def test_anthropic_request_has_no_temperature(monkeypatch):
+    sent = {}
+    def fake_post(url, headers, body, timeout=90):
+        sent.update(body)
+        return {'content': [{'text': '{"results": []}'}], 'usage': {'input_tokens': 5, 'output_tokens': 2}}
+    monkeypatch.setattr(llm, '_post', fake_post)
+    monkeypatch.setenv('ANTHROPIC_API_KEY', 'k'); monkeypatch.delenv('LLM_TEMPERATURE', raising=False)
+    llm._chat('anthropic', 'claude-haiku-5-5', 'hi')
+    assert 'temperature' not in sent and sent['model'] == 'claude-haiku-5-5'
+
+
+def test_parse_results_recovers_cut_off_reply():
+    text = '{"results": [{"id": 1, "result": "yes", "evidence": "54 \\"year\\" old"}, {"id": 2, "result": "no", "evidence": "no DM"}, {"id": 3, "result": "unsure", "evid'
+    out = llm.parse_results(text, 3)
+    assert [o['res'] for o in out] == ['yes', 'no', 'unsure']
+    assert out[0]['ev'] == '54 "year" old' and out[2]['ev'] == 'No answer from the model'
+
+
+def test_agent_v2_verifies_rejection_with_strong_model(fake):
+    m = fake({'Diagnosis of asthma': 'no', 'Uses an inhaler daily': 'yes', 'Current smoker': 'no'},
+             {'Diagnosis of asthma': 'yes'})                                  # the cheap model was wrong
+    r = run_agent(PATIENT, [TRIAL], settings(verify_rejections=True))
+    assert [c[0] for c in m.calls] == ['low', 'strong']
+    assert 'Diagnosis of asthma' in m.calls[1][1] and 'Current smoker' not in m.calls[1][1]
+    assert r['trials'][0]['status'] == 'likely_eligible'
+
+
+def test_agent_v2_still_rules_out_when_strong_model_agrees(fake):
+    m = fake({'Diagnosis of asthma': 'no', 'Uses an inhaler daily': 'unsure', 'Current smoker': 'no'},
+             {'Diagnosis of asthma': 'no', 'Uses an inhaler daily': 'yes'})
+    r = run_agent(PATIENT, [TRIAL], settings(verify_rejections=True))
+    assert [c[0] for c in m.calls] == ['low', 'strong']                       # one strong call covers both
+    assert r['trials'][0]['status'] == 'not_eligible' and r['trials'][0]['stopped_by'] == 'Diagnosis of asthma'

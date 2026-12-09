@@ -9,3 +9,4 @@ node_modules/
 frontend/dist/
 results/
 .env
+backend/llm_cache.jsonl

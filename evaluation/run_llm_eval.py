@@ -37,6 +37,7 @@ from load_benchmark import split_criteria, age_limits  # noqa: E402
 CONFIGS = {
     'rules': {'use_llm': False, 'use_filter': True, 'strategy': 'cascade'},
     'agent': {'use_llm': True, 'use_filter': True, 'strategy': 'cascade'},
+    'agent_v2': {'use_llm': True, 'use_filter': True, 'strategy': 'cascade', 'verify_rejections': True},
     'b5': {'use_llm': True, 'use_filter': False, 'strategy': 'low_only'},
     'b4': {'use_llm': True, 'use_filter': False, 'strategy': 'strong_only'},
     # ablation study (RQ3): the full agent with one tool switched off
@@ -45,7 +46,7 @@ CONFIGS = {
     'no_early_stop': {'use_llm': True, 'use_filter': True, 'strategy': 'cascade', 'early_stop': False},
     'no_escalation': {'use_llm': True, 'use_filter': True, 'strategy': 'cascade', 'budget': 0.0},
 }
-NAMES = {'rules': 'Rules only (no LLM)', 'agent': 'Agent (cascade)', 'b5': 'B5: low-cost model on all', 'b4': 'B4: strong model on all',
+NAMES = {'rules': 'Rules only (no LLM)', 'agent': 'Agent (cascade)', 'agent_v2': 'Agent v2 (verify rejections)', 'b5': 'B5: low-cost model on all', 'b4': 'B4: strong model on all',
          'no_filter': 'Agent without filter', 'no_rules': 'Agent without free rules',
          'no_early_stop': 'Agent without early stopping', 'no_escalation': 'Agent without escalation'}
 ABLATION = 'agent,no_filter,no_rules,no_early_stop,no_escalation'
@@ -112,13 +113,13 @@ def main():
     ap.add_argument('dataset', help='path to TrialGPT/dataset')
     ap.add_argument('--benchmark', default='trec_2021', choices=['trec_2021', 'trec_2022', 'sigir'])
     ap.add_argument('--per-label', type=int, default=10, help='pairs per label (eligible, excluded, not relevant)')
-    ap.add_argument('--configs', default='rules,agent,b5,b4', help='comma-separated from: ' + ', '.join(CONFIGS))
+    ap.add_argument('--configs', default='rules,agent,agent_v2,b5,b4', help='comma-separated from: ' + ', '.join(CONFIGS))
     ap.add_argument('--ablation', action='store_true', help='run the ablation study: ' + ABLATION)
     ap.add_argument('--provider', choices=list(llm.PROVIDERS), help='github (free) or anthropic (paid); default: auto')
     ap.add_argument('--budget', type=float, default=0.50, help='escalation budget in dollars per pair (agent only)')
     ap.add_argument('--sleep', type=float, default=5.0, help='seconds to wait after each real model call (rate limits)')
     ap.add_argument('--seed', type=int, default=687)
-    ap.add_argument('--out', default=os.path.join(HERE, 'llm_results'))
+    ap.add_argument('--out', default=os.path.join(HERE, 'llm_results_run2'))
     ap.add_argument('--check', action='store_true', help='make one tiny call to test the token, then stop')
     a = ap.parse_args()
 
@@ -132,15 +133,19 @@ def main():
     if unknown:
         sys.exit(f'Unknown setup(s): {unknown}. Choose from: {", ".join(CONFIGS)}')
     if any(CONFIGS[c]['use_llm'] for c in configs) and not name:
-        sys.exit('No LLM token found. In Codespaces GITHUB_TOKEN is set automatically; otherwise export GITHUB_MODELS_TOKEN '
-                 '(a GitHub token with the models:read permission) or ANTHROPIC_API_KEY.')
+        sys.exit('No LLM token found. Add a Codespaces secret named MODELS_TOKEN '
+                 '(a GitHub token with the models:read permission) or set ANTHROPIC_API_KEY.')
     if name:
         print(f"Provider: {name} · low-cost model: {llm.model_for('low')} · strong model: {llm.model_for('strong')}")
 
     if a.check:
-        res, info = llm.batch_check('low', 'A 50-year-old man with type 2 diabetes.', 'CHECK',
-                                    [{'criterion': 'Diagnosis of type 2 diabetes', 'exclusion': False}])
-        print('Token works. Model answer:', res[0], '| tokens:', info['tokens_in'], 'in,', info['tokens_out'], 'out')
+        for tier in ('low', 'strong'):
+            try:
+                res, info = llm.batch_check(tier, 'A 50-year-old man with type 2 diabetes.', 'CHECK',
+                                            [{'criterion': 'Diagnosis of type 2 diabetes', 'exclusion': False}])
+            except llm.LLMError as e:
+                sys.exit(f'{tier} model ({llm.model_for(tier)}) failed: {e}')
+            print(f"Token works for {info['model']}. Answer: {res[0]} | tokens: {info['tokens_in']} in, {info['tokens_out']} out")
         return
 
     pairs = sample_pairs(a.dataset, a.benchmark, a.per_label, a.seed)

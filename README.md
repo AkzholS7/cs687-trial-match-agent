@@ -66,12 +66,12 @@ The agent can call real models for its two tiers. It sends **one batched call pe
 
 | Provider | Cost | Tier 1 (low-cost) | Tier 2 (strong) | Key |
 |---|---|---|---|---|
-| GitHub Models (default) | free, rate-limited | `openai/gpt-4o-mini` | `openai/gpt-4o` | `GITHUB_TOKEN` (set in Codespaces) or `GITHUB_MODELS_TOKEN` |
+| GitHub Models (default) | free, rate-limited | `openai/gpt-4o-mini` | `openai/gpt-4o` | Codespaces secret `MODELS_TOKEN` (token with Models: read) |
 | Claude (Anthropic API) | paid | `claude-haiku-5-5` | `claude-sonnet-5-5` | `ANTHROPIC_API_KEY` |
 
 In the app, choose **Checker → LLM** on the Match page. If no key is found, or a call fails, the agent falls back to the rule-based checker and says so in the trace.
 
-If the Codespaces token is refused (HTTP 401/403), create a fine-grained personal access token with the **Models: read** permission and run `export GITHUB_MODELS_TOKEN=...`. Do not commit keys; use Codespaces secrets.
+Create a fine-grained personal access token with the **Models: read** permission and save it as a Codespaces secret named `MODELS_TOKEN` (github.com/settings/codespaces), then restart the Codespace. Never commit keys.
 
 ### Evaluate with real LLMs
 ```bash

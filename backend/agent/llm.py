@@ -1,8 +1,8 @@
 """Real language-model checks for the two tiers of the agent.
 
 Providers (choose with the environment variable LLM_PROVIDER, or let the app pick automatically):
-  github     GitHub Models (free, rate-limited). Uses GITHUB_MODELS_TOKEN or the GITHUB_TOKEN that
-             Codespaces provides. Tier 1 = openai/gpt-4o-mini, tier 2 = openai/gpt-4o.
+  github     GitHub Models (free, rate-limited). Uses MODELS_TOKEN (a Codespaces secret holding a token with
+             the models:read permission), GITHUB_MODELS_TOKEN, or the GITHUB_TOKEN that Codespaces provides. Tier 1 = openai/gpt-4o-mini, tier 2 = openai/gpt-4o.
   anthropic  Claude through the Anthropic API (paid). Uses ANTHROPIC_API_KEY.
              Tier 1 = claude-haiku-5-5, tier 2 = claude-sonnet-5-5.
 Model names can be changed with LLM_LOW_MODEL and LLM_STRONG_MODEL. Prices (US dollars per million
@@ -16,6 +16,7 @@ without paying for, or waiting on, the same request twice. No third-party packag
 import hashlib
 import json
 import os
+import re
 import threading
 import time
 import urllib.error
@@ -25,7 +26,7 @@ from .checker import tier1 as rule_tier1, tier2 as rule_tier2
 
 PROVIDERS = {
     'github': {
-        'url': 'https://models.github.ai/inference/chat/completions', 'keys': ['GITHUB_MODELS_TOKEN', 'GITHUB_TOKEN'],
+        'url': 'https://models.github.ai/inference/chat/completions', 'keys': ['MODELS_TOKEN', 'GITHUB_MODELS_TOKEN', 'GITHUB_TOKEN'],
         'format': 'openai', 'low': 'openai/gpt-4o-mini', 'strong': 'openai/gpt-4o',
         # OpenAI list prices per 1M tokens (input, output) for gpt-4o-mini and gpt-4o; GitHub Models itself is free.
         'price': {'low': (0.15, 0.60), 'strong': (2.50, 10.00)},
@@ -33,10 +34,13 @@ PROVIDERS = {
     'anthropic': {
         'url': 'https://api.anthropic.com/v1/messages', 'keys': ['ANTHROPIC_API_KEY'],
         'format': 'anthropic', 'low': 'claude-haiku-5-5', 'strong': 'claude-sonnet-5-5',
-        # Placeholder prices per 1M tokens: set LLM_PRICE_* from the Anthropic pricing page before reporting costs.
-        'price': {'low': (1.00, 5.00), 'strong': (3.00, 15.00)},
+        # Claude API list prices per 1M tokens (input, output), December 2026: Haiku 5.5 (prompts up to 100K tokens)
+        # and Sonnet 5.5. Check the current price list before reporting.
+        'price': {'low': (0.10, 0.50), 'strong': (2.00, 10.00)},
     },
 }
+
+MAX_TOKENS = int(os.environ.get('LLM_MAX_TOKENS', 4000))  # run 1 used 2000, which cut off 35% of low-cost replies
 
 SYSTEM = ('You are a clinical research coordinator who screens patients for clinical trials. '
           'Judge each eligibility criterion using only the patient note. Do not invent facts.')
@@ -53,6 +57,7 @@ For each criterion, decide:
 A condition that is not mentioned may be treated as absent ("no" for an exclusion) only when it would normally be
 documented in a note like this one; otherwise answer "unsure".
 
+Keep each evidence under 20 words.
 Reply with JSON only, in this exact form:
 {{"results": [{{"id": 1, "result": "yes", "evidence": "short quote from the note or reason"}}]}}"""
 
@@ -78,7 +83,7 @@ def provider_name():
         return name if name in PROVIDERS and _token(PROVIDERS[name]) else None
     if os.environ.get('ANTHROPIC_API_KEY'):
         return 'anthropic'
-    if os.environ.get('GITHUB_MODELS_TOKEN') or os.environ.get('GITHUB_TOKEN'):
+    if os.environ.get('MODELS_TOKEN') or os.environ.get('GITHUB_MODELS_TOKEN') or os.environ.get('GITHUB_TOKEN'):
         return 'github'
     return None
 
@@ -149,7 +154,8 @@ def _post(url, headers, body, timeout=90):
     req = urllib.request.Request(url, data=json.dumps(body).encode('utf-8'), headers=headers, method='POST')
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return json.loads(resp.read().decode('utf-8'))
+            raw = resp.read().decode('utf-8', 'replace')
+            status = resp.status
     except urllib.error.HTTPError as e:
         detail = e.read().decode('utf-8', 'replace')[:300]
         if e.code == 429:
@@ -157,6 +163,11 @@ def _post(url, headers, body, timeout=90):
         raise LLMError(f'HTTP {e.code}: {detail}', transient=e.code >= 500)
     except (urllib.error.URLError, TimeoutError) as e:
         raise LLMError(f'Network error: {e}', transient=True)
+    try:
+        return json.loads(raw)
+    except ValueError:
+        shown = raw.strip()[:300] or '(empty reply)'
+        raise LLMError(f'Unexpected reply from {url} (HTTP {status}, not JSON): {shown}')
 
 
 def _chat(name, model, prompt):
@@ -164,26 +175,42 @@ def _chat(name, model, prompt):
     cfg = PROVIDERS[name]
     key = _token(cfg)
     if cfg['format'] == 'openai':
-        body = {'model': model, 'temperature': 0, 'max_tokens': 2000,
+        body = {'model': model, 'temperature': 0, 'max_tokens': MAX_TOKENS,
                 'messages': [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': prompt}]}
         data = _post(cfg['url'], {'Authorization': f'Bearer {key}', 'Content-Type': 'application/json',
-                                  'Accept': 'application/vnd.github+json'}, body)
+                                  'Accept': 'application/vnd.github+json',
+                                  'X-GitHub-Api-Version': os.environ.get('GITHUB_API_VERSION', '2022-11-28')}, body)
         usage = data.get('usage') or {}
         return data['choices'][0]['message']['content'], usage.get('prompt_tokens', 0), usage.get('completion_tokens', 0)
-    body = {'model': model, 'max_tokens': 2000, 'temperature': 0, 'system': SYSTEM, 'messages': [{'role': 'user', 'content': prompt}]}
+    body = {'model': model, 'max_tokens': MAX_TOKENS, 'system': SYSTEM, 'messages': [{'role': 'user', 'content': prompt}]}
+    if os.environ.get('LLM_TEMPERATURE'):  # newer Claude models reject temperature, so it is sent only when asked for
+        body['temperature'] = float(os.environ['LLM_TEMPERATURE'])
     data = _post(cfg['url'], {'x-api-key': key, 'anthropic-version': '2023-06-01', 'content-type': 'application/json'}, body)
     usage = data.get('usage') or {}
     return ''.join(b.get('text', '') for b in data['content']), usage.get('input_tokens', 0), usage.get('output_tokens', 0)
 
 
+_ITEM = re.compile(r'\{\s*"id"\s*:\s*"?(\d+)"?\s*,\s*"result"\s*:\s*"(\w+)"\s*(?:,\s*"evidence"\s*:\s*"((?:[^"\\]|\\.)*)")?\s*\}')
+
+
 def parse_results(text, n):
-    """Parse the model's JSON reply into a list of n dicts {'res', 'ev'}; anything missing becomes 'unsure'."""
+    """Parse the model's JSON reply into a list of n dicts {'res', 'ev'}; anything missing becomes 'unsure'.
+
+    If the reply was cut off (output token limit) and is not valid JSON, every complete
+    {"id", "result", "evidence"} object is still recovered, so one long answer does not erase the others.
+    """
     out = [{'res': 'unsure', 'ev': 'No answer from the model'} for _ in range(n)]
     try:
-        data = json.loads(text[text.index('{'):text.rindex('}') + 1])
+        items = json.loads(text[text.index('{'):text.rindex('}') + 1]).get('results', [])
     except ValueError:
-        return out
-    for item in data.get('results', []):
+        items = []
+        for m in _ITEM.finditer(text):
+            try:
+                ev = json.loads('"' + (m.group(3) or '') + '"')
+            except ValueError:
+                ev = m.group(3) or ''
+            items.append({'id': m.group(1), 'result': m.group(2), 'evidence': ev})
+    for item in items:
         try:
             i = int(item.get('id')) - 1
         except (TypeError, ValueError):
